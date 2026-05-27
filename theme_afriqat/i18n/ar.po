@@ -1,0 +1,1522 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* theme_afriqat
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250825\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-28 08:25+0000\n"
+"PO-Revision-Date: 2026-04-28 11:30+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.0.1\n"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "+400"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "+5 Million"
+msgstr "5+ مليون"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+".\n"
+"                                                        <br/>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "10"
+msgstr "١٠"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "1794"
+msgstr "١٧٩٤"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"2020 arrived with the unprecedented global shock of the COVID-19 pandemic. Global trade halted, investments froze, and supply chains collapsed. This was the ultimate test of our model.\n"
+"                                                        While others panicked, we doubled down and looked for another angle.\n"
+"                                                        Supply Chain Pivot: The affected supply chain was an opportunity to innovate and seek local suppliers and courier service providers\n"
+"                                                        Financial Bridge: We introduced fintech and blockchain technologies in our financial systems\n"
+"                                                        Digital Acceleration: This where AfriQat excelled. We embraced digital transformation and set the standard for others.\n"
+"                                                        By the end of 2020 we did not just survive; we thrived. Our investments, built on the resilient foundations of community empowerment and sustainability, proved to be the most secure."
+msgstr ""
+"وصل عام 2020 ومعه الصدمة العالمية غير المسبوقة لجائحة كوفيد-19. توقفت التجارة العالمية، وتجمدت الاستثمارات، وانهارت سلاسل الإمداد. كان هذا هو الاختبار الأقصى لنموذج عملنا.\n"
+"بينما ساد الذعر بين الآخرين، ضاعفنا جهودنا وبحثنا عن زاوية مختلفة.\n"
+"الإنقال النوعي  لسلاسل الإمداد (Supply Chain Pivot): كانت سلسلة الإمداد المتأثرة فرصة للابتكار والبحث عن موردين محليين ومقدمي خدمات الشحن.\n"
+"الجسر المالي (Financial Bridge): أدخلنا تقنيات التكنولوجيا المالية (Fintech) والبلوك تشين (Blockchain) في أنظمتنا المالية.\n"
+"التسارع الرقمي (Digital Acceleration): هنا تفوقت \"أفريقات\". فقد تبنينا التحول الرقمي ووضعنا المعيار للآخرين.\n"
+"بحلول نهاية عام 2020، لم ننجُ فحسب؛ بل ازدهرنا. وقد أثبتت استثماراتنا، المبنية على الأسس المرنة لتمكين المجتمع والاستدامة، أنها الأكثر أماناً وموثوقية."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "250"
+msgstr "٢٥٠"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "400"
+msgstr "٤٠٠"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "5000000"
+msgstr "٥٠٠٠٠٠٠"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<b class=\"o_default_snippet_text\">2016</b>"
+msgstr "<b class=\"o_default_snippet_text\">٢٠١٦</b>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<b class=\"o_default_snippet_text\">2017</b>"
+msgstr "<b class=\"o_default_snippet_text\">٢٠١٧</b>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<b class=\"o_default_snippet_text\">2018</b>"
+msgstr "<b class=\"o_default_snippet_text\">٢٠١٨</b>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<b class=\"o_default_snippet_text\">2019</b>"
+msgstr "<b class=\"o_default_snippet_text\">٢٠١٩</b>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<b class=\"o_default_snippet_text\">2020</b>"
+msgstr "<b class=\"o_default_snippet_text\">٢٠٢٠</b>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid ""
+"<i class=\"fa fa-arrow-right\"/>\n"
+"                                                    <span class=\"ms-2\">Read More</span>"
+msgstr ""
+"<i class=\"fa fa-arrow-right\"/>\n"
+"                                                    <span class=\"ms-2\">اقرأ المزيد</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "<i class=\"fa fa-twitter text-primary\" aria-label=\"Twitter\" title=\"Twitter\"/>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+"<select class=\"form-select s_website_form_input\" style=\"\" name=\"name\" required=\"1\" id=\"ouhux90bqld\">\n"
+"                                                    <option value=\"\" selected=\"selected\"/>\n"
+"                                                    <option value=\"Request for Strategic Investment Opportunities\">Strategic Investment Opportunities</option>\n"
+"                                                    <option value=\"Request for Expert Trading Services\">Expert Trading Services</option>\n"
+"                                                    <option value=\"Request for Expert Procurement for Africa\">Expert Procurement for Africa</option>\n"
+"                                                    <option value=\"Request for Supply Chain Solutions\">Supply Chain Solutions</option>\n"
+"                                                </select>"
+msgstr ""
+"<select class=\"form-select s_website_form_input\" style=\"\" name=\"name\" required=\"1\" id=\"ouhux90bqld\">\n"
+"                                                    <option value=\"\" selected=\"selected\"/>\n"
+"                                                    <option value=\"Request for Strategic Investment Opportunities\">فرص استثمارية استراتيجية</option>\n"
+"                                                    <option value=\"Request for Expert Trading Services\">خدمات تجارية متخصصة</option>\n"
+"                                                    <option value=\"Request for Expert Procurement for Africa\">خدمات مشتريات متخصصة</option>\n"
+"                                                    <option value=\"Request for Supply Chain Solutions\">سلاسل الخدمات الإمداد</option>\n"
+"                                                </select>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Next</span>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                <span class=\"visually-hidden\">Previous</span>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+"<span class=\"fa fa-check-circle\"/>\n"
+"                                                        Thank You For Your Feedback"
+msgstr ""
+"<span class=\"fa fa-check-circle\"/>\n"
+"                                                       شكراً لك على ملاحظاتك"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "<span class=\"flex-grow-1\">How do I track the performance and impact of my investments?</span>"
+msgstr "<span class=\"flex-grow-1\">كيف يمكنني متابعة أداء وتأثير استثماراتي؟</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "<span class=\"flex-grow-1\">How do you manage the risks associated with emerging market investments?</span>"
+msgstr "<span class=\"flex-grow-1\">كيف تقومون بإدارة المخاطر المرتبطة بالاستثمار في الأسواق الناشئة؟</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "<span class=\"flex-grow-1\">How do you select and vet the projects listed on your platform?</span>"
+msgstr "<span class=\"flex-grow-1\">كيف تقومون باختيار وفحص المشاريع المدرجة على منصة إفريقات؟</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "<span class=\"flex-grow-1\">What specific sectors does your platform focus on?</span>"
+msgstr "<span class=\"flex-grow-1\">ما هي القطاعات المحددة التي تركز عليها منصتكم؟</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "<span class=\"flex-grow-1\">Why should I consider investing in African sustainable economies now?</span>"
+msgstr "<span class=\"flex-grow-1\">لماذا يجدر بي التفكير في الاستثمار في الاقتصادات الإفريقية المستدامة الآن؟</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Drive employment</span>"
+msgstr "<span class=\"ms-2\">دفع عجلة التوظيف / خلق فرص العمل</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Empower communities</span>"
+msgstr "<span class=\"ms-2\">تحصين البنى التحتية للأعمال</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Fortify business infrastructures</span>"
+msgstr "<span class=\"ms-2\">تمكين المجتمعات</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Foster knowledge growth</span>"
+msgstr "<span class=\"ms-2\">تعزيز نمو المعرفة</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Grow the enterprise ecosystem</span>"
+msgstr "<span class=\"ms-2\">دفع عجلة النمو المستدام</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"ms-2\">Lead to continual growth</span>"
+msgstr "<span class=\"ms-2\">تنمية النظام البيئي للمؤسسات</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"mt-2 arabic-rtl \">+254 113966666</span>"
+msgstr "<span class=\"mt-2 arabic-rtl \"> 254 113966666+</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"mt-2\">Kenya, 13th Fl Zarafa Tower, Ring Road-Kilimani</span>"
+msgstr "<span class=\"mt-2\">كينيا، الطابق الثالث عشر، برج الزرافة، الطريق الدائري-كليماني</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+"<span class=\"mt-2\">info@afriqat.com\n"
+"                                        </span>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "<span class=\"mx-2\">About Us</span>"
+msgstr "<span class=\"mx-2\">من نحن</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.head_event_blog
+msgid "<span class=\"mx-2\">Blog</span>"
+msgstr "<span class=\"mx-2\">مدونة</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "<span class=\"mx-2\">Services</span>"
+msgstr "<span class=\"mx-2\">الخدمات</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"s_website_form_label_content\">Email Address</span>"
+msgstr "<span class=\"s_website_form_label_content\">البريد الإلكتروني</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"s_website_form_label_content\">Full Name</span>"
+msgstr "<span class=\"s_website_form_label_content\">الاسم الكامل</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"s_website_form_label_content\">Message</span>"
+msgstr "<span class=\"s_website_form_label_content\">الرسالة</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "<span class=\"s_website_form_label_content\">Services</span>"
+msgstr "<span class=\"s_website_form_label_content\">الخدمات</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_contact_us_page
+msgid "<span class=\"text-primary mx-2\">Contact Us</span>"
+msgstr "<span class=\"text-primary mx-2\">تواصل معنا</span>"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "<span class=\"text-white arabic-rtl d-block flip-text\">+254 113966666</span>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "<span class=\"text-white\">info@afriqat.com</span>"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "A powerful catalyst for measurable, long-term economic development."
+msgstr "العمل كمحفز قوي لتحقيق تنمية اقتصادية طويلة الأجل وقابلة للقياس"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"A provider of expertise in trading and strategic investment with the sole\n"
+"                                            aim of contributing to the sustainable economic and social development of\n"
+"                                            Africa by creating and maintaining opportunities that:"
+msgstr ""
+"مُزود للخبرة في مجال التجارة والاستثمار الاستراتيجي بهدف وحيد هو المساهمة في التنمية الاقتصادية\n"
+"والاجتماعية المستدامة لإفريقيا من خلال خلق واستدامة فرص تهدف إلى"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "A provider of expertise in trading and strategic investment with the sole aim of contributing to the sustainable economic and social development of Africa by creating and maintaining opportunities that:"
+msgstr ""
+"مُزود للخبرة في مجال التجارة والاستثمار الاستراتيجي بهدف وحيد هو المساهمة في التنمية الاقتصادية\n"
+"والاجتماعية المستدامة لإفريقيا من خلال خلق واستدامة فرص تهدف إلى"
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_about model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "About"
+msgstr "من نحن"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "About Us"
+msgstr "من نحن"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Accelerating Sustainable Growth"
+msgstr "تسريع النمو المستدام"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Add more stories if needed. Each one is a carousel-item."
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "AfriQat"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid ""
+"AfriQat aims to lead the Sustainable Development in Africa by promoting strategic investment and trading,\n"
+"                                    creating opportunities for its people and paving the way for Africa to spearhead global innovation."
+msgstr "تهدف \"أفريقات\" (AfriQat) إلى قيادة التنمية المستدامة في إفريقيا من خلال تعزيز الاستثمار الاستراتيجي والتجارة، وخلق الفرص لشعوبها، وتمهيد الطريق لإفريقيا لتكون في مقدمة الابتكار العالمي."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"AfriQat has been one of the region's leader economic catalysts.\n"
+"                                            So far, we successfully delivered on our promises thus:"
+msgstr "تُعد أفريقـات واحدة من القوى الاقتصادية الدافعة والرائدة في المنطقة. لقد نجحنا حتى الآن في الوفاء بوعودنا على النحو التالي:"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"AfriQat was founded to do more than just invest; it was founded to build. A future where economic value was intrinsically linked to purpose,\n"
+"                                                        where investing in providing empowering the local farmers was as valuable as trading in commodities.\n"
+"                                                        The guiding principle was to empower rather than to extract. Their first year wasn't spent on deals;\n"
+"                                                        it was spent on research, building partnerships, and defining a new, rigorous \"ESG-A\"\n"
+"                                                        (Environmental, Social, Governance - Africa) framework."
+msgstr ""
+"تأسست \"أفريقات\" (AfriQat) بهدف يتجاوز مجرد الاستثمار؛ فقد تأسست للبناء. تأسست لرسم ملامح مستقبل ترتبط فيه القيمة الاقتصادية جوهرياً بالغاية والهدف، بحيث يكون الاستثمار في تمكين المزارعين المحليين ذا قيمة مماثلة للتجارة في السلع الأساسية. "
+"وكان المبدأ التوجيهي هو التمكين بدلاً من الاستخلاص أو الاستغلال. ولذلك، لم يُقضِ عامهم الأول في إبرام الصفقات، بل قُضِيَ في إجراء البحوث وبناء الشراكات وتحديد إطار عمل جديد وصارم يُعرف بـ \"ESG-A\" (البيئة، والمجتمع، والحوكمة - إفريقيا)."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid ""
+"Africa is currently home to some of the world's fastest-growing economies. By investing now,\n"
+"                                                    you gain early access to \"leapfrog\" technologies—such as off-grid solar and mobile banking—that are rapidly\n"
+"                                                    transforming the continent, offering high growth potential compared to saturated Western markets."
+msgstr ""
+"تحتضن إفريقيا حالياً بعضاً من أسرع الاقتصادات نمواً في العالم. وعن طريق الاستثمار الآن، تكتسب ميزة الوصول المبكر إلى تقنيات سريعة النمو مثل أنظمة الطاقة الشمسية المستقلة عن الشبكة والخدمات المصرفية عبر الهاتف المحمول وهي تقنيات تعيد تشكيل "
+"ملامح القارة بسرعة، وتوفر إمكانات نمو هائلة مقارنةً بالأسواق الغربية المشبعة."
+
+#. module: theme_afriqat
+#: model:theme.website.service,description:theme_afriqat.theme_service_procurement
+msgid ""
+"African projects demand robust, compliant, and locally informed . Our specialized services transform supply chain complexity across the continent into competitive advantage and sustainable value.\n"
+"            "
+msgstr "تتطلب المشاريع الإفريقية خدمات مشتريات قوية ومتوافقة ومُطلعة محلياً. تعمل خدماتنا المتخصصة على تحويل تعقيدات سلسلة الإمداد في جميع أنحاء القارة إلى ميزة تنافسية وقيمة مستدامة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Afriqat aims to contribute to\n"
+"                                                    the sustainable development of\n"
+"                                                    Africa by connecting investors with private business partners and\n"
+"                                                    local communities,\n"
+"                                                    thus growing the continent's opportunities for strategic investment."
+msgstr "تسعى \"أفريقات\" (Afriqat) للمساهمة في التنمية المستدامة لإفريقيا من خلال ربط المستثمرين بالشركاء من قطاع الأعمال الخاص والمجتمعات المحلية، مما يوسع من فرص القارة للاستثمار الاستراتيجي."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"After a year of meticulous planning, we were ready to make our first move. We didn't seek high return megaproject, rather we focused on impact.\n"
+"                                                        By the end of 2017 our first project was the guiding light onwards for future projects demonstrating that financial returns and profound social impact could flow from the same source."
+msgstr ""
+"بعد عام من التخطيط الدقيق، كنا مستعدين لاتخاذ خطوتنا الأولى. لم نسعَ إلى مشاريع عملاقة ذات عائد مرتفع، بل ركزنا بدلاً من ذلك على التأثير.\n"
+"وبحلول نهاية عام 2017، كان مشروعنا الأول بمثابة الضوء الهادي للمشاريع المستقبلية، حيث أثبت أن العوائد المالية والتأثير الاجتماعي العميق يمكن أن بجتمعا معا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "An address must be specified for a map to be embedded"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Another success story description goes here showing how your services helped a client."
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"At AfriQat we contribute\n"
+"                                                    to Africa's trade through a\n"
+"                                                    sophisticated and robust network of partners that link the continent\n"
+"                                                    to\n"
+"                                                    global economy."
+msgstr "في \"أفريقات\" (AfriQat)، نساهم في تعزيز التجارة في القارة الإفريقية عبر شبكة متطورة وقوية من الشركاء تربط القارة بالاقتصاد العالمي."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"At AfriQat, we drive growth in the African\n"
+"                                                    market through an efficient and sophisticated procurement network,\n"
+"                                                    ensuring the seamless sourcing of vital materials and services from\n"
+"                                                    and to the global economy"
+msgstr "ندفع عجلة النمو في السوق الإفريقية عبر شبكة سلاسل إمداد فعالة ومتطورة، مما يضمن التوريد والجريان السلس للمواد والخدمات الحيوية من الاقتصاد العالمي وإليه."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"At AfriQat, we optimize\n"
+"                                                    Africa's commercial landscape by providing streamlined,\n"
+"                                                    tech-driven supply chain solutions that ensure rapid and reliable\n"
+"                                                    global connectivity."
+msgstr "نعمل على تحسين المشهد التجاري الإفريقي عبر توفير حلول سلاسل إمداد مبسطة ومدعمة بالتكنولوجيا، مما يضمن اتصالاً عالمياً سريعاً وفعال."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_details_post_content model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Attachment Link"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Attracting investments that enhance comprehensive development and achieve the Sustainable Development Goals (SDGS)"
+msgstr "جذب استثمارات تعزز التنمية الشاملة وتحقق أهداف التنمية المستدامة (SDGs)"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Beginnings are usually small and humble, but they develop into something great."
+msgstr "عادة ما تكون البدايات صغيرة ومتواضعة، لكنها تتطور لتصبح شيئاً عظيماً"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_post_detail model_terms:theme.ir.ui.view,arch:theme_afriqat.head_event_blog model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Blog"
+msgstr "مدونة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Building a resilient economy through effective procurement\n"
+"                                                        services"
+msgstr "بناء اقتصاد صامد وفعال عبر خدمات مشتريات تواكب العصر"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"By 2019 we were recognized as a development\n"
+"                                                        partner for many investors. AfriQat's impact was noticeable across\n"
+"                                                        the region and signaled to the untapped potentials in Africa."
+msgstr "بحلول عام 2019، تم الاعتراف بنا كشريك تنموي للعديد من المستثمرين. أصبح أثر \"أفريقات\" (AfriQat) ملحوظاً في جميع أنحاء المنطقة، مما أشار إلى الإمكانات غير المستغلة في إفريقيا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "By building sustainable and robust relationships with local and international partners we, at Afriqat, are able to contribute to economic and social growth of Africa"
+msgstr "من خلال بناء علاقات مستدامة وقوية مع الشركاء المحليين والدوليين، نتمكن في أفريقـات من المساهمة في النمو الاقتصادي والاجتماعي لإفريقيا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Capital with African Purpose"
+msgstr "رأس مال ذو رؤية إفريقية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Carefully examined a wide range of investment opportunities that are designed not only to deliver competitive returns but also to provide a measurable and significant economic impact."
+msgstr "اكتشف آفاقاً جديدة للنمو مع مجموعتنا الواسعة من الفرص الاستثمارية المنتقاة بعناية فائقة. نحن لا نقدم مجرد مشاريع، بل نقدم حلولاً استثمارية ذكية صُممت خصيصاً لتمنحك أعلى مستويات العائد على الاستثمار في السوق."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Carousel indicator"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Clients Number"
+msgstr "رقم العملاء"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.template_header_mobile_style
+msgid "Close"
+msgstr "اغلاق"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Collaboration"
+msgstr "التعاون"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+"Communication is front and center to our activities.\n"
+"                                That is why value your inquires and feedback. They are the drive for our continual development and betterment."
+msgstr "التواصل هو جوهر أنشطتنا. ولهذا السبب، فإننا نُقدّر استفساراتكم وملاحظاتكم. إنها القوة الدافعة لتطورنا وتحسُّننا المستمر."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Company Name One"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Company Name Three"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Company Name Two"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Completed Projects"
+msgstr "المشاريع المنجزة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Compliance and De-Risking"
+msgstr "الامتثال  بالمعاير والقوانين والحد من المخاطر"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Compliance and Ethical Sourcing Assurance"
+msgstr "ضمان الامتثال لمعاير الجودة وتوريد المواد الملتزم باللوائح والقوانين"
+
+#. module: theme_afriqat
+#: model:theme.website.service,teaser:theme_afriqat.theme_service_procurement
+msgid "Connect with the right suppliers for your specific business needs"
+msgstr "للربط مع الموردين المناسبين لتلبية احتياجات عملك المحددة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.inherit_language_selector_contact
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Contact Us"
+msgstr "تواصل معنا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_details_post_content model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Copy Link"
+msgstr "نسخ الرابط"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Copyright © 2025. Afriqat"
+msgstr "حقوق النشر © 2025. أفريقات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Cost Optimization and Reinvestment"
+msgstr "ضبط التكاليف وإعادة الاستثمارالمربح"
+
+#. module: theme_afriqat
+#. odoo-javascript
+#: code:addons/theme_afriqat/static/src/builder/footer.xml:0
+#, python-format
+msgid "Custom Theme"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "De-Risking African Markets"
+msgstr "الحد من التأثير السلبي للمخاطر المالية على الأسواق الإفريقية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Delivering resilient, optimized, and compliant supply chain solutions across Africa for timely, cost-effective delivery of critical resources essential for sustainable economic growth."
+msgstr "حلول سلاسل إمداد مرنة ومُحسَّنة وممتثلة للمعايير في جميع أنحاء إفريقيا، لضمان تسليم الموارد الحيوية في الوقت المحدد وبأعلى كفاءة من حيث التكلفة، وهو أمر ضروري لتحقيق النمو الاقتصادي المستدام."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Developing innovative solutions to support businesses and\n"
+"                                                    medium-sized enterprises in Africa"
+msgstr "تطوير حلول مبتكرة لدعم الأعمال التجارية والشركات الصغيرة والمتوسطة في إفريقيا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Effectively channeling international liquidity and investment directly into high-impact African sectors."
+msgstr "توجيه السيولة والاستثمارات الدولية بفعالية وبشكل مباشر نحو القطاعات الإفريقية ذات التأثير العالي."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Empowerment through strategic investment"
+msgstr "التمكين عبر الاستثمار الاستراتيجي"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Enhanced Project Timelines"
+msgstr "تحسين سير عمل الجداول الزمنية للمشاريع"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Ensuring accountability, reporting, and creating lasting value for clients and local partners."
+msgstr "ضمان المساءلة وإعداد التقارير، وخلق قيمة دائمة للعملاء والشركاء المحليين."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Ensuring de-risked execution that upholds ethical standards (ESG) and protects the organization's reputation."
+msgstr "ضمان تنفيذ الأعمال مع الحد من المخاطر، بما يرسخ المعايير الأخلاقية (المعايير البيئية والاجتماعية والحوكمة - ESG) ويحمي سمعة المؤسسة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Ensuring procured goods and services meet high standards of quality, cost-effectiveness, and ethics."
+msgstr "ضمان استيفاء السلع والخدمات الموردة لمعايير عالية من الجودة وفعالية التكلفة والأخلاقيات."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Enter your email address"
+msgstr "أدخل عنوان بريدك الإلكتروني"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Enter your full name"
+msgstr "أدخل اسمك الكامل"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Enter your message"
+msgstr "أدخل رسالتك"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"Everything we do is done with our vision in perspective, in other words\n"
+"                                    it is the guiding principle for us, and our mission is our modus operandi\n"
+"                                    for realizing that vision."
+msgstr ""
+"الرؤية هي الصورة المستقبلية الملهمة التي تطمح المنظمة إلى تحقيقها. هي أكثر من مجرد هدف؛ إنها حالة الوجود المرغوبة في الأفق البعيد\"، يؤسس لفهم الرؤية كـكيان استراتيجي. بعبارة أخرى: الرؤية هي الإجابة على سؤال: \"لماذا يجب أن نهتم بوجودنا؟"
+"\" إنها الهدف النهائي الذي يبرر كل جهد، ويوجه كل مسار عمل، ويشكل ثقافة المنظمة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Execution"
+msgstr "وكيف نقوم بتطبيقه"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Execution Process"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Expert\n"
+"                                                    Procurement for Africa"
+msgstr "خدمات مشتريات متخصصة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Expert Procurement"
+msgstr "خدمات مشتريات متخصصة"
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services_procurement model:theme.website.service,name:theme_afriqat.theme_service_procurement
+msgid "Expert Procurement for Africa"
+msgstr "خدمات مشتريات متخصصة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Expert Trading\n"
+"                                                    Services"
+msgstr "خدمات تجارية متخصصة"
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services_trading model:theme.website.service,name:theme_afriqat.theme_service_trading_services model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Expert Trading Services"
+msgstr "خدمات تجارية متخصصة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Facebook"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Filter"
+msgstr "المرشح"
+
+#. module: theme_afriqat
+#: model:theme.website.service,teaser:theme_afriqat.theme_service_strategic_investment
+msgid "Focus on high potential projects that are guaranteed to drive growth"
+msgstr "التركيز على المشاريع ذات الإمكانات العالية المضمونة لدفع عجلة النمو"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Focusing on seamless, reliable goods movement across borders and challenging terrains."
+msgstr "التركيز على حركة البضائع الانسيابية والموثوقة عبر الحدود والتضاريس الوعرة"
+
+#. module: theme_afriqat
+#: model:theme.website.service,description:theme_afriqat.theme_service_supply_chain
+msgid ""
+"For success in Africa, you need an optimized, resilient supply chain. We provide end-to-end Integrated Supply Chain Solutions to streamline your operations, reduce costs, and ensure reliable flow of goods and services.\n"
+"            "
+msgstr "لتحقيق النجاح في إفريقيا، أنت بحاجة إلى سلسلة إمداد محسّنة ومرنة. نحن نقدم حلول سلسلة إمداد متكاملة وشاملة لتبسيط عملياتك، وتقليل التكاليف، وضمان تدفق موثوق للسلع والخدمات."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Fostering Knowledge Advancement"
+msgstr "تعزيز نمو المعرفة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Fostering Local Economic Integration"
+msgstr "تعزيز التكامل الاقتصادي المحلي"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid "Frequently Asked Questions"
+msgstr "الأسئلة المتداولة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Get In Touch"
+msgstr "تواصل معنا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Global Capital Mobilization"
+msgstr "تحريك رؤوس الأموال العالمية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Global Sourcing and Ethical Vetting"
+msgstr "التوريد العالمي والتدقيق الأخلاقي"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Going beyond traditional trading by not only focuses on immediate gains but also emphasizes the importance of fostering growth that is sustainable and beneficial for the continent in the long run."
+msgstr "نسعى إلى تجاوز أساليب التجارة التقليدية والنمطية، وذلك من خلال تبني رؤية جديدة تركز بشكل جوهري على تعزيز النمو المستدام والشامل، بما يضمن تحقيق منافع حقيقية للقارة ومستقبل اقتصادي مزدهر على المدى الطويل."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_contact_us_page model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_custom_service_page
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_post_detail model_terms:theme.ir.ui.view,arch:theme_afriqat.head_event_blog model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Identifying and carefully examining high-impact investment opportunities in Africa."
+msgstr "تحديد وفحص الفرص الاستثمارية عالية التأثير في إفريقيا بعناية فائقة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Identifying and qualifying global materials or equipment, aligning with quality and sustainability goals."
+msgstr "تحديد وتأهيل المواد أو المعدات العالمية، بما يتماشى مع أهداف الجودة والاستدامة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Impact Reporting &amp; Exit Strategy"
+msgstr "تقارير الأثر واستراتيجية الخروج"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Implementation &amp; Value Creation"
+msgstr "التنفيذ وخلق القيمة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Inclusivity"
+msgstr "الشمولية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Incorporating local suppliers, logistics, and labor into the supply chain process."
+msgstr "دمج الموردين المحليين والخدمات اللوجستية والعمالة ضمن عمليات سلاسل الإمداد."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Innovation"
+msgstr "الابتكار"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Innovative solutions for tomorrow's Africa"
+msgstr "حلول سلاسل الإمداد المبتكرة لإفريقيا الغد"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Integrated Logistics and Customs Management"
+msgstr "الخدمات اللوجستية المتكاملة وإدارة الجمارك"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Integrated Logistics and Risk Management"
+msgstr "إعداد الخدمات اللوجستية المتكاملة وإدارة المخاطر"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Integrated Reporting &amp; Feedback Loop"
+msgstr "إعداد التقارير والمتابعة النهائية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Invest in Africa's Next Economy"
+msgstr "استثمر في اقتصاد إفريقيا القادم"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Investment Opportunities"
+msgstr "فرص استثمارية استراتيجية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Investor Matching &amp; Structuring"
+msgstr "التوفيق بين المستثمرين وهيكلة الصفقات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Kenya, 13th Fl Zarafa Tower, Ring Road-Kilimani"
+msgstr "كينيا، الطابق الثالث عشر، برج الزرافة، الطريق الدائري-كليماني"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Laying the foundation"
+msgstr "وضع الأساس"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Leading Africa's economic growth through innovative trading"
+msgstr "قيادة النمو الاقتصادي في إفريقيا عبر الحلول التجارية المبتكرة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "Learn More"
+msgstr "معرفة المزيد"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "LinkedIn"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Liquidity Mobilization &amp; Optimized Execution"
+msgstr "تحريك السيولة والتنفيذ الأمثل"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Managing all complex, multi-modal logistics, from sourcing and quality assurance to customs clearance and last-mile delivery."
+msgstr "إدارة كافة الخدمات اللوجستية المعقدة ومتعددة الوسائط، بدءاً من التوريد وضمان الجودة، ووصولاً إلى التخليص الجمركي وخدمات التوصيل للميل الأخير."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Managing the complex journey of goods from the international supplier to the project site."
+msgstr "إدارة الرحلة المعقدة للبضائع من المورد الدولي وصولاً إلى موقع المشروع."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Map"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Matching vetted opportunities with suitable capital sources and structuring deals to maximize returns and impact."
+msgstr "مواءمة الفرص المدروسة مع مصادر رأس المال المناسبة، وهيكلة الصفقات لتعظيم العوائد والأثر."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Mission"
+msgstr "الرسالة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Mission image"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Mitigating the unique financial and regulatory risks associated with operating in diverse African markets."
+msgstr "تخفيف المخاطر المالية والتنظيمية الفريدة المرتبطة بالعمل في الأسواق الإفريقية المتنوعة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Move share section to top on mobile"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Needs Assessment and Solution Design"
+msgstr "تقييم الاحتياجات وتصميم الحلول  الموائمة لها"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Next"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "No blog found"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Opportunity Sourcing &amp; Due Diligence"
+msgstr "استكشاف الفرص والعناية الواجبة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Optimized Resource Allocation"
+msgstr "تخصيص الموارد الأمثل"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Optimizing cost and securing favorable terms through consolidated purchasing power."
+msgstr "تحسين التكاليف وضمان الحصول على شروط تفضيلية من خلال القوة الشرائية المجمعة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Others"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Our Expert Export Procurement Services are meticulously designed to manage the intricate complexities involved in both international and national sourcing. We handle every aspect of logistics and customs with precision and expertise."
+msgstr "صُممت خدماتنا المتخصصة في مشتريات التصدير بعناية فائقة لإدارة التعقيدات الدقيقة التي تنطوي عليها عمليات التوريد على المستويين الدولي والمحلي. حيث نتولى إدارة كافة الجوانب اللوجستية والإجراءات الجمركية بمنتهى الدقة والخبرة."
+
+#. module: theme_afriqat
+#: model:theme.website.service,description:theme_afriqat.theme_service_trading_services
+msgid ""
+"Our Expert Trading Services are designed to provide institutional and high-net-worth clients with a decisive edge in global markets. We employ a sophisticated blend of advanced technology, proprietary research, and experienced human "
+"judgment to navigate market dynamics.\n"
+"            "
+msgstr ""
+"صُممت خدماتنا التجارية المتخصصة لتزويد العملاء من المؤسسات والأفراد ذوي الملاءة المالية العالية بـميزة حاسمة في الأسواق العالمية. نستخدم مزيجاً متطوراً من التقنيات المتقدمة والبحوث الخاصة والخبرة البشرية للحكم على ديناميكيات السوق والتنقل "
+"فيها."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Our Offerings"
+msgstr "ما نقدمه"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.website_partner
+msgid "Our Partners"
+msgstr "شركاؤنا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid ""
+"Our focus is on sectors driving sustainable change, ensuring the investment delivers\n"
+"                                both competitive financial returns and measurable economic progress."
+msgstr "ينصب تركيزنا على القطاعات التي تقود التغيير المستدام، مما يضمن تحقيق الاستثمار لعوائد مالية تنافسية وتقدم اقتصادي ملموس."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid ""
+"Our primary focus is on high-impact sectors including Renewable Energy (solar, wind, and hydro), Sustainable\n"
+"                                                    Agriculture (Agri-Tech and food security), and Green Infrastructure.\n"
+"                                                    These areas offer the strongest combination of tangible asset backing and long-term demand."
+msgstr ""
+"ينصب تركيزنا الأساسي على القطاعات عالية التأثير، وتشمل الطاقة المتجددة (الشمسية، والرياح، والكهرومائية)، والزراعة المستدامة (التكنولوجيا الزراعية والأمن الغذائي)، والبنية التحتية الخضراء. حيث توفر هذه المجالات أقوى مزيج من الدعم بالأصول "
+"الملموسة والطلب طويل الأجل."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid ""
+"Our team will message you back as soon as possible.\n"
+"                                                        <br/>\n"
+"                                                        In the meantime we invite you to visit our"
+msgstr ""
+"سيتواصل معك فريقنا في أقرب وقت ممكن.\n"
+"                                                        <br/>\n"
+"                                                        وفي الوقت نفسه، ندعوك لزيارة موقعنا الإلكتروني."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"Our values are integrated into every step we take, every project we\n"
+"                                            undertake, and every promise we make."
+msgstr ""
+"تتكامل قيمنا في كل خطوة نخطوها، وكل مشروع نقوم به، وكل وعد نقطعه.\n"
+"قيمنا الأساسية:"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Our vision and mission"
+msgstr "رؤيتنا ورسالتنا"
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services_overview
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.website_partner
+msgid "Partner"
+msgstr "شريك"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid ""
+"Partner with us to build a resilient, profitable portfolio that actively\n"
+"                                contributes to sustainable African development."
+msgstr "شركاؤك لبناء محفظة استثمارية متينة ومربحة، تساهم بفعالية في تحقيق التنمية المستدامة في إفريقيا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Performance Monitoring &amp; Compliance"
+msgstr "مراقبة الأداء والامتثال"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Performance Review and Capacity Building"
+msgstr "مراجعة الأداء وبناء القدرات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Previous"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Project Delivery and Final Reconciliation"
+msgstr "تسليم المشروع والتسوية النهائية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Projects Completed"
+msgstr "المشاريع المنجزة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Providing transparency to clients and using data to refine future strategies, optimizing for both profit and impact."
+msgstr "توفير الشفافية للعملاء واستخدام البيانات لتطوير الاستراتيجيات المستقبلية، مما يحقق التحسين الأمثل لكل من الربحية والأثر"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Quick Links"
+msgstr "روابط سريعة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "Read More"
+msgstr "اقرأ المزيد"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_recent_blogs
+msgid "Recent Blogs"
+msgstr "المدونات الأخيرة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Reducing total supply chain costs and losses through optimized routing, efficient inventory management, and reduced waste."
+msgstr "خفض تكاليف وخسائر سلاسل الإمداد من خلال تحسين المسارات، والإدارة الفعالة للمخزون، والحد من الهدر."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_details_post_content
+msgid "Related Articles"
+msgstr "مقالات ذات صلة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Rigorous monitoring of financial and impact performance, culminating in a planned exit."
+msgstr "المراقبة الدقيقة للأداء المالي والأثر المحقق، وصولاً إلى خروج مخطط له."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Rigorous reporting ensuring compliance with sustainability mandates."
+msgstr "إعداد تقارير دقيقة لضمان الالتزام بمتطلبات ومعايير الاستدامة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "SMEs are the driving engine for the economical growth of the African region, that is why they are the primary focus of Afriqat"
+msgstr "تُعد الشركات الصغيرة والمتوسطة هي القوة الدافعة للنمو الاقتصادي في المنطقة الإفريقية، ولذلك فهي تمثل التركيز الأساسي لـ \"أفريقـات\""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content model_terms:theme.ir.ui.view,arch:theme_afriqat.template_header_searchbar
+msgid "Search"
+msgstr "بحث"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Search..."
+msgstr "بحث..."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Securing optimal pricing to reduce procurement costs, directly enabling increased capital reinvestment into sustainable African development."
+msgstr "ضمان الحصول على الأسعار المثلى لخفض تكاليف المشتريات، مما يتيح بشكل مباشر زيادة إعادة استثمار رأس المال في التنمية المستدامة في إفريقيا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "Service Image"
+msgstr ""
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_custom_service_page model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Services"
+msgstr "الخدمات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Share on Facebook"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Share on LinkedIn"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Share on Twitter"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_details_post_content model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Share on WhatsApp"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_details_post_content model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Share to"
+msgstr "مشاركة الى"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Social responsibility"
+msgstr "المسؤولية الاجتماعية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"Spearheading and actively promoting strategic investment opportunities,\n"
+"                                            expert trading practices, and innovative employment solutions throughout the region."
+msgstr ""
+"نحن نتبنى دوراً قيادياً في تحويل المشهد الاقتصادي الإقليمي من خلال التركيز على ثلاث ركائز مترابطة، بهدف تحقيق نمو مستدام ومؤثر في جميع أنحاء المنطقة. تتمثل مهمتنا في تولي قيادة وتعزيز فرص الاستثمار الاستراتيجي، والممارسات التجارية المتخصصة، "
+"وحلول التوظيف المبتكرة بشكل فعال في جميع أنحاء المنطقة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Stay informed with the latest updates"
+msgstr "ابق على اطلاع بآخر التحديثات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Story 1"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Story 2"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Story 3"
+msgstr ""
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services_strategic_investment model:theme.website.service,name:theme_afriqat.theme_service_strategic_investment model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Strategic Investment Opportunities"
+msgstr "فرص استثمارية استراتيجية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Strategic Negotiation and Contract Finalization"
+msgstr "التفاوض الاستراتيجي وإتمام العقود"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Strategy Formulation &amp; Sustainable Targeting"
+msgstr "وضع استراتيجية الإستدامة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Strategy Meets African Opportunity"
+msgstr "حين تلتقي الاستراتيجية بالفرص"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Strengthening strategic partnerships with the private sector and\n"
+"                                                    local\n"
+"                                                    communities to promote economic and social growth"
+msgstr "تعزيز الشراكات الاستراتيجية مع القطاع الخاص والمجتمعات المحلية لدفع النمو الاقتصادي والاجتماعي"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "Submit"
+msgstr "إرسال"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template
+msgid "Submitting the final verified delivery and reconciliation of all procurement activities."
+msgstr "تقديم التسليم النهائي الموثق وتسوية كافة أنشطة المشتريات."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Success Stories"
+msgstr "قصص النجاح"
+
+#. module: theme_afriqat
+#: model:theme.website.service,teaser:theme_afriqat.theme_service_trading_services
+msgid "Successfully navigate the complexities of the African market"
+msgstr "للتنقل بنجاح عبر تعقيدات السوق الإفريقية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Supplier Engagement and Compliance"
+msgstr "إشراك الموردين والامتثال  للمعاير والقوانين المطبقة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid ""
+"Supply Chain\n"
+"                                                    Solutions"
+msgstr "سلاسل الخدمات الإمداد"
+
+#. module: theme_afriqat
+#: model:theme.website.menu,name:theme_afriqat.menu_services_supply_chain model:theme.website.service,name:theme_afriqat.theme_service_supply_chain model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Supply Chain Solutions"
+msgstr "سلاسل الخدمات الإمداد"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid "Supporting the investee to ensure successful execution, growth, and capital protection."
+msgstr "دعم الجهة المستثمر فيها لضمان نجاح التنفيذ، وتحقيق النمو، وحماية رأس المال."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Sustainability"
+msgstr "الاستدامة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Tags"
+msgstr "العلامات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.theme_custom_footer
+msgid "Thanks"
+msgstr "شكرا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "The First Light"
+msgstr "الضوء الأول"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "The Impact"
+msgstr "تحقيق الأثر"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "The Test of Resilience"
+msgstr "اختبار المرونة والصمود"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "The Upscale"
+msgstr "التوسع والارتقاء"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "The path to excellence is better walked together"
+msgstr "الطريق إلى التميز يُسلك على نحو أفضل معاً."
+
+#. module: theme_afriqat
+#: model:ir.model,name:theme_afriqat.model_theme_utils
+msgid "Theme Utils"
+msgstr "أدوات السمة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.procurement_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid ""
+"This is the success story description. You can write the full summary of the project\n"
+"                                                    or impact here."
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.supply_chain_details_template
+msgid "Thoroughly understanding the client's operational landscape and specific needs across Africa"
+msgstr "يتم ذلك من خلال الفهم الشامل للمشهد التشغيلي للعميل واحتياجاته المحددة في جميع أنحاء إفريقيا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"To push the frontiers of sustainable development in Africa by leveraging\n"
+"                                            the rich natural resources, diverse cultures, and vibrant communities of the region"
+msgstr "نحن ملتزمون بالعمل كقوة دافعة نحو مستقبل أكثر ازدهارًا ومرونة للقارة الإفريقية بأكملها. يتمحور هدفنا حول دفع حدود التنمية المستدامة في إفريقيا عبر تبني منهجية شاملة ومبتكرة تستغل الإمكانات الهائلة وغير المستغلة في المنطقة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.template_header_mobile_style
+msgid "Toggle navigation"
+msgstr ""
+
+#. module: theme_afriqat
+#: model:theme.website.service,teaser:theme_afriqat.theme_service_supply_chain
+msgid "Transport your goods seamlessly across borders and with maximum efficiency and minimal hassle"
+msgstr "لنقل بضائعك بسلاسة عبر الحدود وبأقصى قدر من الكفاءة والحد الأدنى من المتاعب"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Trending Articles"
+msgstr "المقالات الشائعة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_share_top_mobile
+msgid "Twitter"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.trading_services_details_template
+msgid "Uniting technology and expertise are used to move capital efficiently."
+msgstr "الجمع بين التكنولوجيا والخبرات لنقل رؤوس الأموال بكفاءة عالية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_blog_content
+msgid "Untitled Post"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_recent_blogs
+msgid "View All"
+msgstr "عرض الكل"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "View Services"
+msgstr "عرض الخدمات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Vision"
+msgstr "الرؤية"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Vision image"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "We Aim To"
+msgstr "نعمل في إفريقات على تحقيق الأهداف التالية:"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "We aim to"
+msgstr "نعمل في إفريقات على تحقيق الأهداف التالية:"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "We approach challenges as opportunities in disguise"
+msgstr "نتعامل مع التحديات بوصفها فرصاً مقنّعة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "We build for the future, we build for growth, and we build for continuity."
+msgstr "نحن نبني من أجل المستقبل، نبني من أجل النمو، ونبني من أجل الاستمرارية."
+
+#. module: theme_afriqat
+#: model:theme.website.service,description:theme_afriqat.theme_service_strategic_investment
+msgid ""
+"We connect mission-aligned investors with high-potential opportunities that drive both significant financial returns and measurable, sustainable economic growth across the continent. Our focus is on strategic sectors that form the bedrock "
+"of a modern, resilient African economy.\n"
+"            "
+msgstr ""
+"نربط المستثمرين المتوافقين مع مهمتنا بفرص ذات إمكانات عالية تحقق كلاً من عائدات مالية كبيرة ونمواً اقتصادياً مستداماً وقابلاً للقياس في جميع أنحاء القارة. ينصب تركيزنا على القطاعات الاستراتيجية التي تشكل حجر الزاوية لاقتصاد إفريقي حديث ومرن."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid ""
+"We employ a rigorous due diligence process that evaluates both financial viability and environmental impact.\n"
+"                                                    Every project is screened against global ESG (Environmental, Social, and Governance) standards to ensure your\n"
+"                                                    capital supports genuine sustainable development while targeting competitive market returns."
+msgstr ""
+"نتبع عملية صارمة للعناية الواجبة (Due Diligence) تقوم بتقييم كل من الجدوى المالية والأثر البيئي. حيث يخضع كل مشروع للتدقيق وفقاً للمعايير العالمية للحوكمة والمسؤولية البيئية والاجتماعية (ESG)، وذلك لضمان توجيه رأس مالكم لدعم التنمية "
+"المستدامة الحقيقية، مع استهداف تحقيق عوائد سوقية تنافسية في الوقت ذاته."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid ""
+"We offer a range of services that enable individuals to be part of a sustainable economic\n"
+"                                growth by providing trade and investment opportunities for small and\n"
+"                                medium-sized businesses."
+msgstr "\"نقدم مجموعة من الخدمات التي تُمكّن الأفراد من أن يكونوا جزءاً من نمو اقتصادي مستدام، وذلك من خلال توفير فرص التجارة والاستثمار للشركات الصغيرة والمتوسطة.\" يحدد مهمتنا في بناء جسر يربط الأفراد بالفرص الاقتصادية الواعدة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.strategic_investment_details_template
+msgid ""
+"We offer access to exclusive, de-risked opportunities in Africa, underpinned by\n"
+"                                deep local intelligence and a commitment to measurable impact."
+msgstr "نتيح لك الوصول إلى فرص حصرية ومنخفضة المخاطر في إفريقيا، مدعومة برؤى محلية عميقة والتزام بتحقيق أثر ملموس وقابل للقياس."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid ""
+"We prioritize capital preservation by diversifying across multiple stable regions and sectors. Additionally, we use currency hedging strategies and partner with insured,\n"
+"                                                    regulated local custodians to mitigate political and exchange rate risks, ensuring your portfolio remains secure."
+msgstr ""
+"نمنح الأولوية للحفاظ على رأس المال من خلال التنويع عبر عدة مناطق وقطاعات مستقرة. وعلاوة على ذلك، نستخدم استراتيجيات التحوط للعملات (Currency Hedging)، كما نتعاون مع أمناء حفظ محليين (Custodians) خاضعين للرقابة ومشمولين بالتأمين، وذلك للحد "
+"من المخاطر السياسية ومخاطر أسعار الصرف، مما يضمن بقاء محفظتكم الاستثمارية آمنة."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "We promote projects that are in line with Sustainable Development Goals"
+msgstr "نعمل على ترويج المشاريع التي تتوافق مع أهداف التنمية المستدامة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "We provide a comprehensive portfolio of services focused on advancing SMEs performance, strengthening investment opportunities, and supporting initiatives that contribute to sustainable economic growth in Africa."
+msgstr "نوفر مجموعة من الخدمات المتكاملة التي تهدف إلى دعم نجاح الشركات الصغيرة والمتوسطة، تعزيز إمكانات الفرص الاستثمارية ودعم المبادرات التي تسهم في تحقيق نمو اقتصادي مستدام في إفريقيا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "We take a community-first approach in all our projects"
+msgstr "نتبنى نهجاً يضع المجتمع أولاً في جميع مشاريعنا."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "We..."
+msgstr "نحن..."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "Welcoming, respecting, and leveraging diverse perspectives"
+msgstr "نرحب بالآراء المتنوعة ونحترمها ونستفيد منها."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "What We Excel At"
+msgstr "ما نتميز به هو أننا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "What We Have Accomplished"
+msgstr "ما حققناه"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "What We Offer"
+msgstr "خدماتنا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid "What we stand for"
+msgstr "ما نمثله"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "Who We Are"
+msgstr "عن أفريقات"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template
+msgid ""
+"With the first project's success, 2018 was the year of scaling attracting significant co-investment from other Gulf institutions. We branched off to several sectors across the continent including Agri-Tech, Water Treatment, and General "
+"Trading. Yet we stayed steadfast committed to our vision,\n"
+"                                                        i.e. growth is in tandem with social impact."
+msgstr ""
+"مع نجاح المشروع الأول، كان عام 2018 هو عام التوسع في نطاق العمل وجذب استثمارات مشتركة وهامة من مؤسسات خليجية أخرى. تفرعنا إلى عدة قطاعات عبر القارة، بما في ذلك التقنية الزراعية (Agri-Tech)، ومعالجة المياه، والتجارة العامة. ومع ذلك، بقينا "
+"ملتزمين بثبات برؤيتنا، وهي أن النمو يسير جنباً إلى جنب مع التأثير الاجتماعي."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_home_page
+msgid "Years of Experience"
+msgstr "سنوات من الخبرة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_frequently_questions
+msgid ""
+"You will have access to a secure 24/7 digital dashboard. This platform provides real-time updates on your financial returns (\n"
+"                                                    dividends and capital appreciation) alongside tangible impact metrics,\n"
+"                                                    such as carbon emissions reduced or local jobs created."
+msgstr ""
+"ستتاح لكم إمكانية الدخول إلى لوحة تحكم رقمية آمنة تعمل على مدار الساعة (24/7). وتوفر هذه المنصة تحديثات لحظية حول عوائدكم المالية (توزيعات الأرباح ونمو رأس المال)، جنباً إلى جنب مع مقاييس الأثر الملموسة، مثل خفض انبعاثات الكربون أو فرص "
+"العمل المحلية التي تم توفيرها."
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_contact_us_page model_terms:theme.ir.ui.view,arch:theme_afriqat.afriqat_custom_service_page
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.blog_post_detail model_terms:theme.ir.ui.view,arch:theme_afriqat.head_event_blog model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "breadcrumb"
+msgstr ""
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.aboutus_template model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "knowledge Enhancement"
+msgstr "تعزيز نمو المعرفة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "knowledge enhancement"
+msgstr "تعزيز نمو المعرفة"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.services_template
+msgid "our services"
+msgstr "خدماتنا"
+
+#. module: theme_afriqat
+#: model_terms:theme.ir.ui.view,arch:theme_afriqat.website_get_in_touch
+msgid "website"
+msgstr ""

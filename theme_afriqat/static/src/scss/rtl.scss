@@ -1,0 +1,61 @@
+// Global Arabic font: IBM Plex Sans Arabic for RTL
+
+body {
+  .o_rtl {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+  }
+}
+
+.o_rtl {
+  h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+  }
+
+  .btn-more, .offer-link, .provider-btn, .Accomplished-btn, #footerQuickLinks, .icon-service, .blog-btn {
+    svg {
+      transform: rotate(180deg);
+    }
+  }
+
+  .carousel-control-prev-icon, .carousel-control-next-icon {
+    transform: rotate(180deg);
+
+  }
+
+  .carousel-indicators, .Strengthening, .js_subscribe_btn, .btn-carousel {
+    svg {
+      transform: rotate(120deg);
+    }
+  }
+
+  .flip-text {
+    unicode-bidi: bidi-override;
+
+  }
+
+  .info-badge {
+
+    &--left {
+      left: auto;
+      right: -30px;
+    }
+
+    &--right {
+      right: auto;
+      left: -30px;
+    }
+  }
+
+  .rtl-heading {
+    max-width: 388px !important;
+  }
+
+  .arabic-rtl {
+    direction: rtl;
+  }
+
+  .circle {
+    margin-left: -20%;
+  }
+
+}

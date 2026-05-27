@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Consulting Service Template -->
+
+    <template
+            id="theme_service_view_consulting_services"
+            name="Digital Marketing Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h3 class="h4 mb64 text-center">Explore Our Consulting Services</h3>
+                <h3 class="h4 mb64">1/Marketing Strategy Consulting</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Effective Brand Strategy
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Want to build a strong, memorable brand that increases presence?
+                            <br />
+                            Our effective brand strategy services help define your unique identity and craft compelling
+                            messaging that aligns all touchpoints to ensure consistency and connection with your target
+                            audience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <div class="img__has_line_left-z-0 h-100">
+                            <img decoding="async" loading="lazy" class="object-fit-cover h-100 position-relative"
+                                 src="/theme_pearl_pixels/static/src/images/services/consulting_services/txt-img-1.webp"
+                                 alt="Efficient Web Design and Development" style="z-index: 2;" />
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="mb64 text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Innovative Digital Marketing Strategy
+                            </h4>
+                            <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                Elevate your Brand's reach and unlock new growth opportunities by leveraging
+                                cutting-edge digital marketing techniques that combine interactive content, influencing
+                                visuals, and data analytics to build brand awareness, increase customer retention, and
+                                maximize online visibility.
+                            </p>
+                        </div>
+                        <div class="text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Traditional Marketing Strategy
+                            </h4>
+                            <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                Reach a diverse audience with an interactive traditional marketing strategy that blends
+                                effective marketing techniques and tools that will help you to build brand awareness,
+                                foster consumer trust, and drive conversions through familiar, established channels.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white text-secondary pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <h4 class="mb64">2/Business Consulting</h4>
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72">
+                            <h5 class="mb16">
+                                Business Growth Strategies
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                Explore your business's potential with growth strategies designed to maximize
+                                profitability, enhance operational efficiency, and create long-term success.
+                                Achieve scalability and long-term success through effective planning and market-driven
+                                approaches with Pearl Pixel's business growth innovative strategies.
+                            </p>
+                        </div>
+                        <div>
+                            <h5 class="mb16">
+                                Business Process Optimization
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                Our effective services help you enhance your organization's performance by optimizing
+                                business processes for greater efficiency and cost savings… Adopt our smart solutions
+                                and create a more agile, scalable, and responsive organization.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/consulting_services/txt-img-2.webp"
+                             alt="Business Process Optimization" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="additional_single_service_section bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="text-center">
+                    <h5 class="mb16 text-white">
+                        Business Plan Development
+                    </h5>
+                    <p class="leading-[30px] h6 fw-normal pe-1">
+                        Create a clear, actionable roadmap for your business with our comprehensive business plan
+                        development solutions, which will help you conduct interactive market analysis and craft a
+                        strategic plan that aligns your goals, resources, and tactics for sustainable growth and
+                        success.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Consulting Services Record -->
+
+    <record
+            id="theme_service_consulting_services"
+            model="theme.website.service"
+    >
+        <field name="name">Consulting Services</field>
+        <field name="sequence">34</field>
+        <field name="view_id" ref="theme_service_view_consulting_services" />
+        <field name="description">
+            <![CDATA[Our customized expert Marketing Strategy and Business Consulting are designed to help you achieve sustainable success by driving effective marketing efficiency and streamlining your operations to elevate your business performance.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 18.285H30.48V19.815H32V18.285Z" fill="#F1F1F1"/>
+          <path d="M30.4802 16.765H27.4302V18.285H30.4802V16.765Z" fill="#F1F1F1"/>
+          <path d="M28.9502 13.715H27.4302V15.245H28.9502V13.715Z" fill="#F1F1F1"/>
+          <path d="M22.8598 15.245V12.195H21.3398V10.665H19.8098V7.62503H21.3398V6.09503H27.4298V7.62503H28.9498V13.715H30.4798V4.57502H28.9498V3.04502H27.4298V1.52502H21.3398V3.04502H19.8098V4.57502H18.2898V9.14503H13.7198V4.57502H12.1898V3.04502H10.6698V1.52502H4.56979V3.04502H3.04979V4.57502H1.52979V13.715H3.04979V7.62503H4.56979V6.09503H10.6698V7.62503H12.1898V10.665H10.6698V12.195H9.14979V15.245H4.56979V16.765H9.14979V22.855H10.6698V15.245H12.1898V13.715H19.8098V15.245H21.3398V22.855H22.8598V16.765H27.4298V15.245H22.8598Z" fill="#F1F1F1"/>
+          <path d="M25.9099 28.9551H24.3799V30.4751H25.9099V28.9551Z" fill="#F1F1F1"/>
+          <path d="M24.3799 27.4351H22.8599V28.9551H24.3799V27.4351Z" fill="#F1F1F1"/>
+          <path d="M22.8601 25.905H19.8101V27.435H22.8601V25.905Z" fill="#F1F1F1"/>
+          <path d="M21.3401 22.855H19.8101V24.385H21.3401V22.855Z" fill="#F1F1F1"/>
+          <path d="M19.81 16.765H18.29V19.815H19.81V16.765Z" fill="#F1F1F1"/>
+          <path d="M19.8099 24.385H12.1899V25.905H19.8099V24.385Z" fill="#F1F1F1"/>
+          <path d="M18.2902 21.3351H13.7202V22.8551H18.2902V21.3351Z" fill="#F1F1F1"/>
+          <path d="M13.7199 16.765H12.1899V19.815H13.7199V16.765Z" fill="#F1F1F1"/>
+          <path d="M12.1899 22.855H10.6699V24.385H12.1899V22.855Z" fill="#F1F1F1"/>
+          <path d="M12.1899 25.905H9.1499V27.435H12.1899V25.905Z" fill="#F1F1F1"/>
+          <path d="M9.15012 27.4351H7.62012V28.9551H9.15012V27.4351Z" fill="#F1F1F1"/>
+          <path d="M7.6201 28.9551H6.1001V30.4751H7.6201V28.9551Z" fill="#F1F1F1"/>
+          <path d="M4.56981 13.715H3.0498V15.245H4.56981V13.715Z" fill="#F1F1F1"/>
+          <path d="M4.56979 16.765H1.52979V18.285H4.56979V16.765Z" fill="#F1F1F1"/>
+          <path d="M1.53 18.285H0V19.815H1.53V18.285Z" fill="#F1F1F1"/>
+        </svg>
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <h4 class="display-4 mb8 fw-bold">Marketing Strategy Consulting</h4>
+        <ul>
+          <li>Brand Strategy</li>
+          <li>Digital Marketing Strategy</li>
+          <li>Traditional Marketing Strategy</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Business Consulting</h4>
+        <ul>
+          <li>Blog Writing</li>
+          <li>Business Growth Strategies</li>
+          <li>Business Process Optimization</li>
+          <li>Business Plan Development</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/consulting_services.webp"
+        />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="menu_about" model="theme.website.menu">
+            <field name="name">About</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+        <record id="menu_services" model="theme.website.menu">
+            <field name="name">Services</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+        <record id="menu_services_overview" model="theme.website.menu">
+            <field name="name">Overview</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/services</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+        <record id="menu_services_digital_marketing" model="theme.website.menu">
+            <field name="name">Digital Marketing</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/digital-marketing-5</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+        <record id="menu_services_media_services" model="theme.website.menu">
+            <field name="name">Media Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/media-services-7</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+        <record id="menu_services_conferences_exhibitions" model="theme.website.menu">
+            <field name="name">Conferences &amp; Exhibitions</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/conferences-exhibitions-1</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+        <record id="menu_services_marketing_analytic_strategy" model="theme.website.menu">
+            <field name="name">Marketing Analytic &amp; Strategy</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/marketing-analytic-strategy-6</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+        <record id="menu_services_crm_erp_sales_enablement" model="theme.website.menu">
+            <field name="name">CRM, ERP and Sales Enablement</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/crm-erp-and-sales-enablement-4</field>
+            <field name="sequence" type="int">60</field>
+        </record>
+        <record id="menu_services_creative_services" model="theme.website.menu">
+            <field name="name">Creative Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/creative-services-3</field>
+            <field name="sequence" type="int">70</field>
+        </record>
+        <record id="menu_services_consulting_services" model="theme.website.menu">
+            <field name="name">Consulting Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/consulting-services-2</field>
+            <field name="sequence" type="int">80</field>
+        </record>
+        <record id="menu_services_odoo_services" model="theme.website.menu">
+            <field name="name">Odoo Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="url">/service/odoo-services-8</field>
+            <field name="sequence" type="int">90</field>
+        </record>
+        <record id="menu_portfolio" model="theme.website.menu">
+            <field name="name">Portfolio</field>
+            <field name="url">/portfolio</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+    </data>
+</odoo>
+
+

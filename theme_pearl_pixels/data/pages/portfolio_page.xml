@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="portfolio_template" name="Portfolio">
+            <t t-set="website_portfolio_ids"
+               t-value="request.env['website.portfolio'].search([])" />
+            <t t-set="additional_title" t-valuef="Portfolio" />
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-portfolio">
+                    <section class="contact_hero hero pt40 pb40 text-primary">
+                        <div class="container py-lg-5">
+                            <div class="row py-lg-5">
+                                <div class="col-xl-7">
+                                    <div class="content_txt portfolio_txt position-xl-relative d-flex flex-column align-items-center align-items-lg-start text-center text-lg-start gap-4">
+                                        <h1 class="text-uppercase">our portfolio</h1>
+                                        <p>From developing extraordinary digital identities and
+                                            running impactful
+                                            marketing campaigns to optimizing websites, Pearl Pixels has successfully
+                                            managed various projects and delivered exceptional marketing
+                                            solutions.Watch our portfolio and explore how we've empowered businesses
+                                            across various industries to thrive in today's competitive market.
+                                        </p>
+                                        <div class="form_arrow d-flex gap-3 align-items-center mb-4 mb-xl-0">
+                                            <a href="#portfolio_overview"
+                                               class="btn btn-outline-primary  global__animated_btn_hovered">
+                                                Explore Our Space
+                                            </a>
+
+                                            ex
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-5">
+                                    <div class="content_img position-xl-absolute end-0 top-0" style="max-width:900px;">
+                                        <img decoding="async"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/hero.webp"
+                                             alt="hero"
+                                             class="w-100 h-100 object-fit"
+                                        />
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <section class="common__hero_section pt104 pb104" id="portfolio_overview"
+                             t-if="website_portfolio_ids">
+                        <div class="container">
+                            <h2 class="mb32 text-uppercase">Overview</h2>
+                            <div
+                                    class="d-flex justify-content-center flex-wrap overview__wrapper"
+                            >
+                                <t t-foreach="website_portfolio_ids" t-as="portfolio">
+
+                                    <a
+                                            t-attf-class="d-flex align-items-center gap-2 overview__item position-relative {{not portfolio.is_published and 'opacity-75' or ''}}"
+                                            t-attf-href="#portfolio-{{portfolio.id}}"
+                                    >
+                                        <!-- Unpublished Tag -->
+                                        <t t-if="not portfolio.is_published">
+                                            <span class="badge bg-danger position-absolute top-0 end-0 z-index-1 text-white"
+                                                  style="font-size: 12px;">
+                                                Unpublished
+                                            </span>
+                                        </t>
+                                        <span class="fw-semibold" t-field="portfolio.name" />
+                                    </a>
+                                </t>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="companies-scroll-wrapper bg-primary">
+                        <div class="container">
+
+                            <div class="section_contain position-relative" t-if="website_portfolio_ids">
+                                <!-- Dynamic Portfolio Sections -->
+                                <t t-foreach="website_portfolio_ids" t-as="portfolio">
+                                    <div class="sticky-lg-top">
+
+                                        <div t-attf-id="portfolio-{{portfolio.id}}"
+                                             class="company_section bg-primary section-lines-a">
+                                            <div class="container">
+                                                <div t-attf-class="row justify-content-between align-items-center position-relative {{not portfolio.is_published and 'opacity-75' or ''}}">
+                                                    <!-- Unpublished Tag -->
+                                                    <t t-if="not portfolio.is_published">
+                                                        <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-4 py-3 z-index-1 text-white w-fit"
+                                                              style="font-size: 18px;">
+                                                            Unpublished
+                                                        </span>
+                                                    </t>
+                                                    <div class="col-lg-6 order-2 order-lg-1">
+                                                        <div class="content d-flex flex-column gap-2 text-secondary py-4 py-lg-0">
+                                                            <div class="d-flex align-items-center align-items-lg-start flex-lg-column gap-3">
+                                                                <img t-if="portfolio.logo" decoding="async" loading="lazy"
+                                                                     t-attf-src="/web/image/website.portfolio/{{portfolio.id}}/logo"
+                                                                     t-attf-alt="{{portfolio.name}} Logo"
+                                                                     style="max-width:100px; object-fit:contain;"
+                                                                />
+                                                                <img t-elif="portfolio.logo" decoding="async" loading="lazy"
+                                                                     t-att-src="portfolio.logo"
+                                                                     t-attf-alt="{{portfolio.name}} Logo"
+                                                                     style="max-width:100px; object-fit:contain;"
+                                                                />
+                                                                <i t-elif="portfolio.icon"
+                                                                   t-attf-class="fa {{portfolio.icon}} fa-3x text-secondary" />
+                                                                <h3 class="text-secondary portfolio_heading m-0"
+                                                                    t-field="portfolio.name" />
+                                                            </div>
+                                                            <p class="text-secondary" t-field="portfolio.description" />
+                                                            <div class="d-flex gap-3 flex-wrap text-secondary">
+                                                                <t t-foreach="portfolio.tag_ids" t-as="tag">
+                                                                    <div class="d-flex align-items-center gap-2 overview__item-d text-secondary">
+                                                                        <span class="fw-semibold" t-field="tag.name" />
+                                                                    </div>
+                                                                </t>
+                                                            </div>
+                                                            <a t-attf-href="portfolio/{{slug(portfolio)}}"
+                                                               class="btn btn-secondary mt-3 global__animated_btn_hovered is_white_bg w-fit">
+                                                                Discover more
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-5 order-1 order-lg-2">
+                                                        <div class="section_image">
+                                                            <img t-if="portfolio.image_1920" decoding="async" loading="lazy"
+                                                                 t-attf-src="/web/image/website.portfolio/{{portfolio.id}}/image_1920"
+                                                                 t-attf-alt="{{portfolio.name}} Work"
+                                                                 class="w-100 h-100 object-fit" />
+                                                            <img t-elif="portfolio.image_1920" decoding="async" loading="lazy"
+                                                                 t-att-src="portfolio.image_1920"
+                                                                 t-attf-alt="{{portfolio.name}} Work"
+                                                                 class="w-100 h-100 object-fit" />
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </t>
+                            </div>
+                            <div class="alert alert-info mt-5" role="alert" t-else="">
+                                <h3 class="text-info">You Need to add some Portfolios</h3>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <t t-call="theme_pearl_pixels.form_contact_us_snippets" />
+                </div>
+            </t>
+        </template>
+
+        <record id="portfolio_page" model="theme.website.page">
+            <field name="view_id" ref="portfolio_template" />
+            <field name="is_published" eval="True" />
+            <field name="url">/portfolio</field>
+        </record>
+    </data>
+</odoo>
+

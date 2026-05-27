@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- CRM, ERP, and Sales Enablment Template -->
+
+    <template
+            id="theme_service_view_crm_erp_sales_enablment"
+            name="Digital Marketing Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h2 class="h4 mb64 text-center">Explore Our services</h2>
+                <h3 class="h4 mb64">CRM Integration</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Integration with CRM Systems
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Are you dreaming of organizing out-of-the-world events that impress your guests?
+                            <br />
+                            Our events organization service turns your vision into reality with custom-tailored event
+                            planning that includes every detail, ensuring an unforgettable experience that exceeds
+                            expectations and delivers lasting impact.
+                        </p>
+                    </div>
+                </div>
+                <div class="row mt64">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Lead Scoring and Nurturing
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Maximize CRM efficiency by integrating lead scoring and nurturing. This helps you prioritize
+                            high-potential leads, automate follow-up actions, and create personalized campaigns that
+                            foster meaningful customer relationships and maximize sales opportunities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <h4 class="mb64">Sales Enablement</h4>
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72">
+                            <h5 class="mb16">
+                                Sales Collateral Creation
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-lg-5 leading-[30px]">
+                                Transform your sales approach with our customized sales collateral services, designed to
+                                capture attention, communicate your brand's value, accelerate the purchasing process for
+                                prospects at every stage, and support your sales team in driving conversions and
+                                building customer trust.
+                            </p>
+                        </div>
+                        <div>
+                            <h5 class="mb16">
+                                Sales Training and Coaching
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-lg-5 leading-[30px]">
+                                Empower your sales team with our integrated training and coaching solutions, which
+                                enhance skills, boost performance, and refine strategies with proven techniques,
+                                real-world scenarios, and ongoing support to drive performance and exceed targets.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/crm_erp/txt-img-1.webp"
+                             alt="Sales Training and Coaching" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- CRM, ERP, and Sales Enablment Record -->
+
+    <record
+            id="theme_service_crm_erp_and_sales_enablement"
+            model="theme.website.service"
+    >
+        <field name="name">CRM, ERP and Sales Enablement</field>
+        <field name="sequence">32</field>
+        <field name="view_id" ref="theme_service_view_crm_erp_sales_enablment" />
+        <field name="description">
+            <![CDATA[Revolutionize your sales workflow, maximize productivity, and unlock your business potential with our CRM integration, lead nurturing, and sales enablement services, which are tailored to accelerate growth and improve conversions.]]>
+
+        </field>
+        <field name="icon"
+        ><![CDATA[
+        <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_218_5391)">
+            <path d="M2.02 31.24H30.97V29.71H32.5V25.14H30.97V28.19H2.02V25.14H0.5V29.71H2.02V31.24Z" fill="#F1F1F1"/>
+            <path d="M30.9702 22.1H29.4502V25.14H30.9702V22.1Z" fill="#F1F1F1"/>
+            <path d="M27.9299 19.05V20.57H24.8799V22.1001H29.4499V19.05H27.9299Z" fill="#F1F1F1"/>
+            <path d="M29.4502 14.48H27.9302V16H29.4502V14.48Z" fill="#F1F1F1"/>
+            <path d="M29.4502 9.9V11.43H27.9302V12.95H30.9702V8.38H27.9302V9.9H29.4502Z" fill="#F1F1F1"/>
+            <path d="M29.4502 5.32996H27.9302V6.85996H29.4502V5.32996Z" fill="#F1F1F1"/>
+            <path d="M27.9299 16H26.3999V17.52H27.9299V16Z" fill="#F1F1F1"/>
+            <path d="M27.9299 12.95H26.3999V14.48H27.9299V12.95Z" fill="#F1F1F1"/>
+            <path d="M27.9299 6.85999H26.3999V8.37999H27.9299V6.85999Z" fill="#F1F1F1"/>
+            <path d="M27.9299 3.81006H26.3999V5.33006H27.9299V3.81006Z" fill="#F1F1F1"/>
+            <path d="M26.3999 17.52H24.8799V19.05H26.3999V17.52Z" fill="#F1F1F1"/>
+            <path d="M26.3999 2.29004H24.8799V3.81004H26.3999V2.29004Z" fill="#F1F1F1"/>
+            <path d="M24.8801 16H23.3501V17.52H24.8801V16Z" fill="#F1F1F1"/>
+            <path d="M24.8801 3.81006H23.3501V5.33006H24.8801V3.81006Z" fill="#F1F1F1"/>
+            <path d="M21.8298 19.05H20.3098V17.52H18.7798V20.57H23.3498V17.52H21.8298V19.05Z" fill="#F1F1F1"/>
+            <path d="M23.3498 6.85999H18.7798V8.37999H17.2598V12.95H18.7798V14.48H23.3498V12.95H24.8798V8.37999H23.3498V6.85999ZM23.3498 11.43H21.8298V12.95H20.3098V11.43H18.7798V9.89998H20.3098V8.37999H21.8298V9.89998H23.3498V11.43Z" fill="#F1F1F1"/>
+            <path d="M20.3098 2.29001H21.8298V3.81001H23.3498V0.76001H18.7798V3.81001H20.3098V2.29001Z" fill="#F1F1F1"/>
+            <path d="M18.7798 16H17.2598V17.52H18.7798V16Z" fill="#F1F1F1"/>
+            <path d="M18.7798 3.81006H17.2598V5.33006H18.7798V3.81006Z" fill="#F1F1F1"/>
+            <path d="M18.78 25.14H14.21V26.67H18.78V25.14Z" fill="#F1F1F1"/>
+            <path d="M17.2602 17.52H15.7402V19.05H17.2602V17.52Z" fill="#F1F1F1"/>
+            <path d="M17.2602 2.29004H15.7402V3.81004H17.2602V2.29004Z" fill="#F1F1F1"/>
+            <path d="M15.74 16H14.21V17.52H15.74V16Z" fill="#F1F1F1"/>
+            <path d="M15.74 12.95H14.21V14.48H15.74V12.95Z" fill="#F1F1F1"/>
+            <path d="M15.74 6.85999H14.21V8.37999H15.74V6.85999Z" fill="#F1F1F1"/>
+            <path d="M15.74 3.81006H14.21V5.33006H15.74V3.81006Z" fill="#F1F1F1"/>
+            <path d="M14.2099 14.48H12.6899V16H14.2099V14.48Z" fill="#F1F1F1"/>
+            <path d="M12.6902 11.43V9.9H14.2102V8.38H11.1602V12.95H14.2102V11.43H12.6902Z" fill="#F1F1F1"/>
+            <path d="M14.2099 5.32996H12.6899V6.85996H14.2099V5.32996Z" fill="#F1F1F1"/>
+            <path d="M11.1598 3.81006H5.06982V5.33006H11.1598V3.81006Z" fill="#F1F1F1"/>
+            <path d="M11.1598 22.1V20.57H5.0698V5.32996H3.5498V22.1H11.1598Z" fill="#F1F1F1"/>
+            <path d="M3.55002 22.1H2.02002V25.14H3.55002V22.1Z" fill="#F1F1F1"/>
+          </g>
+          <defs>
+            <clipPath id="clip0_218_5391">
+            <rect width="32" height="32" fill="white" transform="translate(0.5)"/>
+            </clipPath>
+          </defs>
+        </svg>
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <h4 class="display-4 mb8 fw-bold">CRM Integration</h4>
+        <ul>
+          <li>Integration with CRM Systems</li>
+          <li>Lead Scoring and Nurturing</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Sales Enablement</h4>
+        <ul>
+          <li>Sales Collateral Creation</li>
+          <li>Sales Training and Coaching</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/crm_erp_and_sales_enablement.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

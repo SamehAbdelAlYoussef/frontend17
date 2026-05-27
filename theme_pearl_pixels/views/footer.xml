@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="0">
+        <template
+                id="custom_theme_pearl_pixels_footer"
+                inherit_id="website.layout"
+                name="Pearl Pixels Footer"
+        >
+            <xpath expr="//footer" position="replace">
+                <footer class="pb40 bg-secondary text-white overflow-hidden position-relativeoe_structure oe_structure_solo"
+                        t-ignore="true" t-if="not no_footer">
+                    <div class="container">
+                        <div class="row">
+                            <div
+                                    class="col-12 d-flex flex-column-reverse flex-lg-row p-0"
+                                    style="row-gap: 40px"
+                            >
+                                <div class="col-lg-4 pt40 pb-lg-0 px-3 px-lg-0" style="padding-bottom: 30px;">
+                                    <div class="logo-scroll-wrapper mb24">
+                                        <div class="logo__transform__animation">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/global/pearlpixels_logo.webp"
+                                                 alt="Pearl Pixels"
+                                                 class="logo-item"
+                                            />
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/global/pearlpixels_logo.webp"
+                                                 alt="Pearl Pixels"
+                                                 class="logo-item"
+                                            />
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/global/pearlpixels_logo.webp"
+                                                 alt="Pearl Pixels"
+                                                 class="logo-item"
+                                            />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb24">FUTURE OF MARKETING,<br />AI DRIVEN
+                                        </h5>
+                                        <p
+                                                class="fs-12px m-0 pe-2 fw-light"
+                                                style="line-height: 19px"
+                                        >
+                                            Digital Marketing Agency, AI Driven. We are the leaders of
+                                            digital marketing who transform Visions into Reality through
+                                            Innovative Marketing Solutions.  ital Marketing, SEO, and
+                                            innovative Media Services, all supercharged by AI for
+                                            maximum impact.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8 p-0 d-flex">
+                                    <div class="col-lg-2 px-0" style="max-width: 140px">
+                                        <ul
+                                                class="d-flex flex-column m-0 p-0 list-unstyled footer__social-links bg-secondary"
+                                        >
+                                            <li>
+                                                <a
+                                                        href="https://www.facebook.com/share/1Aic9FfuN5/?mibextid=wwXIfr"
+                                                        class="d-flex align-items-center gap-2 pt24 pb24 social__item justify-content-center"
+                                                >
+                                                    <svg
+                                                            width="24"
+                                                            height="24"
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                    >
+                                                        <g clip-path="url(#clip0_652_6317)">
+                                                            <path
+                                                                    d="M22.8525 7.42922H21.7125V5.14172H20.565V4.00172H19.425V2.85422H17.1375V1.71422H14.8575V0.574219H9.1425V1.71422H6.855V2.85422H4.5675V4.00172H3.4275V5.14172H2.28V7.42922H1.14V9.71672H0V15.4242H1.14V17.7117H2.28V19.9992H3.4275V21.1392H4.5675V22.2867H6.855V23.4267H10.2825V15.4242H6.855V11.9967H10.2825V7.42922H11.4225V6.28172H17.1375V9.71672H13.71V11.9967H18.285V13.1442H17.1375V14.2842H15.9975V15.4242H13.71V23.4267H17.1375V22.2867H19.425V21.1392H20.565V19.9992H21.7125V17.7117H22.8525V15.4242H24V9.71672H22.8525V7.42922Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_652_6317">
+                                                                <rect width="24" height="24" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                    <p>Facebook</p>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                        href="https://wa.me/+97433960932"
+                                                        class="d-flex align-items-center gap-2 pt24 pb24 social__item justify-content-center"
+                                                >
+                                                    <svg
+                                                            width="24"
+                                                            height="24"
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                    >
+                                                        <g clip-path="url(#clip0_652_7612)">
+                                                            <path
+                                                                    d="M24 8.57422H22.8525V15.4292H24V8.57422Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M22.8529 15.4297H21.7129V17.7172H22.8529V15.4297Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M22.8529 6.28516H21.7129V8.57266H22.8529V6.28516Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M21.7129 17.7148H20.5654V19.9948H21.7129V17.7148Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M21.7129 3.99609H20.5654V6.28359H21.7129V3.99609Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M20.5652 19.9961H18.2852V21.1436H20.5652V19.9961Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M20.5652 2.85938H18.2852V3.99937H20.5652V2.85938Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M18.2845 13.1392H14.857V14.2867H13.7095V13.1392H12.5695V11.9992H11.422V10.8517H10.282V9.71172H11.422V6.28422H10.282V5.13672H6.85453V6.28422H5.70703V9.71172H6.85453V11.9992H7.99453V13.1392H9.14203V14.2867H10.282V15.4267H11.422V16.5667H12.5695V17.7142H14.857V18.8542H18.2845V17.7142H19.4245V14.2867H18.2845V13.1392Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M18.2846 21.1445H15.9971V22.2845H18.2846V21.1445Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M18.2846 1.71094H15.9971V2.85844H18.2846V1.71094Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M15.9976 22.2812H9.14258V23.4288H15.9976V22.2812Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M15.9976 0.570312H9.14258V1.71031H15.9976V0.570312Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M9.14203 21.1445H5.70703V22.2845H9.14203V21.1445Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M9.14297 1.71094H6.85547V2.85844H9.14297V1.71094Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M6.85488 2.85938H4.56738V3.99937H6.85488V2.85938Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M2.28 22.2845V21.1445H1.14V22.2845H0V23.432H5.7075V22.2845H2.28Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M4.56773 17.7148H3.42773V19.9948H4.56773V17.7148Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M4.56773 3.99609H3.42773V6.28359H4.56773V3.99609Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M3.42777 19.9961H2.28027V21.1436H3.42777V19.9961Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M3.42777 15.4297H2.28027V17.7172H3.42777V15.4297Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M3.42777 6.28516H2.28027V8.57266H3.42777V6.28516Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M2.27965 8.57422H1.13965V15.4292H2.27965V8.57422Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_652_7612">
+                                                                <rect width="24" height="24" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                    <p>Whatsapp</p>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                        href="https://www.linkedin.com/company/pearl-pixels/?lipi=urn%3Ali%3Apage%3Ad_flagship3_company%3BUaQxmO3rSzqvzPUVtxm9hA%3D%3D"
+                                                        class="d-flex align-items-center gap-2 pt24 pb24 social__item justify-content-center"
+                                                >
+                                                    <svg
+                                                            width="24"
+                                                            height="24"
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                    >
+                                                        <g clip-path="url(#clip0_652_7636)">
+                                                            <path
+                                                                    d="M24 2.28906H22.8525V21.7141H24V2.28906Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M22.8529 21.7109H21.7129V22.8584H22.8529V21.7109Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M22.8529 1.14062H21.7129V2.28813H22.8529V1.14062Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M21.7129 3.42578H20.5654V20.5708H21.7129V3.42578Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M21.7128 22.8594H2.28027V23.9994H21.7128V22.8594Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M20.5652 20.5742H3.42773V21.7142H20.5652V20.5742Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M17.1372 11.4287H15.9972V10.2812H13.7097V11.4287H12.5697V10.2812H10.2822V17.1438H12.5697V13.7163H13.7097V12.5688H14.8572V13.7163H15.9972V17.1438H18.2847V12.5688H17.1372V11.4287Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M7.99453 10.2812H5.70703V17.1438H7.99453V10.2812Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M7.99453 6.85547H5.70703V9.14297H7.99453V6.85547Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M20.5652 2.28906H3.42773V3.42906H20.5652V2.28906Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M21.7128 0H2.28027V1.14H21.7128V0Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M3.42777 3.42578H2.28027V20.5708H3.42777V3.42578Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M2.27965 21.7109H1.13965V22.8584H2.27965V21.7109Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M2.27965 1.14062H1.13965V2.28813H2.27965V1.14062Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                            <path
+                                                                    d="M1.14 2.28906H0V21.7141H1.14V2.28906Z"
+                                                                    fill="#F1F1F1"
+                                                            />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_652_7636">
+                                                                <rect width="24" height="24" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                    <p>Linkedin</p>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                        href="https://www.instagram.com/pearlpixelsmarketing?igsh=MXB4Z2Jta3Fld25rOA=="
+                                                        class="d-flex align-items-center gap-2 pt24 pb24 social__item justify-content-center border-lg-0"
+                                                >
+                                                    <svg
+                                                            width="24"
+                                                            height="24"
+                                                            viewBox="0 0 24 24"
+                                                            fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                    >
+                                                        <path
+                                                                d="M24 2.28711H22.8525V21.7121H24V2.28711Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M22.8524 21.7129H21.7124V22.8604H22.8524V21.7129Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M22.8524 1.13965H21.7124V2.28715H22.8524V1.13965Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M21.7125 22.8604H2.28003V24.0004H21.7125V22.8604Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M20.565 3.42711H19.425V2.28711H4.56753V3.42711H3.42753V4.56711H2.28003V19.4246H3.42753V20.5721H4.56753V21.7121H19.425V20.5721H20.565V19.4246H21.7125V4.56711H20.565V3.42711ZM19.425 18.2846H18.285V19.4246H5.70753V18.2846H4.56753V5.71461H5.70753V4.56711H18.285V5.71461H19.425V18.2846Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M18.2851 5.71484H15.9976V8.00234H18.2851V5.71484Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M15.9975 9.14293H14.8575V8.00293H9.14248V9.14293H7.99498V10.2829H6.85498V15.9979H7.99498V17.1454H9.14248V18.2854H14.8575V17.1454H15.9975V15.9979H17.1375V10.2829H15.9975V9.14293ZM14.8575 14.8579H13.71V15.9979H10.2825V14.8579H9.14248V11.4304H10.2825V10.2829H13.71V11.4304H14.8575V14.8579Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M21.7125 0H2.28003V1.14H21.7125V0Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M2.27989 21.7129H1.13989V22.8604H2.27989V21.7129Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M2.27989 1.13965H1.13989V2.28715H2.27989V1.13965Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                        <path
+                                                                d="M1.14 2.28711H0V21.7121H1.14V2.28711Z"
+                                                                fill="#F1F1F1"
+                                                        />
+                                                    </svg>
+                                                    <p>Instagram</p>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6 px-0 _flex_1 d-flex align-items-center position-relative overflow-hidden">
+                                        <div
+                                                class="marquee-container cursor-pointer position-absolute"
+                                                style="white-space: nowrap;"
+                                                onclick="window.location.href = '/contactus'"
+                                        >
+                                            <div
+                                                    class="marquee-content"
+                                                    style="
+                        display: inline-block;
+                        animation: marquee 30s linear infinite;
+                        font-size: 100px;
+                        text-transform: uppercase;
+                        font-weight: bold;
+                      "
+                                            >
+                                                HAVE AN IDEA? LET'S TALK. HAVE AN IDEA? LET'S TALK. HAVE
+                                                AN IDEA? LET'S TALK. HAVE AN IDEA? LET'S TALK.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="m-0 bg-primary" />
+                    <div class="pt32">
+                        <div class="container">
+                            <div
+                                    class="d-flex flex-column-reverse flex-md-row align-items-center justify-content-between"
+                            >
+                                <p class="m-0 footer__copyright">
+                                    Copyright © 2025 Pearl Pixels
+                                    <br />
+                                    | All Rights Reserved
+                                </p>
+                                <div class="d-flex align-items-center gap-5">
+                                    <ul
+                                            class="d-flex align-items-center gap-3 m-0 p-0 list-unstyled flex-wrap justify-content-center px-4 px-lg-0"
+                                    >
+                                        <li>
+                                            <a href="/" class="text-white text-decoration-none">Home</a>
+                                        </li>
+                                        <li>
+                                            <a href="/aboutus" class="text-white text-decoration-none"
+                                            >About
+                                            </a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="/services" class="text-white text-decoration-none"
+                                            >Services
+                                            </a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="/portfolio" class="text-white text-decoration-none"
+                                            >Portfolio
+                                            </a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="/blog" class="text-white text-decoration-none">Blog</a>
+                                        </li>
+                                    </ul>
+                                    <button id="scrolltotop" class="d-none d-lg-flex">
+                                        <svg
+                                                width="50"
+                                                height="50"
+                                                viewBox="0 0 50 50"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <g clip-path="url(#clip0_218_5128)">
+                                                <path
+                                                        d="M27.0035 37.0208L26.0017 36.0191L27.0035 35.0173L26.0017 34.0156L27.0035 33.0139L26.0017 32.0121L27.0035 31.0104L26.0017 30.0087L27.0035 29.0069L26.0017 28.0052L27.0035 27.0035L26.0017 26.0017L27.0035 25L26.0017 23.9983L27.0035 22.9965L26.0017 21.9948L27.0035 20.9931L26.0017 19.9913L27.0035 18.9896L26.0017 17.9879L27.0035 16.9861L33.0139 22.9965L35.0173 20.9931L25 10.9757L14.9826 20.9931L16.9861 22.9965L22.9965 16.9861L23.9983 17.9879L22.9965 18.9896L23.9983 19.9913L22.9965 20.9931L23.9983 21.9948L22.9965 22.9965L23.9983 23.9983L22.9965 25L23.9983 26.0017L22.9965 27.0035L23.9983 28.0052L22.9965 29.0069L23.9983 30.0087L22.9965 31.0104L23.9983 32.0121L22.9965 33.0139L23.9983 34.0156L22.9965 35.0173L23.9983 36.0191L22.9965 37.0208L25 39.0243L27.0035 37.0208Z"
+                                                        fill="#F1F1F1"
+                                                />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_218_5128">
+                                                    <rect
+                                                            width="34"
+                                                            height="34"
+                                                            fill="white"
+                                                            transform="translate(0.958374 25) rotate(-45)"
+                                                    />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </xpath>
+        </template>
+    </data>
+</odoo>
+
+

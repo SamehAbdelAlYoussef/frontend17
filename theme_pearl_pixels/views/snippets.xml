@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="contact_us_snippets">
+            <section class="contact_portfolio pt64 pb64 bg-primary">
+                <div class="container py-5 section-lines-a">
+                    <div class="txt_content mb-lg-5 mb-3 d-flex flex-column align-items-center justify-content-center gap-4 gap-lg-5 ">
+                        <div class="contact_portfolio-section me-1 d-flex flex-column align-items-center justify-content-center text-center  gap-3 gap-lg-4"
+                             style="max-width: 1000px;">
+                            <h2>Bored of the usual?
+                                <br />
+                                Be out of the world with us!
+                            </h2>
+                            <p class="me-1">
+                                Ready to escape the ordinary? Step into extraordinary with us!
+                                <br />
+                                Ready to level up your marketing?! Be out of the world with us!
+                                <br />
+                                Done with the same old? Let’s break the mold and create something extraordinary together!
+                            </p>
+                        </div>
+                        <a href="/contactus" class="btn btn-outline-primary global__animated_btn_hovered ">
+                            Contact Us
+                        </a>
+                    </div>
+
+
+                </div>
+            </section>
+        </template>
+        <template id="form_contact_us_snippets">
+            <section class="contact_us pt64 pb64 bg-primary" id="form_contact">
+                <div class="container my-lg-3">
+                    <div class="row">
+                        <div class="col-lg-6 pe-lg-5 mb-4 mb-lg-0">
+                            <img decoding="async" loading="lazy"
+                                 src="/theme_pearl_pixels/static/src/images/y_about/contact_1.webp"
+                                 alt="Align Contact" class="w-100 h-100 object-fit-cover" />
+                        </div>
+
+
+                        <div class="col-lg-6 ps-lg-5">
+                            <div class="form_txt text-secondary">
+                                <h4 class="text-secondary">
+                                    Contact Us
+                                </h4>
+                                <p class="mb32 fw-normal">
+                                    Do you have questions or need a custom strategy? Contact Pearl Pixels for
+                                    expert digital marketing solutions—let's grow your brand together!
+                                </p>
+                            </div>
+                            <div class="form-container d-flex flex-column">
+                                <t t-set="service_ids" t-value="request.env['website.service'].search([])" />
+                                <form action="/website/form/" method="post" enctype="multipart/form-data"
+                                      class="s_website_form o_mark_required" data-mark="*" data-pre-fill="true"
+                                      data-model_name="crm.lead"
+                                      data-success-mode="message" data-success-page="/contactus-thank-you">
+                                    <div class="s_website_form_rows row s_col_no_bgcolor">
+
+
+                                        <div data-name="Field"
+                                             class="s_website_form_field mb-3 col-12 s_website_form_required"
+                                             data-type="char" data-translated-name="Field">
+                                            <label class="s_website_form_label d-none" style="width: 0px;"
+                                                   for="owcqnu0hymb">
+                                                <span class="s_website_form_label_content">Name</span>
+                                                <span class="s_website_form_mark">*</span>
+                                            </label>
+                                            <input class="form-control s_website_form_input" type="text"
+                                                   name="contact_name"
+                                                   required="1" value="" placeholder="Name"
+                                                   id="owcqnu0hymb"
+                                                   data-fill-with="name" />
+                                        </div>
+                                        <div data-name="Field"
+                                             class="s_website_form_field mb-3 col-12 s_website_form_required"
+                                             data-type="email" data-translated-name="Field">
+                                            <label class="s_website_form_label d-none" style="width: 0px;"
+                                                   for="ogywhirb3uqc">
+                                                <span class="s_website_form_label_content">Your Email</span>
+                                                <span class="s_website_form_mark">*</span>
+                                            </label>
+                                            <input class="form-control s_website_form_input" type="email"
+                                                   name="email_from"
+                                                   required="1" value="" placeholder="Email" id="ogywhirb3uqc"
+                                                   data-fill-with="email" />
+                                        </div>
+                                        <div data-name="Field" class="s_website_form_field mb-3 col-12"
+                                             data-type="tel"
+                                             data-translated-name="Field">
+                                            <label class="s_website_form_label d-none" style="width: 0px;"
+                                                   for="o1tcl70q48ez">
+                                                <span class="s_website_form_label_content">Phone Number</span>
+                                            </label>
+                                            <input class="form-control s_website_form_input" type="tel"
+                                                   name="phone"
+                                                   value="" placeholder="Phone Number" id="o1tcl70q48ez"
+                                                   data-fill-with="phone" />
+                                        </div>
+                                        <div data-name="Field"
+                                             class="s_website_form_field mb-3 col-12 s_website_form_model_required"
+                                             data-type="char" data-translated-name="Field">
+                                            <label class="s_website_form_label d-none" style="width: 0px;"
+                                                   for="oohhgxyp03lr">
+                                                <span class="s_website_form_label_content">Subject</span>
+                                                <span class="s_website_form_mark">*</span>
+                                            </label>
+                                            <select class="form-select s_website_form_input"
+                                                    name="name"
+                                                    id="oohhgxyp03lr"
+                                                    required="required">
+                                                <option value="" selected="selected" disabled="disabled">Choose
+                                                    a service
+                                                </option>
+                                                <t t-foreach="service_ids" t-as="s">
+                                                    <option t-attf-value="Requests for {{s.name}}"
+                                                            t-field="s.name" />
+                                                </t>
+                                            </select>
+                                        </div>
+                                        <div data-name="Field"
+                                             class="s_website_form_field mb-3 col-12 s_website_form_required"
+                                             data-type="text" data-translated-name="Field">
+                                            <label class="s_website_form_label d-none" style="width: 0px;"
+                                                   for="ob8sm5n2od2">
+                                                <span class="s_website_form_label_content">Message</span>
+                                                <span class="s_website_form_mark">*</span>
+                                            </label>
+                                            <textarea class="form-control s_website_form_input"
+                                                      name="description"
+                                                      required="1" placeholder="Message" id="ob8sm5n2od2"
+                                                      rows="3"
+                                                      style="resize:none;"
+                                            />
+                                        </div>
+                                        <div class="mb-0 mt-2 col-12 s_website_form_submit"
+                                             data-name="Submit Button">
+                                            <div class="s_website_form_label" />
+                                            <a href="#" role="button"
+                                               class="btn btn-secondary global__animated_btn_hovered d-flex justify-content-center fw-bold s_website_form_send is_white_bg">
+                                                Contact
+                                                Us
+                                            </a>
+                                            <span id="s_website_form_result" />
+                                        </div>
+                                    </div>
+                                </form>
+                                <div class="s_website_form_end_message d-none">
+                                    <div class="oe_structure">
+                                        <section class="s_text_block pt64 pb64 o_colored_level o_cc o_cc2"
+                                                 data-snippet="s_text_block">
+                                            <div class="container">
+                                                <h2 class="text-center">
+                                                    <span class="fa fa-check-circle" />
+                                                    Thank You For Your Feedback
+                                                </h2>
+                                                <p class="text-center">Our team will message you back as soon as
+                                                    possible.
+                                                    <br />
+                                                    In the meantime we invite you to visit our <a
+                                                            class="global__animated_btn_hovered" href="/">
+                                                        website</a>.
+                                                    <br />
+                                                </p>
+                                            </div>
+                                        </section>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <template id="pearlpixels_asked_questions_snippets">
+            <section class="asked_questions bg-primary pt64 pb64">
+                <div class="container py-lg-5">
+                    <h2 class="h1 mb-5 text-secondary">All you want to ask</h2>
+                    <section class="s_faq_collapse pt32 pb32 o_colored_level s_faq_collapse_light"
+                             data-snippet="s_faq_collapse" data-name="Accordion"
+                             style="background-image: none;">
+                        <div class="container">
+                            <div id="myCollapse" class="accordion" role="tablist">
+                                <div class="card bg-primary" data-name="Item" role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab761622_2"
+                                       aria-controls="myCollapseTab761622_2">What are the most effective digital
+                                        marketing channels in the GCC?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab761622_2">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">The most effective
+                                                digital marketing channels in the GCC include social media platforms
+                                                (especially Instagram, Facebook, and Twitter), Search engine marketing
+                                                (Google Ads), Content marketing, Email marketing, and Influencer
+                                                partnerships.
+                                                Each channel offers unique advantages, but a multi-channel approach
+                                                often yields the best results.
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card bg-primary" data-name="Item" role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab761622_3"
+                                       aria-controls="myCollapseTab761622_3">How important is Arabic content in GCC
+                                        digital marketing strategies?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab761622_3">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">Arabic content is
+                                                crucial for digital marketing success in the GCC. While English is
+                                                widely used, creating content in Arabic helps Reach a broader local
+                                                audience, improve search engine rankings for Arabic keywords, build
+                                                trust and cultural relevance, comply with local regulations in some GCC
+                                                countries, and implement a bilingual strategy that often provides the
+                                                best coverage.
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card bg-primary" data-name="Item" role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672049796"
+                                       aria-controls="myCollapseTab1759672049796">What are the key digital marketing
+                                        trends shaping the GCC market?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672049796">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">Key trends include:
+                                                Mobile-first strategies: With high smartphone penetration rates in the
+                                                GCC
+                                                Video content: Especially short-form videos on platforms like TikTok and
+                                                Instagram Reels
+                                                Voice search optimization: As voice-activated devices gain popularity
+                                                Artificial Intelligence: For personalized marketing and chatbots
+                                                Augmented Reality (AR): For immersive brand experiences
+                                                Staying ahead of these trends can give businesses a competitive edge.
+
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card border-bottom-0 bg-primary" data-name="Item"
+                                     role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672050448"
+                                       aria-controls="myCollapseTab1759672050448">What metrics should I focus on to
+                                        measure digital marketing success?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672050448">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">Key metrics to track
+                                                include Website traffic and engagement rates, conversion rates, customer
+                                                acquisition Cost (CAC), return on Ad Spend (ROAS, social media
+                                                engagement, follower growth, and email open and click-through rates.
+                                                Remember, the most relevant metrics depend on your specific goals and
+                                                campaigns.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card bg-primary" data-name="Item" role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672050057"
+                                       aria-controls="myCollapseTab1759672050057">How can I optimize my website for
+                                        local SEO?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672050057">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">To optimize for local
+                                                SEO: use local keywords, including city and country names; create
+                                                content in both Arabic and English; claim and optimize your Google My
+                                                Business listing; encourage customer reviews on local platforms; ensure
+                                                your website is mobile-friendly, se schema markup for local businesses.
+                                                local SEO can significantly improve visibility for region-specific
+                                                searches.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card border-bottom-0 bg-primary" data-name="Item"
+                                     role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672050447"
+                                       aria-controls="myCollapseTab1759672050447">What role do influencers play in
+                                        digital marketing?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672050447">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">Influencer marketing
+                                                is particularly effective due to high social media usage, the strong
+                                                impact of word-of-mouth recommendations, and local influencers' cultural
+                                                relevance.
+                                                When partnering with influencers, choose those aligned with your brand
+                                                values, focus on micro-influencers for niche markets, and ensure
+                                                compliance with local advertising regulations.
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card border-bottom-0 bg-primary" data-name="Item"
+                                     role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672050449"
+                                       aria-controls="myCollapseTab1759672050449">How can I create effective social
+                                        media campaigns for Ramadan?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672050449">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">Ramadan is a crucial
+                                                period for marketing in the GCC. For effective campaigns: plan well in
+                                                advance, create content that respects cultural and religious
+                                                sensitivities, focus on themes of community, charity, and family, offer
+                                                special Ramadan promotions or discounts, and adjust posting times to
+                                                align with Ramadan schedules.
+                                                Remember, authenticity and cultural awareness are key during this
+                                                period.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card border-bottom-0 bg-primary" data-name="Item"
+                                     role="presentation">
+                                    <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                                       class="card-header fs-5 pb-4  fw-bold text-dark border-top-0 s_faq_collapse_right_icon collapsed"
+                                       data-bs-target="#myCollapseTab1759672050441"
+                                       aria-controls="myCollapseTab1759672050441">How can I leverage video marketing
+                                        effectively?
+                                    </a>
+                                    <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel"
+                                         id="myCollapseTab1759672050441">
+                                        <div class="py-3 text-dark  bg-primary">
+                                            <p class="card-text o_default_snippet_text bg-primary">To leverage video
+                                                marketing: create short,
+                                                engaging content for social media platforms, use Arabic language or
+                                                subtitles,
+                                                incorporate local cultural elements, optimize for mobile viewing, and
+                                                experiment
+                                                with live streaming for product launches or Q&amp;A sessions; video
+                                                content can significantly
+                                                boost engagement and brand recall in the market.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </template>
+    </data>
+</odoo>
+

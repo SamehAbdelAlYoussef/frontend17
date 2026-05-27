@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_landscaping" name="Landscaping Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why us
+                            </h4>
+                            <h2>Why choose Taqat for Landscaping &amp; Green Space Services?</h2>
+                            <h4>
+                                Because we bring a touch of green life to every space — through designing, executing,
+                                and maintaining gardens and green areas that blend natural beauty with functional
+                                sustainability, delivered by skilled hands and sustainable results.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Tailored Designs</h3>
+                                        <h4>We create landscaping solutions tailored to each client's unique soil type,
+                                            space requirements, and visual preferences.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Specialized Teams
+                                        </h3>
+                                        <h4>Our trained horticulture and plant care technicians ensure precise execution
+                                            and ongoing maintenance.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Smart Irrigation Systems</h3>
+                                        <h4>We install automated irrigation systems that reduce water waste while
+                                            keeping plants healthy across all seasons.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Regular Maintenance</h3>
+                                        <h4>From pruning and cleaning to fertilizing, we provide consistent care to keep
+                                            green spaces lively and flourishing year-round.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How Does the Client Benefit from This Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">We provide our clients with
+                            balanced and attractive natural environments through the design and care of green spaces —
+                            enhancing aesthetics, improving quality of life, and adding real value to properties.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Enhanced Appearance of the Facility</h3>
+                                <h4 class="line-clamp-5">Well-designed landscapes give a refined and attractive
+                                    character to the place,
+                                    reflecting environmental quality and infrastructure standards.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Healthier &amp; Sustainable Environment</h3>
+                                <h4 class="line-clamp-5">Green spaces help reduce pollution, improve air quality, create
+                                    calm surroundings, and
+                                    enhance psychological comfort.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Increased Property &amp; Facility Value</h3>
+                                <h4 class="line-clamp-5">A well-maintained landscape boosts market value and leaves a
+                                    lasting positive impression
+                                    on visitors and users.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the Landscaping and Green Space care
+                                services needs of a wide range of sectors, with highly skilled teams and reliable
+                                services tailored to the unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Shopping malls</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Educational facilities</h2>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That's why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Landscaping and Green Space
+                                            care services required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams with scheduled maintenance and seasonal care.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee healthy landscapes through regular
+                                            maintenance and rapid response to any concerns.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of
+                                                        Landscaping and Green Space care services required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams with scheduled maintenance and seasonal care.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee healthy landscapes
+                                                        through regular
+                                                        maintenance and rapid response to any concerns.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="theme_service_landscaping" model="theme.website.service">
+            <field name="name">We bring spaces to life… with details that let nature thrive.</field>
+            <field name="sequence">90</field>
+            <field name="view_id" ref="theme_service_view_landscaping"/>
+            <field name="description">
+                <![CDATA[At Taqat for Facility Management, we offer comprehensive landscaping services, including garden design, intelligent irrigation systems, and plant care, transforming open areas into vibrant, green environments. With us, you'll enjoy customized design, implementation, and maintenance of green landscapes that reflect your style while enhancing the value and sustainability of your property.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M7.3 21C6.66667 21 6.125 20.771 5.675 20.313C5.225 19.855 5 19.309 5 18.675V9.4L3.175 5H1V3H4.525L6.175 7H20.95C21.3333 7 21.625 7.15833 21.825 7.475C22.025 7.79167 22.0333 8.11667 21.85 8.45L19 14.025C19.85 14.1583 20.5627 14.55 21.138 15.2C21.7133 15.85 22.0007 16.6167 22 17.5C22 18.4667 21.6627 19.2917 20.988 19.975C20.3133 20.6583 19.4923 21 18.525 21C17.5417 21 16.7127 20.6583 16.038 19.975C15.3633 19.2917 15.0257 18.4667 15.025 17.5C15.025 17.1667 15.0667 16.8583 15.15 16.575C15.2333 16.2917 15.35 16.0167 15.5 15.75L12.225 15.45L9.225 19.95C9.00833 20.2833 8.72933 20.5417 8.388 20.725C8.04667 20.9083 7.684 21 7.3 21ZM7.325 18.975C7.35833 18.975 7.43333 18.9333 7.55 18.85L9.975 15.25C9.15833 15.1667 8.51667 14.971 8.05 14.663C7.58333 14.355 7.23333 14.034 7 13.7V18.7C7 18.7833 7.03333 18.85 7.1 18.9C7.16667 18.95 7.24167 18.975 7.325 18.975ZM18.5 19C18.9333 19 19.2917 18.8543 19.575 18.563C19.8583 18.2717 20 17.9173 20 17.5C20 17.0667 19.8583 16.7083 19.575 16.425C19.2917 16.1417 18.9333 16 18.5 16C18.0833 16 17.7293 16.1417 17.438 16.425C17.1467 16.7083 17.0007 17.0667 17 17.5C17 17.9167 17.146 18.271 17.438 18.563C17.73 18.855 18.084 19.0007 18.5 19Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Landscape & Garden Services]]></field>
+            <field name="image_1920" type="base64"
+                   file="theme_maintenance/static/src/imgs/y_home/soft3.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft3.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

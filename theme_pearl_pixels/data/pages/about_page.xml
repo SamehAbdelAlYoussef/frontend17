@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="aboutus_template" name="About Us">
+            <t t-set="additional_title" t-valuef="About Us" />
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-aboutus">
+                    <section class="hero pt40 pb64">
+                        <div class="container d-flex flex-column gap-5 align-items-center justify-content-center ">
+                            <div class="txt_value  d-flex flex-column gap-3 gap-lg-4 align-items-center justify-content-center">
+                                <h1 class="text-uppercase">About Us</h1>
+                                <p class="fw-normal display-5 text-center" style="max-width: 1000px;">
+                                    Do you want to take your brand to new, uncharted heights? Dreaming of creativity
+                                    that launches your business into orbit? Contact us because we are the Future of
+                                    marketing.
+                                </p>
+                                <a class="btn btn-outline-light w-fit global__animated_btn_hovered"
+                                   t-attf-href="/services">
+                                    Discover more
+                                </a>
+
+                            </div>
+                            <div class="hero_img w-100 ">
+                                <div class="inner_hero w-100 text-center d-flex justify-content-center py-5">
+                                    <h2 class="py-2 text-uppercase">Bringing life to your brand with vibrant creativity
+                                        and impact
+                                    </h2>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </section>
+                    <section class="bg-primary pt64 pb64">
+                        <div class="container section-lines py-lg-4 position-relative ">
+                            <div class="row justify-content-xl-between bg-primary py-2 w-100 ">
+                                <div class="d-flex flex-column gap-4 col-xl-6 justify-content-center">
+                                    <h6 class="text-uppercase text-secondary fw-medium">What we do</h6>
+                                    <h3 class="text-secondary mb-lg-0 mb-3">Defining creativity, using AI to launch your
+                                        business
+                                        into
+                                        the space of
+                                        unprecedented creativity
+                                    </h3>
+
+
+                                </div>
+                                <div class="col-xl-6 align-self-start ">
+                                    <p class="text-secondary right_content ps-lg-5">
+                                        We define creativity, and we use technology and AI to launch your business into
+                                        the space of unprecedented creativity and impactful growth.
+                                        We give your business life by providing multiple services; the most important
+                                        are Digital Marketing, Media Services, Organizing Conferences and Exhibitions,
+                                        Marketing Analytics and Strategy, CRM, ERP and Sales Enablement, Creative
+                                        Services, Consulting Services, and Odoo services.
+                                        At Pearl Pixels, we have a personalized approach to address specific business
+                                        challenges, flexible solutions that grow with your business, ongoing maintenance
+                                        and support services, and a dedicated helpdesk for prompt assistance.
+                                        In Pearl Pixels… we don't think out of the box; we think out of the world.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </section>
+                    <section class="our_story bg-secondary pt64 pb64 ">
+                        <div class="container section-lines">
+                            <div class="row justify-content-between">
+                                <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4 order-2 order-lg-1">
+                                    <div class="d-flex flex-column gap-3 ">
+                                        <div class="bg-secondary w-100 py-4 ">
+                                            <h6 class="text-uppercase fw-medium">Our story</h6>
+                                            <h2 class="text-uppercase">Our Journey, Your Inspiration</h2>
+                                        </div>
+                                        <div class="ps-3 ps-lg-4">
+                                            <p class="ms-3">Pearl Pixels was founded in Cairo, Egypt, with a vision to
+                                                provide
+                                                businesses with innovative marketing solutions that leverage the power
+                                                of technology. Our journey began with a small team of passionate
+                                                marketers who recognized the potential of digital transformation.
+                                            </p>
+                                        </div>
+
+                                    </div>
+                                    <div class="d-flex flex-column gap-3 ">
+                                        <div class="bg-secondary w-100 py-4">
+                                            <h6 class="text-uppercase fw-medium">Our mission</h6>
+                                        </div>
+                                        <div class="ps-3 ps-lg-4">
+                                            <p class="ms-3">At Pearl Pixels, we aim to empower businesses with
+                                                cutting-edge digital
+                                                marketing strategies, various media and Odoo services, CRM, ERP and
+                                                Sales Enablement, Creative and Content Services, and Consulting Services
+                                                that drive growth and foster lasting relationships.
+                                            </p>
+                                        </div>
+
+                                    </div>
+                                    <div class="d-flex flex-column gap-3 ">
+                                        <div class="bg-secondary w-100 py-4">
+                                            <h6 class="text-uppercase fw-medium">Our vision</h6>
+                                        </div>
+                                        <div class="ps-3 ps-lg-4">
+                                            <p class="ms-3">Our vision is to become a leading marketing agency in the
+                                                GCC and to be
+                                                the client's first choice, known for our innovative approach, creative
+                                                thinking, unprecedented solutions, and exceptional results.
+                                            </p>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                                <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_about/story_section.webp"
+                                         alt="Astro" class="h-100 w-100 object-fit-cover" />
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                    <!-- Services Section - Dynamic -->
+                    <t t-set="services_ids"
+                       t-value="request.env['website.service'].search([])" />
+                    <section t-if="services_ids" class="all_Services pt64 pb64">
+                        <div class="container section-lines">
+                            <div class="sec_heading d-flex flex-column gap-2 gap-lg-4 text-uppercase bg-secondary w-100 py-4"
+                                 style="max-width: 550px;">
+                                <h6 class="fw-medium">Our services</h6>
+                                <h2>Explore Our Best Services</h2>
+
+                            </div>
+                            <div class="row bg-secondary w-100 pb-3" style="row-gap: 32px;">
+                                <t t-foreach="services_ids" t-as="service">
+                                    <div class="col-lg-3 col-md-6 position-relative">
+                                        <!-- Unpublished Tag -->
+                                        <t t-if="not service.is_published">
+                                            <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-3 py-2 z-index-1 text-white"
+                                                  style="font-size: 0.75rem;">
+                                                Unpublished
+                                            </span>
+                                        </t>
+                                        <div t-attf-class="h-100 service_card d-flex flex-column align-items-center justify-content-center gap-2 px-3 text-center border border-2 border-primary mb-4{{'' if service.is_published else ' opacity-75'}}"
+                                             style="border-radius: 20px;">
+
+                                            <!-- Service Icon -->
+                                            <div
+                                                    class="service-icon-wrapper icon-light"
+                                                    style="width: 80px; height: 80px; min-width: 80px"
+                                            >
+                                                <span class="service-icon-wrapper service_card_icon"
+                                                      t-raw="service.icon" />
+                                            </div>
+
+                                            <!-- Service Content -->
+                                            <div class="d-flex flex-column gap-2 service_card_content">
+                                                <h6 t-field="service.name" class="line-clamp-2" />
+                                                <small t-out="service.description" class="line-clamp-4" />
+                                            </div>
+
+                                            <!-- View Details Link -->
+                                            <a t-attf-href="/service/#{slug(service)}">
+                                                <span>View Details</span>
+                                                <svg class="ms-2" xmlns="http://www.w3.org/2000/svg" width="20"
+                                                     height="16"
+                                                     viewBox="0 0 20 16" fill="none">
+                                                    <path d="M1.51472 9.41429L2.22183 8.70719L2.92893 9.41429L3.63604 8.70719L4.34315 9.41429L5.05025 8.70719L5.75736 9.41429L6.46447 8.70719L7.17157 9.41429L7.87868 8.70719L8.58579 9.41429L9.29289 8.70719L10 9.41429L10.7071 8.70719L11.4142 9.41429L12.1213 8.70719L12.8284 9.41429L13.5355 8.70719L14.2426 9.41429L14.9497 8.70719L15.6569 9.41429L11.4142 13.6569L12.8284 15.0711L19.8995 8.00008L12.8284 0.929013L11.4142 2.34323L15.6569 6.58587L14.9497 7.29297L14.2426 6.58587L13.5355 7.29297L12.8284 6.58587L12.1213 7.29297L11.4142 6.58587L10.7071 7.29297L10 6.58587L9.29289 7.29297L8.58579 6.58587L7.87868 7.29297L7.17157 6.58587L6.46447 7.29297L5.75736 6.58587L5.05025 7.29297L4.34315 6.58587L3.63604 7.29297L2.92893 6.58587L2.22183 7.29297L1.51472 6.58587L0.100505 8.00008L1.51472 9.41429Z"
+                                                          fill="white" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </t>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="js_carousel_snippet  team_carousel  bg-primary pt64 pb64">
+                        <div class="container position-relative"> <!-- Heading + Arrows -->
+                            <div class="d-flex justify-content-between align-items-center mb-4 pt-lg-5">
+                                <h2 class="text-uppercase text-secondary mb-3">meet our team</h2>
+                                <div class="d-flex arrows position-lg-absolute mb-3 end-0 top-0 gap-3">
+                                    <button id="team_arrow_left"
+                                            class="js-team-arrow-left border border-2 border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"
+                                             viewBox="0 0 35 35" fill="none">
+                                            <path d="M29.0325 15.4962L28.0308 16.4979L27.0291 15.4962L26.0273 16.4979L25.0256 15.4962L24.0239 16.4979L23.0221 15.4962L22.0204 16.4979L21.0187 15.4962L20.0169 16.4979L19.0152 15.4962L18.0135 16.4979L17.0117 15.4962L16.01 16.4979L15.0082 15.4962L14.0065 16.4979L13.0048 15.4962L12.003 16.4979L11.0013 15.4962L9.99958 16.4979L8.99784 15.4962L15.0082 9.48576L13.0048 7.48229L2.98743 17.4996L13.0048 27.517L15.0082 25.5135L8.99784 19.5031L9.99957 18.5014L11.0013 19.5031L12.003 18.5014L13.0048 19.5031L14.0065 18.5014L15.0082 19.5031L16.01 18.5014L17.0117 19.5031L18.0135 18.5014L19.0152 19.5031L20.0169 18.5014L21.0187 19.5031L22.0204 18.5014L23.0221 19.5031L24.0239 18.5014L25.0256 19.5031L26.0273 18.5014L27.0291 19.5031L28.0308 18.5014L29.0325 19.5031L31.036 17.4996L29.0325 15.4962Z"
+                                                  fill="currentColor" />
+                                        </svg>
+                                    </button>
+                                    <button id="team_arrow_right"
+                                            class="js-team-arrow-right border border-2 border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"
+                                             viewBox="0 0 35 35" fill="none">
+                                            <path d="M5.01434 19.5038L6.01607 18.5021L7.01781 19.5038L8.01954 18.5021L9.02128 19.5038L10.023 18.5021L11.0247 19.5038L12.0265 18.5021L13.0282 19.5038L14.03 18.5021L15.0317 19.5038L16.0334 18.5021L17.0352 19.5038L18.0369 18.5021L19.0386 19.5038L20.0404 18.5021L21.0421 19.5038L22.0438 18.5021L23.0456 19.5038L24.0473 18.5021L25.049 19.5038L19.0386 25.5142L21.0421 27.5177L31.0594 17.5004L21.0421 7.48301L19.0386 9.48648L25.049 15.4969L24.0473 16.4986L23.0456 15.4969L22.0438 16.4986L21.0421 15.4969L20.0404 16.4986L19.0386 15.4969L18.0369 16.4986L17.0352 15.4969L16.0334 16.4986L15.0317 15.4969L14.03 16.4986L13.0282 15.4969L12.0265 16.4986L11.0247 15.4969L10.023 16.4986L9.02128 15.4969L8.01954 16.4986L7.01781 15.4969L6.01608 16.4986L5.01434 15.4969L3.01087 17.5004L5.01434 19.5038Z"
+                                                  fill="currentColor" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Team Row -->
+                            <div class="js-team-carousel-row row flex-nowrap pb-lg-5">
+
+
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/ashraf.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Ashraf Fahmy" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Ashraf Fahmy</h5>
+                                            <p class="mb-0 small">Marketing Expert</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/marwa.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Marwa" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Marwa Mostafa</h5>
+                                            <p class="mb-0 small">Content Expertt</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/ashraf.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Ashraf Fahmy" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Ashraf Fahmy</h5>
+                                            <p class="mb-0 small">Marketing Expert</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/marwa.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Marwa" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Marwa Mostafa</h5>
+                                            <p class="mb-0 small">Content Expertt</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/ashraf.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Ashraf Fahmy" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Ashraf Fahmy</h5>
+                                            <p class="mb-0 small">Marketing Expert</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/marwa.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Marwa" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Marwa Mostafa</h5>
+                                            <p class="mb-0 small">Content Expertt</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4 p-0">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_about/ashraf.webp"
+                                                 class="w-100 rounded object-fit-cover" alt="Ashraf Fahmy" />
+                                        </div>
+                                        <div class="team_card_content w-100 p-3 position-absolute bottom-0 start-0 text-white">
+                                            <h5 class="mb-1">Ashraf Fahmy</h5>
+                                            <p class="mb-0 small">Marketing Expert</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </section>
+
+
+                    <section class="experiance pt64 pb64 bg-primary">
+                        <div class="container  section-lines">
+                            <div class="txt_header w-100 bg-primary py-3">
+                                <h6 class="text-uppercase text-secondary fw-medium">we had a</h6>
+                            </div>
+                            <div class="numbers px-lg-5">
+                                <div class="row gap-lg-5 ps-lg-5 w-100 bg-primary">
+                                    <div class="col-12 order-1">
+                                        <div class="d-flex flex-column flex-lg-row align-items-start  align-items-lg-center justify-content-lg-start gap-4">
+
+                                            <span class="display-1 text-secondary fw-bold">10</span>
+                                            <h4 class="text-secondary text-uppercase">Years on market</h4>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 order-2">
+                                        <div class="d-flex flex-column flex-lg-row align-items-end  align-items-lg-center justify-content-end gap-4">
+
+                                            <span class="display-1 text-secondary fw-bold">14 +</span>
+                                            <h4 class="text-secondary text-uppercase text-end">Projects done</h4>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 order-4 order-lg-3 ">
+                                        <div class="d-flex flex-column flex-lg-row align-items-end  align-items-lg-center justify-content-start gap-4">
+                                            <span class="display-1 text-secondary fw-bold">240 +</span>
+                                            <h4 class="text-secondary text-uppercase text-end">cups of coffee/ monthly
+                                            </h4>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 order-3 order-lg-4 ">
+                                        <div class="d-flex flex-column flex-lg-row align-items-start  align-items-lg-center justify-content-end gap-4">
+                                            <span class="display-1 text-secondary fw-bold">12</span>
+                                            <h4 class="text-secondary text-uppercase">Hero's member</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                    <t t-call="theme_pearl_pixels.form_contact_us_snippets" />
+                </div>
+            </t>
+        </template>
+
+        <record id="aboutus_page_new" model="theme.website.page">
+            <field name="view_id" ref="aboutus_template" />
+            <field name="is_published" eval="True" />
+            <field name="url">/aboutus</field>
+        </record>
+    </data>
+</odoo>
+
+

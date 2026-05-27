@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- About Menu -->
+        <record id="menu_about" model="theme.website.menu">
+            <field name="name">About</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <!-- Services Parent Menu -->
+        <record id="menu_services" model="theme.website.menu">
+            <field name="name">Services</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <!-- Services Sub-menus -->
+        <record id="menu_services_overview" model="theme.website.menu">
+            <field name="name">Overview</field>
+            <field name="parent_id" ref="menu_services" />
+            <field name="url">/services</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+        <record id="menu_services_strategic_investment" model="theme.website.menu">
+            <field name="name">Strategic Investment Opportunities</field>
+            <field name="parent_id" ref="menu_services" />
+            <field name="url">/service/strategic-investment-opportunities</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+        <record id="menu_services_trading" model="theme.website.menu">
+            <field name="name">Expert Trading Services</field>
+            <field name="parent_id" ref="menu_services" />
+            <field name="url">/service/expert-trading-services</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+        <record id="menu_services_procurement" model="theme.website.menu">
+            <field name="name">Expert Procurement for Africa</field>
+            <field name="parent_id" ref="menu_services" />
+            <field name="url">/service/expert-procurement-for-africa</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+        <record id="menu_services_supply_chain" model="theme.website.menu">
+            <field name="name">Supply Chain Solutions</field>
+            <field name="parent_id" ref="menu_services" />
+            <field name="url">/service/supply-chain-solutions</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+    </data>
+</odoo>

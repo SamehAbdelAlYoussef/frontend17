@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Media Services Template -->
+
+    <template
+            id="theme_service_view_media_services"
+            name="Media Services Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h3 class="h4 mb64">Explore Our Media Services</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Innovative Content Production Services.
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Our Innovative Content Production services help bring your ideas to life with engaging
+                            visuals, compelling narratives, and high-quality production that elevates your Brand and
+                            drives meaningful connections with your audience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row mt64">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Audiovisual
+                            <br />
+                            production
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Want to create lasting impact visuals?
+                            <br />
+                            We combine innovative technology and creative storytelling to produce stunning Audiovisual
+                            productions that elevate your Brand and captivate your audience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <div class="img__has_line_left-z-0 h-100">
+                            <img decoding="async" loading="lazy" class="object-fit-cover h-100 position-relative"
+                                 src="/theme_pearl_pixels/static/src/images/services/media_services/txt-img-1.webp"
+                                 alt="Effective Designs &amp; Media Coverage" style="z-index: 2;" />
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="mb64 text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Effective Designs &amp; Media Coverage
+                            </h4>
+                            <p class="m-0 px-lg-3 h6 fw-normal leading-[30px]">
+                                By merging creative designs with strategic media outreach, we ensure your message is
+                                seen, heard, and remembered by the right audience and on the proper channels in an
+                                integrated manner.
+                            </p>
+                        </div>
+                        <div class="text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Production Training &amp; Consulting
+                            </h4>
+                            <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                Looking to boost your production performance?
+                                <br />
+                                Our Training &amp; Consulting services provide expert guidance and hands-on training to
+                                streamline workflows, increase efficiency, and elevate your team's innovation and
+                                productivity to achieve optimal performance in every aspect of production.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white text-secondary pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72">
+                            <h5 class="mb16">
+                                360 Camera
+                                <br />
+                                Photocopying Services.
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                Show your products like never before through our 360 Camera Photocopying services, which
+                                deliver high-resolution, interactive 360-degree images to allow your client to explore
+                                every angle and gain a deeper understanding of your product.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/media_services/txt-img-2.webp"
+                             alt="360 Camera Photocopying Services." style="max-height: 260px;" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Media Services Record -->
+
+    <record id="theme_service_media_services" model="theme.website.service">
+        <field name="name">Media Services</field>
+        <field name="sequence">20</field>
+        <field name="view_id" ref="theme_service_view_media_services" />
+        <field name="description">
+            <![CDATA[We Bring your brand to life with our creative media services that cover all angles to provide you with everything you need to captivate your audience and power your marketing success.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[<svg width="33" height="32" viewBox="0 0 33 32" fill="none"
+      xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#clip0_218_5346)">
+      <path d="M0.5 3.81006V28.1901H32.5V3.81006H0.5ZM8.11
+      26.6601H2.02V5.33006H8.11V26.6601ZM23.35
+      26.6601H9.64V5.33006H23.35V26.6601ZM30.97
+      26.6601H24.88V5.33006H30.97V26.6601Z" fill="#F1F1F1"/> <path d="M29.4499
+      20.5701H26.3999V23.6201H29.4499V20.5701Z" fill="#F1F1F1"/> <path
+      d="M29.4499 14.4701H26.3999V17.5201H29.4499V14.4701Z" fill="#F1F1F1"/>
+      <path d="M29.4499 8.38H26.3999V11.43H29.4499V8.38Z" fill="#F1F1F1"/> <path
+      d="M15.7299
+      19.05H17.2599V17.52H18.7799V16H20.2999V14.47H18.7799V12.95H17.2599V11.43H15.7299V9.90002H12.6899V20.57H15.7299V19.05Z"
+      fill="#F1F1F1"/> <path d="M6.59004
+      20.5701H3.54004V23.6201H6.59004V20.5701Z" fill="#F1F1F1"/> <path
+      d="M6.59004 14.4701H3.54004V17.5201H6.59004V14.4701Z" fill="#F1F1F1"/>
+      <path d="M6.59004 8.38H3.54004V11.43H6.59004V8.38Z" fill="#F1F1F1"/> </g>
+      <defs> <clipPath id="clip0_218_5346"> <rect width="32" height="32"
+      fill="white" transform="translate(0.5)"/> </clipPath> </defs>
+      </svg>]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[ <div class="service__main-we-provide-list"> <ul> <li>Innovative
+      Content Production Services.</li> <li>Audiovisual production.</li>
+      <li>Effective Designs & Media Coverage</li> <li>Production Training &
+      Consulting.</li> <li>360 Camera Photocopying Services.</li> </ul> </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/media_services.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

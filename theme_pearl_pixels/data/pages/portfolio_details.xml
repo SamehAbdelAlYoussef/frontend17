@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="portfolio_details_template" name="Portfolio">
+            <t t-set="additional_title" t-valuef="Portfolio" />
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-portfolioDetails">
+                    <section class="details_hero pt40 pb32 bg-primary s_three_columns">
+                        <div class="container">
+                            <div class="hero_sect d-flex flex-column align-items-center gap-4 text-center mb-4 mb-lg-5">
+
+                                <div class="d-flex flex-column align-items-center gap-4" style="max-width:920px;">
+                                    <h2 class="text-secondary">Careers of Gold</h2>
+                                    <p class="text-secondary">
+                                        We help "Careers of Gold" build a robust online presence by developing targeted
+                                        strategies to engage vocational trainees, show success stories, and highlight
+                                        best
+                                        practices… Our approach depends on fostering interaction, building trust, and
+                                        positioning them as a market leader.
+                                    </p>
+                                </div>
+                                <a
+                                        href="/contactus"
+                                        class="global__animated_btn_hovered is_white_bg fw-bold "
+                                >
+                                    Get in Touch
+                                </a>
+
+                            </div>
+                        </div>
+                        <div class="container-fluid">
+                            <div class="row carousel_image-hero d-flex">
+                                <div class="photo1 col-lg-3">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_portfolio/detail1.webp"
+                                         class="w-100 h-100 object-fit" />
+
+                                </div>
+                                <div class="photo2 col-lg-3">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_portfolio/detail2.webp"
+                                         class="w-100 h-100 object-fit" />
+                                </div>
+                                <div class="photo3 col-lg-3">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_portfolio/detail3.webp"
+                                         class="w-100 h-100 object-fit" />
+                                </div>
+                                <div class="photo4 col-lg-3">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_portfolio/detail4.webp"
+                                         class="w-100 h-100 object-fit" />
+                                </div>
+                                <div class="photo5 col-lg-3">
+                                    <img decoding="async" loading="lazy"
+                                         src="/theme_pearl_pixels/static/src/images/y_portfolio/detail5.webp"
+                                         class="w-100 h-100 object-fit" />
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt72 pb64 section-lines values">
+                        <div class="container">
+                            <div class="sect_img position-relative" style="z-index:0;">
+                                <img decoding="async" loading="lazy"
+                                     src="/theme_pearl_pixels/static/src/images/y_portfolio/second_section.webp"
+                                     class="w-100" />
+                            </div>
+                            <div class="row p-lg-5 px-0 pt-5 pb-0 portfolio-content-row bg-secondary w-100 h-100">
+                                <div class="col-lg-6">
+                                    <div class="content1 d-flex flex-column gap-4 py-3 py-lg-4 ps-lg-4">
+                                        <h4>
+                                            Social Media Strategy &amp; Management
+                                        </h4>
+                                        <h6 class="pe-lg-5">
+                                            We provide “Careers of Gold” with effective strategies that help them build
+                                            a strong presence on social media platforms to attract vocational trainees
+                                            and provide them with effective training services, which are provided by
+                                            “Careers of Gold.” In addition, our strategies focus on sharing success
+                                            stories, industry insights, and best practices to help “career of golds”
+                                            foster engagement and transform into a market leader.
+                                        </h6>
+
+                                    </div>
+
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="content2 d-flex flex-column gap-4 py-3 ps-lg-5 py-lg-4">
+                                        <h4>
+                                            Brand Awareness &amp; Reputation Management
+                                        </h4>
+                                        <h6>
+                                            We leverage social media platforms and search engine optimization strategies
+                                            to enhance “Careers of Gold” presence, build a positive reputation, and
+                                            significantly increase brand recognition to attract more attention from
+                                            potential participants and partners.
+                                        </h6>
+
+                                    </div>
+
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="content3 d-flex flex-column gap-4 py-3 py-lg-4 ps-lg-4">
+                                        <h4>
+                                            Content Marketing Strategy
+                                        </h4>
+                                        <h6 class="pe-lg-5">
+                                            Through our innovation approach, we help “careers of gold” in producing
+                                            high-quality content, like social media content, email marketing content,
+                                            and video scripts, to showcase the organization’s expertise and solutions.
+                                        </h6>
+
+                                    </div>
+
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="content4 d-flex flex-column gap-4 pt-3 ps-lg-5 py-lg-4">
+                                        <h4>
+                                            Video Marketing
+                                        </h4>
+                                        <h6>
+                                            We produced engaging brand videos that highlight “Careers of gold” efforts
+                                            and work environment and effectively show the organization’s values and
+                                            mission… This helps attract high-quality, motivated participants who
+                                            resonate with the organization’s vision and strategic goals.
+                                        </h6>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <section class="js_carousel_snippet bg-primary pt64 pb64">
+                        <div class="container"> <!-- Heading + Arrows -->
+                            <div class="d-flex justify-content-between align-items-start mb-4 pt-lg-5">
+                                <div class="d-flex flex-lg-row flex-column gap-lg-5 gap-4">
+
+                                    <h4 class="text-secondary mb-0">Gallery</h4>
+                                    <h6 class="text-secondary fw-normal" style="max-width:860px;">
+                                        Watch our success story and explore how we help Careers of Gold to transform
+                                        into a market leader through our “Out of the World” marketing solutions.
+                                    </h6>
+                                </div>
+                                <div class="d-flex arrows gap-2">
+                                    <button id="team_arrow_left"
+                                            class="js-team-arrow-left border border-2 border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"
+                                             viewBox="0 0 35 35" fill="none">
+                                            <path d="M29.0325 15.4962L28.0308 16.4979L27.0291 15.4962L26.0273 16.4979L25.0256 15.4962L24.0239 16.4979L23.0221 15.4962L22.0204 16.4979L21.0187 15.4962L20.0169 16.4979L19.0152 15.4962L18.0135 16.4979L17.0117 15.4962L16.01 16.4979L15.0082 15.4962L14.0065 16.4979L13.0048 15.4962L12.003 16.4979L11.0013 15.4962L9.99958 16.4979L8.99784 15.4962L15.0082 9.48576L13.0048 7.48229L2.98743 17.4996L13.0048 27.517L15.0082 25.5135L8.99784 19.5031L9.99957 18.5014L11.0013 19.5031L12.003 18.5014L13.0048 19.5031L14.0065 18.5014L15.0082 19.5031L16.01 18.5014L17.0117 19.5031L18.0135 18.5014L19.0152 19.5031L20.0169 18.5014L21.0187 19.5031L22.0204 18.5014L23.0221 19.5031L24.0239 18.5014L25.0256 19.5031L26.0273 18.5014L27.0291 19.5031L28.0308 18.5014L29.0325 19.5031L31.036 17.4996L29.0325 15.4962Z"
+                                                  fill="#161616" />
+                                        </svg>
+                                    </button>
+                                    <button id="team_arrow_right"
+                                            class="js-team-arrow-right border border-2 border-secondary rounded-circle p-2 d-flex align-items-center justify-content-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"
+                                             viewBox="0 0 35 35" fill="none">
+                                            <path d="M5.01434 19.5038L6.01607 18.5021L7.01781 19.5038L8.01954 18.5021L9.02128 19.5038L10.023 18.5021L11.0247 19.5038L12.0265 18.5021L13.0282 19.5038L14.03 18.5021L15.0317 19.5038L16.0334 18.5021L17.0352 19.5038L18.0369 18.5021L19.0386 19.5038L20.0404 18.5021L21.0421 19.5038L22.0438 18.5021L23.0456 19.5038L24.0473 18.5021L25.049 19.5038L19.0386 25.5142L21.0421 27.5177L31.0594 17.5004L21.0421 7.48301L19.0386 9.48648L25.049 15.4969L24.0473 16.4986L23.0456 15.4969L22.0438 16.4986L21.0421 15.4969L20.0404 16.4986L19.0386 15.4969L18.0369 16.4986L17.0352 15.4969L16.0334 16.4986L15.0317 15.4969L14.03 16.4986L13.0282 15.4969L12.0265 16.4986L11.0247 15.4969L10.023 16.4986L9.02128 15.4969L8.01954 16.4986L7.01781 15.4969L6.01608 16.4986L5.01434 15.4969L3.01087 17.5004L5.01434 19.5038Z"
+                                                  fill="#161616" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div> <!-- Team Row -->
+                            <div class="js-team-carousel-row row flex-nowrap pb-lg-5">
+
+
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-1.webp"
+                                                 class="w-100  object-fit-cover" alt="Ashraf Fahmy" />
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/web mock 6.webp"
+                                                 class="w-100  object-fit-cover" alt="Web Mock" />
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-2.webp"
+                                                 class="w-100  object-fit-cover" alt="Web Mock" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-3.webp"
+                                                 class="w-100  object-fit-cover" alt="Web Mock" />
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-1.webp"
+                                                 class="w-100  object-fit-cover" alt="Web Mock" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-card col-lg-4">
+                                    <div class="team_card position-relative text-center">
+                                        <div class="team_card_img">
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-2.webp"
+                                                 class="w-100  object-fit-cover" alt="Web Mock" />
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <section class="contact_portfolio pt64 pb64 section-lines-a bg-primary">
+                        <div class="container p-5 ">
+                            <div class="txt_content mb-lg-5 mb-3 d-flex flex-column align-items-center justify-content-center gap-4 gap-lg-5 ">
+                                <div class="contact_portfolio-section me-1 d-flex flex-column align-items-center justify-content-center text-center  gap-3 gap-lg-4"
+                                     style="max-width: 1000px;">
+                                    <h2>Bored of the usual?
+                                        <br />
+                                        Be out of the world with us!
+                                    </h2>
+                                    <p class="me-1">
+                                        Ready to escape the ordinary? Step into extraordinary with us!
+                                        <br />
+                                        Ready to level up your marketing?! Be out of the world with us!
+                                        <br />
+                                        Done with the same old? Let’s break the mold and create something extraordinary together!
+                                    </p>
+                                </div>
+                                <a href="/contactus" class="btn btn-outline-primary global__animated_btn_hovered ">
+                                    Contact Us
+                                </a>
+                            </div>
+
+
+                        </div>
+                    </section>
+                </div>
+            </t>
+
+        </template>
+
+        <record id="portfolio_details_page" model="theme.website.page">
+            <field name="view_id" ref="portfolio_details_template" />
+            <field name="is_published" eval="True" />
+            <field name="url">/portfolio-details</field>
+        </record>
+    </data>
+</odoo>
+

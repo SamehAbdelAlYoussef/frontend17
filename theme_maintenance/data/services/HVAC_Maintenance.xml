@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!--
+        Theme Service Data
+        HVAC & Cooling Systems Maintenance Service
+        -->
+
+        <!-- ============================================================ -->
+        <!-- Template -->
+        <!-- ============================================================ -->
+
+        <!-- HVAC Maintenance Template -->
+
+        <template
+                id="theme_service_view_hvac_maintenance"
+                name="HVAC Maintenance Template"
+        >
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why us
+                            </h4>
+                            <h2>Why choose Taqat for "Air Conditioning and Cooling Systems Maintenance"?</h2>
+                            <h4>
+                                Because we combine expertise, speed, and modern technologies to ensure your systems
+                                always perform at their best.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Quick Response</h3>
+                                        <h4>We provide fast, reliable support within our coverage area, available 24/7
+                                            for emergency repairs.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Specialized teams</h3>
+                                        <h4>Our certified technicians are trained in the latest maintenance techniques,
+                                            ensuring precise and efficient service.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Detailed Reports</h3>
+                                        <h4>We deliver comprehensive technical reports that document the system's
+                                            condition and perform maintenance, enabling data-driven decision-making.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Quality Materials</h3>
+                                        <h4>We use certified spare parts and materials that meet standards, guaranteeing
+                                            reliable performance and longer system lifespan.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How Do Clients Benefit from This Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">
+                            We offer more than just maintenance—we provide a seamless experience that ensures consistent
+                            cooling, cost savings, and extended system lifespan.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Stable Performance &amp; Higher Efficiency</h3>
+                                <h4 class="line-clamp-5">Regular maintenance preserves cooling and heating efficiency,
+                                    ensuring consistent
+                                    comfort throughout the year without sudden fluctuations.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Energy &amp; Cost Savings</h3>
+                                <h4 class="line-clamp-5">Efficient systems consume less energy, meaning lower monthly
+                                    bills without compromising
+                                    cooling quality.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Fewer Unexpected Breakdowns</h3>
+                                <h4 class="line-clamp-5">Ongoing inspections and early fault detection reduce the
+                                    chances of sudden shutdowns or
+                                    costly equipment damage.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the air conditioning and cooling
+                                maintenance needs of a wide range of sectors, with highly skilled teams and reliable
+                                services tailored to the unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Shopping malls</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Health care facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Educational facilities</h2>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That's why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of cleaning service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams using advanced tools and techniques.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent quality performance
+                                            through regular visits and fast support for any post-service feedback.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of cleaning
+                                                        service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams using advanced tools and techniques.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent quality
+                                                        performance
+                                                        through regular visits and fast support for any post-service
+                                                        feedback.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <!-- ============================================================ -->
+        <!-- Service Record -->
+        <!-- ============================================================ -->
+
+        <!-- HVAC Maintenance Record -->
+
+        <record id="theme_service_hvac_maintenance" model="theme.website.service">
+            <field name="name">Innovative maintenance solutions to ensure HVAC year-round efficiency</field>
+            <field name="sequence">10</field>
+            <field name="view_id" ref="theme_service_view_hvac_maintenance"/>
+            <field name="description">
+                <![CDATA[At Taqat, we provide both scheduled and emergency maintenance services for all types of air conditioning and cooling systems, using advanced tools and certified technicians. Our goal is to maintain optimal performance, reduce energy consumption, and prevent unexpected breakdowns. Our services include system inspection, filter cleaning, gas refilling, and effective leak treatment. With Taqat, you'll enjoy cool, safe, and highly efficient air conditioning systems throughout the year.]]>
+            </field>
+            <field name="icon"
+            ><![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+  <path d="M0 1.904C0 0.861 0.861 0 1.904 0H14.596C15.639 0 16.5 0.861 16.5 1.904V7.674C16.4969 8.17791 16.2952 8.66027 15.9388 9.0165C15.5824 9.37273 15.0999 9.57411 14.596 9.577H1.904C1.39992 9.57411 0.917305 9.37259 0.560859 9.01614C0.204414 8.6597 0.00288729 8.17708 0 7.673V1.904ZM12.115 8.077V6.519C12.112 6.41281 12.0684 6.31179 11.9933 6.23668C11.9182 6.16156 11.8172 6.11802 11.711 6.115H4.789C4.68298 6.11827 4.58222 6.16192 4.50731 6.23701C4.4324 6.3121 4.38901 6.41298 4.386 6.519V8.077H12.115ZM4.788 10.96C4.98691 10.96 5.17768 11.039 5.31833 11.1797C5.45898 11.3203 5.538 11.5111 5.538 11.71C5.538 12.335 5.524 13.2 5.233 13.915C5.07713 14.3227 4.80701 14.6769 4.455 14.935C4.067 15.212 3.595 15.345 3.058 15.345C2.85909 15.345 2.66832 15.266 2.52767 15.1253C2.38702 14.9847 2.308 14.7939 2.308 14.595C2.308 14.3961 2.38702 14.2053 2.52767 14.0647C2.66832 13.924 2.85909 13.845 3.058 13.845C3.341 13.845 3.495 13.778 3.585 13.714C3.679 13.647 3.768 13.537 3.843 13.351C4.008 12.945 4.038 12.367 4.038 11.711C4.038 11.5121 4.11702 11.3213 4.25767 11.1807C4.39832 11.04 4.58909 10.961 4.788 10.961M8.25 10.961C8.44891 10.961 8.63968 11.04 8.78033 11.1807C8.92098 11.3213 9 11.5121 9 11.711V15.75C9 15.9489 8.92098 16.1397 8.78033 16.2803C8.63968 16.421 8.44891 16.5 8.25 16.5C8.05109 16.5 7.86032 16.421 7.71967 16.2803C7.57902 16.1397 7.5 15.9489 7.5 15.75V11.711C7.5 11.5121 7.57902 11.3213 7.71967 11.1807C7.86032 11.04 8.05109 10.961 8.25 10.961ZM11.711 10.961C11.9099 10.961 12.1007 11.04 12.2413 11.1807C12.382 11.3213 12.461 11.5121 12.461 11.711C12.461 12.368 12.491 12.946 12.657 13.352C12.732 13.538 12.821 13.648 12.915 13.715C13.005 13.779 13.159 13.846 13.442 13.846C13.6409 13.846 13.8317 13.925 13.9723 14.0657C14.113 14.2063 14.192 14.3971 14.192 14.596C14.192 14.7949 14.113 14.9857 13.9723 15.1263C13.8317 15.267 13.6409 15.346 13.442 15.346C12.905 15.346 12.432 15.213 12.045 14.936C11.693 14.6779 11.4229 14.3237 11.267 13.916C10.977 13.201 10.961 12.336 10.961 11.711C10.961 11.5121 11.04 11.3213 11.1807 11.1807C11.3213 11.04 11.5121 10.961 11.711 10.961Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"
+            ><![CDATA[HVAC System Maintenance]]></field>
+
+            <field
+                    name="image_1920"
+                    type="base64"
+                    file="theme_maintenance/static/src/imgs/y_home/wireman.webp"
+            />
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/service1.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_core"/>
+        </record>
+    </data>
+</odoo>

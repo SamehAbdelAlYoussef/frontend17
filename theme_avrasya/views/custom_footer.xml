@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <template id="custom_avrasya_footer" inherit_id="website.layout" name="Avrasya Footer">
+    <xpath expr="//footer" position="replace">
+      <footer class="footer__custom pt80 bg-primary">
+        <div class="container">
+          <div class="mb80" style="max-width: 287px">
+            <img src="/theme_avrasya/static/src/images/global/avrasya__logo-white.webp" alt="Avrasya" class="w-100 h-100"/>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-lg-9">
+              <ul class="footer__list d-flex align-items-center list-unstyled mb56 gap-3 gap-lg-5 flex-wrap">
+                <li>
+                  <a href="/" class="text-white">Home</a>
+                </li>
+                <li>
+                  <a href="/aboutus" class="text-white">About Us</a>
+                </li>
+                <li>
+                  <a href="/services" class="text-white">Services</a>
+                </li>
+                <li>
+                  <a href="/case-study" class="text-white">Case Study</a>
+                </li>
+                <li>
+                  <a href="/blog" class="text-white">Blog</a>
+                </li>
+              </ul>
+              <h2 class="h5 fw-bold text-white mb-4">Contact Us</h2>
+              <li class="d-flex flex-column mb-2 fw-normal">
+                <p class="text-white">Office Number</p>
+                <a t-if="website.company_id.phone" t-att-href="'tel: %s' %website.company_id.phone" class="text-white">
+                  <span class="bi bi-phone me-1"/>
+                  <span t-field="website.company_id.phone"/>
+                </a>
+              </li>
+              <li class="d-flex flex-column fw-normal mb32">
+                <p class="text-white">Mobile Number</p>
+                <a t-if="website.company_id.mobile" t-att-href="'tel: %s' %website.company_id.mobile" class="text-white">
+                  <span class="bi bi-phone me-1"/>
+                  <span t-field="website.company_id.mobile"/>
+                </a>
+              </li>
+            </div>
+            <div class="col-lg-3">
+             <div class="s_social_media text-start o_not_editable" data-snippet="s_social_media" data-name="Social Media" contenteditable="false">
+                                <h5 class="s_social_media_title d-none" contenteditable="true">Follow us</h5>
+                                <a href="/website/social/facebook" target="_blank" aria-label="Facebook">
+                                    <span class="display-2-fs fa fa-facebook-square text-white links-hover"/>
+                                </a>
+                   <a href="/website/social/linkedin" target="_blank" aria-label="LinkedIn">
+                                    <span class="display-2-fs fa fa-youtube-play text-white links-hover"/>
+                                </a>
+                                <a href="/website/social/twitter" target="_blank" aria-label="Twitter">
+                                    <span class="display-2-fs fa fa-twitter text-white links-hover"/>
+                                </a>
+
+                                <a href="/website/social/instagram" class="text-800" aria-label="Extra page">
+                                    <span class="display-2-fs fa fa-instagram text-white links-hover"/>
+                                </a>
+                            </div>
+            </div>
+          </div>
+          <div class="pt40 pb40 copyright">
+            <p class="text-white m-0 fw-light">
+              © <t t-esc="datetime.datetime.now().year"/> All Rights Reserved
+            </p>
+          </div>
+        </div>
+      </footer>
+    </xpath>
+  </template>
+</odoo>

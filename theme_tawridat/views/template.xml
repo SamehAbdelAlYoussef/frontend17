@@ -1,0 +1,353 @@
+<odoo>
+  <!-- plog post -->
+  <template id="blog_posts_template_snippet">
+    <t t-set="blog_posts" t-value="request.env['blog.post'].search([], limit=7, order='post_date desc')"/>
+    <section class="blogs-posts py-lg-5 py-3">
+      <div class="container py-lg-4 py-0" t-if="blog_posts">
+        <div class="row">
+          <div class="min-titele">
+            <h3 class="fs-1 text-secondary fw-bolder pb-3">Blogs</h3>
+            <p class="text-secondary w-4 pb-2">
+              We offer rich and diverse content aimed at educating and informing
+              readers about the latest developments and trends in the fields of
+              procurement, logistics, customs clearance, and digital technology.
+              Through in-depth articles and specialized analyses, Tawridat seeks
+              to share its expertise and knowledge to enhance readers'
+              understanding and provide them with best practices and strategies
+              for improving supply chains and reducing costs.
+            </p>
+          </div>
+          <div class="owl-carousel box-blog box-blogs o_not_editable owl-theme">
+            <t t-foreach="blog_posts" t-as="blog_post" t-key="blog_post.id">
+              <article class="item h-100" style="height: 100% !important">
+                <a
+                  t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                  t-attf-class="box_recent_post h-100 #{'' if blog_post.website_published else 'opacity-50'} shadow-sm rounded-5 my-3 d-flex flex-column"
+                  style="padding: 16px; background-color: #f8f8f8; border: 1px solid #48457e4d;">
+                  <t t-if="not blog_post.website_published">
+                    <div class="badge badge-warning position-absolute top-0 p-2 bg-danger z-index-1">
+                      Unpublished
+                    </div>
+                  </t>
+                  <t t-call="website.record_cover">
+                    <t t-set="_record" t-value="blog_post"/>
+                    <t t-set="additionnal_classes"
+                       t-value="'o_list_cover custom_image o_not_editable rounded-5 overflow-hidden shadow mb-3'"/>
+                  </t>
+                  <div class="d-flex content-date flex-wrap pt-3 justify-content-between">
+                    <p class="widget line-clamp-1 w-4" t-out="blog_post.blog_id.name"/>
+                    <time class="text-secondary w-2"
+                          t-if="blog_post.post_date"
+                          t-out="blog_post.post_date.strftime('%B %d, %Y')"/>
+                  </div>
+                  <p style="height: 72px"
+                     class="line-clamp-2 description mb-auto fs-3 text-secondary"
+                     t-out="blog_post.name"/>
+                </a>
+              </article>
+            </t>
+          </div>
+          <a
+            href="/blog"
+            class="btn mt-4 text-center w-auto m-auto btn-secondary text-white w-2"
+          >
+            View All Blogs
+          </a>
+        </div>
+      </div>
+    </section>
+  </template>
+  <!-- Testmonials -->
+  <template id="testimonials">
+    <section class="testimonials py-md-5 py-3">
+      <div class="container py-md-2">
+        <div class="row">
+          <p class="widget text-center m-auto fs-4 c-2 mb-3">Testmonials</p>
+          <div class="min-titele text-center">
+            <h3 class="text-secondary mb-3 fs-1 fw-bold">
+              Customer<br class="d-md-none" />
+              Testimonials &#8211; See <br class="d-md-none" />
+              How Our Clients <br class="d-md-none" />Perceive Us!
+            </h3>
+            <p class="w-2 m-auto">
+              At Tawridat, we pride ourselves on providing solutions that enable
+              businesses to achieve unparalleled success. But don't just take
+              our word for it—read what our valued customers say about their
+              experiences.
+            </p>
+            <div class="testimonials-carousel box-testimonials mt-lg-5 mt-2">
+              <!-- Testimonial Card 1 -->
+              <div class="testimonial-card item" data-name="Testimonial">
+                <div class="box position-relative">
+                  <p class="text-start p-0 line-clamp-5 text-secondary" style="max-width: 362px">
+                    Lorem ipsum dolor sit amet, consectetur adipisci
+                    elit, sed eiusmod tempor incidunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam,
+                    quis nostrum exercitationem ullam corporis
+                    suscipit laborios
+                  </p>
+                  <div class="details mt-3 d-flex gap-2">
+                    <img class="rounded-pill" style="width: 48px; height: 48px; object-fit: cover;"
+                         src="/web/static/img/placeholder.png"/>
+                    <div class="ms-2 text-start">
+                      <h4 class="fs-3 fw-bolder">Ashraf Fahmy</h4>
+                      <p class="text-dark-50 w-4">Lorem ipsum</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial Card 2 -->
+              <div class="testimonial-card item" data-name="Testimonial">
+                <div class="box position-relative">
+                  <p class="text-start p-0 line-clamp-5 text-secondary" style="max-width: 362px">
+                    Lorem ipsum dolor sit amet, consectetur adipisci
+                    elit, sed eiusmod tempor incidunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam,
+                    quis nostrum exercitationem ullam corporis
+                    suscipit laborios
+                  </p>
+                  <div class="details mt-3 d-flex gap-2">
+                    <img class="rounded-pill" style="width: 48px; height: 48px; object-fit: cover;"
+                         src="/web/static/img/placeholder.png"/>
+                    <div class="ms-2 text-start">
+                      <h4 class="fs-3 fw-bolder">Ashraf Fahmy</h4>
+                      <p class="text-dark-50 w-4">Lorem ipsum</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial Card 3 -->
+              <div class="testimonial-card item" data-name="Testimonial">
+                <div class="box position-relative">
+                  <p class="text-start p-0 line-clamp-5 text-secondary" style="max-width: 362px">
+                    Lorem ipsum dolor sit amet, consectetur adipisci
+                    elit, sed eiusmod tempor incidunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam,
+                    quis nostrum exercitationem ullam corporis
+                    suscipit laborios
+                  </p>
+                  <div class="details mt-3 d-flex gap-2">
+                    <img class="rounded-pill" style="width: 48px; height: 48px; object-fit: cover;"
+                         src="/web/static/img/placeholder.png"/>
+                    <div class="ms-2 text-start">
+                      <h4 class="fs-3 fw-bolder">Ashraf Fahmy</h4>
+                      <p class="text-dark-50 w-4">Lorem ipsum</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial Card 4 -->
+              <div class="testimonial-card item" data-name="Testimonial">
+                <div class="box position-relative">
+                  <p class="text-start p-0 line-clamp-5 text-secondary" style="max-width: 362px">
+                    Lorem ipsum dolor sit amet, consectetur adipisci
+                    elit, sed eiusmod tempor incidunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam,
+                    quis nostrum exercitationem ullam corporis
+                    suscipit laborios
+                  </p>
+                  <div class="details mt-3 d-flex gap-2">
+                    <img class="rounded-pill" style="width: 48px; height: 48px; object-fit: cover;"
+                         src="/web/static/img/placeholder.png"/>
+                    <div class="ms-2 text-start">
+                      <h4 class="fs-3 fw-bolder">Ashraf Fahmy</h4>
+                      <p class="text-dark-50 w-4">Lorem ipsum</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+  <!-- faQs -->
+  <template id="faQs">
+    <section class="py-lg-5 py-2">
+      <div class="container py-lg-4">
+        <div class="row py-3">
+          <div class="col-lg-4">
+            <p class="widget mb-3 w-4 fs-3">FAQs</p>
+            <h3
+              style="max-width: 356px"
+              class="fw-bold pb-1 text-secondary fs-2"
+            >
+              Everything You Need to Know About Our Services
+            </h3>
+            <p class="text-secondary w-2">
+              Do you have questions about our services, supply chain, or
+              ordering process? We've collected the most frequently asked
+              questions with clear answers to help you easily find the
+              information you need. If you don't find your answer here, don't
+              hesitate to get in touch!
+            </p>
+          </div>
+          <div class="col-lg-8">
+            <div class="s_faq_collapse ps-xxl-5">
+              <div id="myCollapse" class="accordion" role="tablist" style="gap: 16px; display: flex; flex-direction: column;">
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="true"
+                     class="card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_1" aria-controls="myCollapseTab_1">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse show" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_1">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosLorem ipsum dolor
+                        sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad
+                        minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosLorem ipsum dolor sit amet,
+                        consectetur adipisc
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                     class="collapsed card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_2" aria-controls="myCollapseTab_2">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_2">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laborios.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                     class="collapsed card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_3" aria-controls="myCollapseTab_3">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_3">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laborios.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                     class="collapsed card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_4" aria-controls="myCollapseTab_4">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_4">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laborios.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                     class="collapsed card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_5" aria-controls="myCollapseTab_5">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_5">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laborios.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card rounded-4 border-0" style="background-color: #F6F6F6;" data-name="Item" role="presentation">
+                  <a href="#" role="tab" data-bs-toggle="collapse" aria-expanded="false"
+                     class="collapsed card-header fw-bold fs-3 text-secondary s_faq_collapse_right_icon"
+                     style="border: none; background: transparent;"
+                     data-bs-target="#myCollapseTab_6" aria-controls="myCollapseTab_6">
+                    Lorem ipsum dolor sit amet consectetur?
+                  </a>
+                  <div class="collapse" data-bs-parent="#myCollapse" role="tabpanel" id="myCollapseTab_6">
+                    <div class="card-body acc-body pt-0">
+                      <p class="card-text text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna
+                        aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laborios.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+  <!-- partners -->
+  <template id="partners">
+    <t t-set="partners_list" t-value="request.env['website.partners'].search([('website_id', '=', request.env['website'].get_current_website().id)], limit=9)"/>
+    <section
+      class="our-partners py-lg-5 py-3"
+      style="background-color: #f6f6f6"
+    >
+      <div class="container-fluid py-lg-4">
+        <p class="widget m-auto mb-4 mb-md-5 fs-3 w-2">
+          Our partners and clients
+        </p>
+        <section class="container o_not_editable" t-if="partners_list">
+          <div class="row">
+            <t t-foreach="partners_list" t-as="partner" t-key="partner.id">
+              <div class="col-4">
+                <img
+                  t-attf-src="/web/image/website.partners/#{partner.id}/image"
+                  class="m-auto d-block image-partners rounded-42 mb-4 w-100"
+                  t-att-alt="partner.name"
+                />
+              </div>
+            </t>
+          </div>
+        </section>
+      </div>
+    </section>
+  </template>
+  <!-- contact us  -->
+  <template id="contact_us">
+    <section class="contact-us py-5 mx-2 mx-md-0">
+      <div class="container py-3 py-md-5 rounded-5">
+        <div class="row ps-2">
+          <div class="col-12 text-center">
+            <p class="widget fs-3 m-auto mb-3">Contact Us</p>
+            <h3 class="fs-1 text-white fw-bolder mb-3">
+              Unleash Your Business Potential with Our Sustainable Solutions!
+            </h3>
+            <p class="m-auto text-white w-4">
+              Tawridat... A leading company innovates solutions that enhance the
+              quality of life for individuals and contribute to the advancement
+              of societies. We offer a broad and diverse range of services
+              across various sectors, including trade, construction, technology,
+              and sustainable solutions. Our goal is to make a positive impact
+              by meeting the needs of our clients and partners with the highest
+              levels of professionalism. Contact us and book a free consultation
+              in your field of work.
+            </p>
+            <a
+              href="/contactus"
+              class="btn btn-primary rounded w-4 text-white mt-3 mt-md-4"
+            >
+              Get a Free Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+</odoo>

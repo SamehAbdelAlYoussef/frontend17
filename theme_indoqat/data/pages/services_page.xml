@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template id="services_template" name="Our Services">
+            <t t-set="additional_title" t-valuef="Our Services"/>
+
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-services">
+                    <section class="pb24 services-hero ">
+                        <div class="container  d-flex flex-column ">
+                            <div class="hero-bg d-flex flex-column align-items-center p-2 p-lg-4  gap-4 order-2 order-lg-1  ">
+                                <div class="bg-white tag p-2 rounded-4 d-flex justify-content-center align-items-center o_animable o_animate o_anim_zoom_in"
+                                     style="--wanim-duration: 1s; --wanim-intensity: 80;">
+                                    <h1 class="h4 m-0 text-center">
+                                        Our Services
+                                    </h1>
+                                </div>
+
+                                <div class="txt-hero text-center d-flex flex-column align-items-center gap-4  ">
+                                    <h2 class="h1 o_animable o_animate o_anim_fade_in"
+                                        style="max-width: 878px; --wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 60;">
+                                        Collaborate with Indoqat and start your journey toward distinction and
+                                        sustainable success.
+                                    </h2>
+                                    <p class="display-6 para o_animable o_animate o_anim_fade_in"
+                                       style="--wanim-duration: 1.2s; --wanim-delay: 0.3s; --wanim-intensity: 50;">
+                                        At Indoqat, we provide more than just exceptional services… we forge meaningful
+                                        partnerships built on a deep understanding of your needs.
+                                    </p>
+                                    <p class="display-6 para o_animable o_animate o_anim_fade_in"
+                                       style="--wanim-duration: 1.2s; --wanim-delay: 0.4s; --wanim-intensity: 50;">
+                                        From development consulting and logistics services to digital transformation and
+                                        investment empowerment, we deliver smart, innovative solutions that drive your
+                                        business forward efficiently.
+                                    </p>
+                                </div>
+
+                                <div class="double-image overflow-hidden d-flex gap-5 justify-content-center justify-content-lg-between">
+                                    <img src="/theme_indoqat/static/src/imgs/services/Hero-vector.webp" alt="globe"
+                                         class="left-globe position-absolute" loading="lazy"/>
+                                    <img src="/theme_indoqat/static/src/imgs/services/Hero-vector.webp" alt="globe"
+                                         class="right-globe position-absolute d-none d-lg-block" loading="lazy"/>
+                                </div>
+                            </div>
+
+                            <div class="hero-photo order-1 order-lg-2   rounded-4 p-2 o_animable o_animate o_anim_zoom_out"
+                                 style="--wanim-duration: 1.5s; --wanim-delay: 0.5s; --wanim-intensity: 85;">
+                                <img src="/theme_indoqat/static/src/imgs/services/Indoqat.webp"
+                                     alt="Indoqat Green Wall"
+                                     class="rounded-4 h-100 w-100" loading="lazy"/>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="basic_services pt80 pb64 ">
+
+                        <div class="container">
+                            <h1 class="display-1 text-center my-lg-5 bservices-title o_animable o_animate o_anim_fade_in"
+                                style="font-weight:700; --wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                <span class="text-primary">Our Basic</span>
+                                Services
+                            </h1>
+                        </div>
+                    </section>
+                    <section class="basic_services  pb80 ">
+                        <div class="container  pt-lg-5">
+                            <div class="row right-basi  cs o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                 id="1"
+                                 style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                <span class="text-primary h1 custom-ol">01</span>
+                                <div class="col-lg-6 col-xl-7 pb-3 pb-lg-5">
+                                    <h3 class="text-dark h1 mb-3" style="max-width:450px">
+                                        Real Estate Development &amp; Investment
+                                    </h3>
+                                </div>
+                                <p class="display-5 col-lg-6 col-xl-5 pb-3 pb-lg-5">We handle every stage of real estate
+                                    development
+                                    to ensure its alignment with sustainability standards and the evolving demands of
+                                    the market.
+                                </p>
+                                <div class="col-lg-6 col-xl-5  align-content-center  order-lg-last  services_description">
+                                    <div class="custom-ol-wrapper ">
+                                        <ol>
+                                            <li>
+                                                <h3>Comprehensive Feasibility Studies for Real Estate Projects</h3>
+                                                <h5 class="fw-normal">We conduct in-depth financial and technical
+                                                    analysis to identify
+                                                    profitable real estate opportunities in Indonesia.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Developing Residential, Commercial &amp; Tourism Complexes</h3>
+                                                <h5 class="fw-normal">We design and build diverse real estate projects
+                                                    that match client
+                                                    needs and investment goals.
+                                                </h5>
+                                            </li>
+
+                                            <li>
+                                                <h3>Efficient Construction &amp; Project Execution</h3>
+                                                <h5 class="fw-normal">We manage all construction phases to ensure timely
+                                                    delivery and
+                                                    top-quality results.
+                                                </h5>
+                                            </li>
+                                        </ol>
+
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6 col-xl-7 pe-lg-4 ">
+
+                                    <img src="/theme_indoqat/static/src/imgs/services/basic-services1.webp"
+                                         alt="basic1" class="w-100" loading="lazy"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="basic_services  pb80 ">
+                        <div class="container  pt-lg-5">
+                            <div class="row right-basics o_animable o_animate o_anim_slide_in o_anim_from_right"
+                                 id="2"
+                                 style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                <span class="text-primary h1 custom-ol">02</span>
+                                <div class="col-lg-6 col-xl-7 pb-3 pb-lg-5">
+                                    <h3 class="text-dark h1" style="max-width:450px">
+                                        Alternative &amp; Sustainable Energy
+                                    </h3>
+                                </div>
+                                <p class="display-5 col-lg-6 col-xl-5 pb-3 pb-lg-5">We invest in solar energy projects
+                                    and smart
+                                    environmental solutions to drive energy efficiency and sustainable growth.
+                                </p>
+                                <div class="col-lg-6 col-xl-5  align-content-center  order-lg-last services_description">
+                                    <div class="custom-ol-wrapper ">
+                                        <ol>
+                                            <li>
+                                                <h3>Building Solar Power Stations</h3>
+                                                <h5 class="fw-normal">We construct high-performance solar systems to
+                                                    generate clean energy.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Smart Energy-Saving System Design</h3>
+                                                <h5 class="fw-normal">We develop intelligent solutions to reduce
+                                                    electricity consumption and optimize energy efficiency.
+                                                </h5>
+                                            </li>
+
+                                            <li>
+                                                <h3>Integrated Energy Solutions for Facilities</h3>
+                                                <h5 class="fw-normal">We implement smart energy strategies to boost
+                                                    efficiency across facilities.
+                                                </h5>
+                                            </li>
+                                        </ol>
+
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6 col-xl-7 pe-lg-4 ">
+
+                                    <img src="/theme_indoqat/static/src/imgs/services/basic-services2.webp"
+                                         alt="basic2" class="w-100" loading="lazy"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="basic_services  pb80 ">
+                        <div class="container  pt-lg-5">
+                            <div class="row right-basics o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                 id="1"
+                                 style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                <span class="text-primary h1 custom-ol">03</span>
+                                <div class="col-lg-6 col-xl-7 pb-3 pb-lg-5">
+                                    <h3 class="text-dark h1" style="max-width:450px">
+                                        Smart Commercial Agriculture
+                                    </h3>
+                                </div>
+                                <p class="display-5 col-lg-6 col-xl-5 pb-3 pb-lg-5">We develop high-tech farms to
+                                    enhance
+                                    productivity and promote sustainable export-driven agriculture.
+                                </p>
+                                <div class="col-lg-6 col-xl-5  align-content-center  order-lg-last services_description">
+                                    <div class="custom-ol-wrapper ">
+                                        <ol>
+                                            <li>
+                                                <h3>Boosting Farm Output with Digital Innovation</h3>
+                                                <h5 class="fw-normal">We provide digital tools and automation to
+                                                    maximize agricultural efficiency.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Smart Irrigation System Deployment</h3>
+                                                <h5 class="fw-normal">We apply advanced irrigation methods to conserve
+                                                    resources and ensure healthy crop growth.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Organic Crop Production for Export Markets</h3>
+                                                <h5 class="fw-normal">We grow high-quality organic produce that complies
+                                                    with international export standards.
+                                                </h5>
+                                            </li>
+
+
+                                        </ol>
+
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6 col-xl-7 pe-lg-4 ">
+
+                                    <img src="/theme_indoqat/static/src/imgs/services/basic-services3.webp"
+                                         alt="basic3" class="w-100" loading="lazy"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="basic_services  pb80 ">
+                        <div class="container  pt-lg-5">
+                            <div class="row right-basics o_animable o_animate o_anim_slide_in o_anim_from_right"
+                                 id="4"
+                                 style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                <span class="text-primary h1 custom-ol">04</span>
+                                <div class="col-lg-6 col-xl-7 pb-3 pb-lg-5">
+                                    <h3 class="text-dark h1" style="max-width:450px">
+                                        Import &amp; Export
+                                    </h3>
+                                </div>
+                                <p class="display-5 col-lg-6 col-xl-5 pb-3 pb-lg-5">We streamline trade between
+                                    Indonesia and global
+                                    markets with a focus on construction materials, agriculture, and food products.
+                                </p>
+                                <div class="col-lg-6 col-xl-5  align-content-center  order-lg-last services_description">
+                                    <div class="custom-ol-wrapper ">
+                                        <ol>
+                                            <li>
+                                                <h3>Exporting Premium Indonesian Agricultural Goods</h3>
+                                                <h5 class="fw-normal">We produce and supply premium agricultural crops,
+                                                    ensuring excellent quality for international markets.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Importing Reliable Construction &amp; Engineering Materials</h3>
+                                                <h5 class="fw-normal">We provide trusted building supplies and equipment
+                                                    for development projects.
+                                                </h5>
+                                            </li>
+
+                                            <li>
+                                                <h3>Professional Trade Brokerage Services</h3>
+                                                <h5 class="fw-normal">We connect companies through seamless trade
+                                                    facilitation and expert commercial mediation.
+                                                </h5>
+                                            </li>
+                                        </ol>
+
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6 col-xl-7 pe-lg-4 ">
+
+                                    <img src="/theme_indoqat/static/src/imgs/services/basic-services4.webp"
+                                         alt="basic4" class="w-100" loading="lazy"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="basic_services  pb80 ">
+                        <div class="container pt-lg-5">
+                            <div class="row right-basics o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                 id="5"
+                                 style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                <span class="text-primary h1 custom-ol">05</span>
+                                <div class="col-lg-6 col-xl-7 pb-3 pb-lg-5">
+                                    <h3 class="text-dark h1" style="max-width:450px">
+                                        Social &amp; Environmental Responsibility
+                                    </h3>
+                                </div>
+                                <p class="display-5 col-lg-6 col-xl-5 pb-3 pb-lg-5">We champion humanitarian and
+                                    environmental
+                                    efforts and embed sustainability into every aspect of our operations.
+                                </p>
+                                <div class="col-lg-6 col-xl-5  align-content-center  order-lg-last services_description">
+                                    <div class="custom-ol-wrapper ">
+                                        <ol>
+                                            <li>
+                                                <h3>Supporting Orphan Care &amp; Charitable Programs</h3>
+                                                <h5 class="fw-normal">We contribute to impactful social programs that
+                                                    uplift underserved communities.
+                                                </h5>
+                                            </li>
+                                            <li>
+                                                <h3>Delivering Humanitarian Infrastructure in Developing Regions</h3>
+                                                <h5 class="fw-normal">We build vital facilities that enhance the quality
+                                                    of life in needful areas.
+                                                </h5>
+                                            </li>
+
+                                            <li>
+                                                <h3>Promoting Environmental Sustainability Across Operations</h3>
+                                                <h5 class="fw-normal">We apply eco-conscious standards throughout all
+                                                    our business activities.
+                                                </h5>
+                                            </li>
+                                        </ol>
+
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-6 col-xl-7 pe-lg-4 ">
+
+                                    <img src="/theme_indoqat/static/src/imgs/services/basic-services5.webp"
+                                         alt="basic5" class="w-100" loading="lazy"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="pt120 pb168 indoqat-solutions">
+                        <div class="container d-flex flex-column align-items-center">
+                            <h2 class="display-2 fw-bold text-center w880 mb-4 o_animable o_animate o_anim_fade_in"
+                                style="--wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                We Provide <span class="text-primary">solutions</span> that drive meaningful change in
+                                Indonesian society.
+                            </h2>
+                            <p class="display-5 text-center w880 mb-4 o_animable o_animate o_anim_fade_in"
+                               style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                We develop a wide range of integrated solutions designed to empower individuals and
+                                organizations to foster sustainable growth in their communities.
+                            </p>
+                            <div class="d-grid justify-content-center gap-3 grid-cols-1 lg:grid-cols-2">
+                                <div class="d-flex flex-column gap-3">
+                                    <div class="d-grid grid-cols-1 lg:grid-cols-2 gap-3">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Mosque.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2 ">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Building Mosques
+                                                </p>
+                                                <p class="mb-0 text-white clamp-4">
+                                                    We handle the design and development of mosques to ensure they meet
+                                                    the highest standards of quality and sustainability.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy" src="/theme_indoqat/static/src/imgs/services/Well.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Well Drilling
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We provide clean water to underserved areas through well drilling
+                                                    projects that we oversee and manage.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-grid grid-cols-1">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/School.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    School Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We build schools with advanced technologies and modern teaching
+                                                    methods to provide high quality education to children.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3">
+                                    <div class="d-grid grid-cols-1">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Health-care.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Healthcare Centers Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We create fully equipped healthcare centers to deliver comprehensive
+                                                    medical services to communities.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-grid grid-cols-1 lg:grid-cols-2 gap-3">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy" src="/theme_indoqat/static/src/imgs/services/Human.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Humanitarian Project Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We launch innovative relief projects to deliver immediate assistance
+                                                    to communities in crisis.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Social.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Social Project Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We design and implement inclusive social projects that enhance
+                                                    living standards and foster community solidarity.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="text-center ready-section pt80 pb80">
+                        <div class="container p-xl-5">
+                            <div class="d-flex flex-column align-items-center">
+                                <h2 class="ready-title display-2 mb-lg-4 txt-dark o_animable o_animate o_anim_fade_in"
+                                    style="max-width:880px; --wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                    Ready to Start? Collaborate
+                                    with us now.
+                                </h2>
+                                <p class="ready-subtitle h4 o_animable o_animate o_anim_fade_in"
+                                   style="max-width:650px; --wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    Whether you're looking for consultative or humanitarian
+                                    logistics solutions, we provide the capabilities and
+                                    expertise you need to succeed.
+                                </p>
+                            </div>
+                            <button class="btn btn-primary px-4 py-2 mt-4 o_animable o_animate o_anim_zoom_in"
+                                    style="--wanim-duration: 1s; --wanim-delay: 0.4s; --wanim-intensity: 80;">
+                                Contact Us
+                                <span class="ms-3">
+                                    <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                              fill="#FEF3F2"/>
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
+                    </section>
+                </div>
+            </t>
+        </template>
+
+        <record id="services_page" model="theme.website.page">
+            <field name="view_id" ref="services_template"/>
+            <field name="is_published" eval="True"/>
+            <field name="url">/services</field>
+        </record>
+
+        <record id="services_menu" model="theme.website.menu">
+            <field name="name">Our Services</field>
+            <field name="url">/services</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_security" name="Security Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why Choose Us?
+                            </h4>
+                            <h2>Why to choose Taqat’s Security &amp; Guarding Services?</h2>
+                            <h4>
+                                We provide you a blend of efficiency, discipline, and modern technology to guarantee
+                                proactive a 24/7 continuous protection customized to your facility’s nature and security
+                                needs.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Qualified Personnel</h3>
+                                        <h4>We provide qualified security guards trained to deal with all situations.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">24/7 Monitoring
+                                        </h3>
+                                        <h4>Your facility will be secured with advanced surveillance systems and
+                                            well-trained staff to guarantee consistent protection.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Customized Security Plans</h3>
+                                        <h4>We carefully assess each site and design a security plan that fits its
+                                            nature, size, and potential risks.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Strict Adherence to Local Regulations
+                                        </h3>
+                                        <h4>We apply security measures that fully align with official standards,
+                                            ensuring compliance without complexity.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How do you benefit from This Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">Taqat’s security and guarding
+                            service provides you with the required protection through integrated security systems and
+                            qualified personnel who ensure the highest levels of safety and rapid response to potential
+                            risks.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Asset &amp; Property Protection</h3>
+                                <h4 class="line-clamp-5">We safeguard your facilities from theft or vandalism through
+                                    continuous guarding and
+                                    effective surveillance systems.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Immediate Emergency Response</h3>
+                                <h4 class="line-clamp-5">Our teams are trained to act swiftly to any security threat or
+                                    on-site incident.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Creating a Safe Environment that Boosts Productivity</h3>
+                                <h4 class="line-clamp-5">Our Security solutions foster a sense of reassurance among
+                                    employees and visitors, which
+                                    positively impacts overall performance.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the Security &amp; Guarding Services needs
+                                of a wide range of sectors, with highly skilled teams and reliable services tailored to
+                                the unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporate Offices &amp; Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Homes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels &amp; Hospitality Venues</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Schools &amp; Educational Institutions</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Healthcare Facilities</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That's why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Security &amp; Guarding
+                                            Services required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            trained professionals with comprehensive security protocols.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent protection through
+                                            regular supervision and rapid incident response.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Security
+                                                        &amp; Guarding Services required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        trained professionals with comprehensive security protocols.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent protection
+                                                        through
+                                                        regular supervision and rapid incident response.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="theme_service_security" model="theme.website.service">
+            <field name="name">Your Security is our commitment</field>
+            <field name="sequence">100</field>
+            <field name="view_id" ref="theme_service_view_security"/>
+            <field name="description">
+                <![CDATA[We deliver reliable security solutions to safeguard your facilities and assets. 
+Our qualified security teams, supported by advanced monitoring systems, ensure maximum protection and rapid response for all situations. 
+We serve both commercial and residential sectors, providing trusted security services that guarantee safety effectively.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M11.19 1.36L4.19 4.47C3.47 4.79 3 5.51 3 6.3V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V6.3C21 5.51 20.53 4.79 19.81 4.47L12.81 1.36C12.3 1.13 11.7 1.13 11.19 1.36ZM12 11.99H19C18.47 16.11 15.72 19.78 12 20.93V12H5V6.3L12 3.19V11.99Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Security & Guarding Services]]></field>
+            <field name="image_1920" type="base64"
+                   file="theme_maintenance/static/src/imgs/y_home/soft2.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft2.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

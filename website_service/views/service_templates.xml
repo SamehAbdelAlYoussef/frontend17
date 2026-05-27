@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Service Detail Page Template -->
+    <template id="service_detail_template" name="Service Detail">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure"/>
+        </t>
+    </template>
+    <template id="default_website_description" name="Default Website Description"/>
+</odoo>

@@ -1,0 +1,63 @@
+<odoo>
+    <data noupdate="1">
+        <!-- SCSS Stylesheets -->
+        <record id="theme_avrasya.main_scss" model="theme.ir.asset">
+            <field name="name">Theme Main SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/scss/main.scss</field>
+        </record>
+
+        <record id="theme_avrasya.customize_scss" model="theme.ir.asset">
+            <field name="name">Theme Customize SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/scss/customize.scss</field>
+        </record>
+
+
+        <!-- Owl Carousel Library -->
+        <record id="theme_avrasya.owl_carousel_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/lib/owl-carousel/css/owl.carousel.min.css</field>
+        </record>
+
+        <record id="theme_avrasya.owl_carousel_theme_default_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel Theme Default CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/lib/owl-carousel/css/owl.theme.default.min.css</field>
+        </record>
+
+        <record id="theme_avrasya.owl_carousel_js" model="theme.ir.asset">
+            <field name="name">Owl Carousel JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/lib/owl-carousel/js/owl.carousel.min.js</field>
+        </record>
+
+        <!-- Custom JavaScript -->
+        <record id="theme_avrasya.owl_init_js" model="theme.ir.asset">
+            <field name="name">Owl Carousel Initialization JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/js/owl-init.js</field>
+        </record>
+
+        <record id="theme_avrasya.index_js" model="theme.ir.asset">
+            <field name="name">Theme Main JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/js/index.js</field>
+        </record>
+
+        <record id="theme_avrasya.snippets_component_js" model="theme.ir.asset">
+            <field name="name">Snippets Component JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_avrasya/static/src/js/snippets.component.js</field>
+        </record>
+
+        <!-- Primary Variables -->
+        <record id="theme_avrasya._assets_primary_variables" model="theme.ir.asset">
+            <field name="name">Assets Primary Variables</field>
+            <field name="bundle">web._assets_primary_variables</field>
+            <field name="path">theme_avrasya/static/src/scss/primary_variables.scss</field>
+        </record>
+
+    </data>
+</odoo>

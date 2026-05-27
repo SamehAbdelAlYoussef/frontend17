@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <template
+      name=" tawridat About Us Template"
+      id="tawridat_aboutus_page"
+      inherit_id="multiple_websites_models.aboutus_page_template"
+      active="True"
+    >
+      <xpath expr="//div[@id='wrap']" position="replace">
+        <div id="wrap" class="oe_structure">
+          <div role="main" class="" aria-label="Main Content Area">
+            <div class="oe_structure" />
+            <section class="hero_section_top pt-5 pb-3 py-lg-5">
+              <div class="container">
+                <div class="row py-2 py-md-4">
+                  <div class="content text-center">
+                    <p class="widget m-auto mb-3 fw-bolder fs-3">About us</p>
+                    <h3 class="display-1 pt-2 m-auto fw-bold text-secondary">
+                      Tawridat - Your Leading Partner in Supply and
+                      Sustainability
+                    </h3>
+                    <p class="pt-4 text-secondary m-auto w-4">
+                      We're more than just a supplier. We're pioneers in
+                      providing innovative and sustainable solutions that meet
+                      the needs of various sectors, from trade and construction
+                      to digital transformation and renewable energy. Thanks to
+                      our extensive network of trusted suppliers, we help
+                      companies achieve their goals. Discover with us how we're
+                      driving change towards a sustainable future.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section class="hero_section_bottom">
+              <div class="container pb-3 py-md-5">
+                <div class="row py-3 py-md-4">
+                  <div class="min-titele pb-2 pb-lg-5 text-center">
+                    <h3
+                      class="tetx-center resopnsef-size-h3 fs-2 text-secondary"
+                      style="font-weight: 500; line-height: 40px"
+                    >
+                      Tawridat is a leading provider of innovative trade,
+                      construction, digital transformation, and renewable energy
+                      solutions. We strive to create a positive impact by
+                      providing companies with integrated, sustainable, and
+                      high-quality solutions, contributing to enhancing economic
+                      growth and achieving sustainability.
+                    </h3>
+                  </div>
+                  <div
+                    class="d-flex align-items-center gap-2 gap-lg-4 mx-auto"
+                    style="max-width: 1088px"
+                  >
+                    <div class="">
+                      <img
+                        class="rounded w-100"
+                        src="/theme_tawridat/static/src/img/about_us/image_hero_section_botoom1.webp"
+                      />
+                    </div>
+                    <div class=" ">
+                      <img
+                        class="rounded w-100"
+                        src="/theme_tawridat/static/src/img/about_us/image_hero_section_botoom4.webp"
+                      />
+                    </div>
+                    <div class=" ">
+                      <img
+                        class="rounded w-100"
+                        src="/theme_tawridat/static/src/img/about_us/image_hero_section_botoom3.webp"
+                      />
+                    </div>
+                    <div class=" ">
+                      <img
+                        class="rounded w-100"
+                        src="/theme_tawridat/static/src/img/about_us/image_hero_section_botoom2.webp"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section class="our our-massage" style="overflow: hidden">
+              <div class=" ">
+                <div class="row">
+                  <div class="col-md-12 col-lg-5 p-0 bckground-our-messags">
+                    <div class=" ">
+                      <img
+                        style="object-fit: cover"
+                        class="h-100 w-100"
+                        src="/theme_tawridat/static/src/img/about_us/Our-message.webp"
+                        alt="Our-message-image"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="col-md-12 col-lg-7 d-flex justify-content-center flex-column ps-lg-5 py-3 py-lg-5 bckground-our-messags"
+                  >
+                    <div class="container container-e">
+                      <p class="widget fs-3 w-4 mb-2 mb-lg-4">Our message</p>
+                      <h3
+                        class="fw-bolder fs-2 resopnsef-size-h3 text-secondary"
+                      >
+                        We are committed to providing the best solutions and
+                        services to support companies on their journey to
+                        success, with a focus on innovation, quality, and
+                        sustainability.
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section
+              class="our Our-vision mt-2 mt-lg-0"
+              style="overflow: hidden"
+            >
+              <div class=" ">
+                <div class="row">
+                  <div class="col-md-12 col-lg-5 p-0 bckground-our-messags">
+                    <div class=" ">
+                      <img
+                        style="object-fit: cover"
+                        class="h-100 w-100"
+                        src="/theme_tawridat/static/src/img/about_us/Our-vision.webp"
+                        alt="Our-message-image"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="col-md-12 col-lg-7 d-flex justify-content-center flex-column ps-lg-5 py-3 py-lg-5 bckground-our-messags"
+                  >
+                    <div class="container container-e">
+                      <p class="widget fs-3 w-4 mb-2 mb-lg-4">Our vision</p>
+                      <h3
+                        class="fw-bolder resopnsef-size-h3 fs-2 text-secondary"
+                      >
+                        To become the world's premier partner in sourcing,
+                        construction, and digital transformation solutions while
+                        positively impacting the environment and communities.
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section
+              class="our-core-values py-2 py-lg-5"
+              style="overflow: hidden"
+            >
+              <div class="container">
+                <div class="row py-2 py-lg-4">
+                  <div class="order-2 order-lg-1 col-lg-7">
+                    <p class="widget fs-3 mb-lg-3 mb-2 w-4">Our core values</p>
+                    <h3
+                      style="color: #3c3969; font-weight: 700"
+                      class="text-secondary mb-3 fs-2 fw-bolder"
+                    >
+                      The golden key to <br class="d-block d-lg-none" />
+                      our success
+                    </h3>
+                    <p class="w-4 pb-2 text-secondary">
+                      We adopt a set of principles that drive our success and
+                      make us the leader in our ,<br
+                        class="d-block d-lg-none"
+                      />
+                      field including:
+                    </p>
+                    <div class="box d-flex mb-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                        alt="checkbox"
+                        loading="lazy"
+                      />
+                      <p
+                        class="text-secondary ps-3 fs-3"
+                        style="font-weight: 500"
+                      >
+                        Quality and Excellence: We strive to provide the highest
+                        levels of quality in everything we do.
+                      </p>
+                    </div>
+                    <div class="box d-flex mb-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                        alt="checkbox"
+                        loading="lazy"
+                      />
+                      <p
+                        class="text-secondary ps-3 fs-3"
+                        style="font-weight: 500"
+                      >
+                        Innovation: We believe continuous development and
+                        creativity are the keys to success in any business.
+                      </p>
+                    </div>
+                    <div class="box d-flex mb-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                        alt="checkbox"
+                        loading="lazy"
+                      />
+                      <p
+                        class="text-secondary ps-3 fs-3"
+                        style="font-weight: 500"
+                      >
+                        Sustainability: We integrate environmentally friendly
+                        solutions into all our work.
+                      </p>
+                    </div>
+                    <div class="box d-flex mb-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                        alt="checkbox"
+                        loading="lazy"
+                      />
+                      <p
+                        class="text-secondary ps-3 fs-3"
+                        style="font-weight: 500"
+                      >
+                        Transparency: We build relationships based on trust and
+                        credibility.
+                      </p>
+                    </div>
+                    <div class="box d-flex mb-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                        alt="checkbox"
+                        loading="lazy"
+                      />
+                      <p
+                        class="text-secondary ps-3 fs-3"
+                        style="font-weight: 500"
+                      >
+                        Customers First: We put our customers' needs first.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="order-1 mb-3 mb-lg-0 order-lg-2 col-lg-5 ps-lg-5">
+                    <div class="boredr-rigth-responsef h-100">
+                      <div
+                        class="mb-2 w-100 responsImgae"
+                        style="
+                          background-image: url('/theme_tawridat/static/src/img/about_us/values.webp');
+                          width: 100%;
+                          background-position: center;
+                          background-size: cover;
+                          height: 100%;
+                          border-radius: 25px;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section class="why-choose-tawridat">
+              <div class="container">
+                <div class="row py-4 py-lg-5">
+                  <h3 class="text-white pb-3 fw-bold">Why choose Tawridat?</h3>
+
+                  <div
+                    style="background: #00000080; border-radius: 28.83px"
+                    class="box mb-3 d-flex align-items-center"
+                  >
+                    <img
+                      class="rounded"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                    />
+                    <p class="fw-bolder my-0 fs-4 text-white rounded">
+                      Our diverse supplies: renewable energy solutions, medical
+                      and food equipment, pure water solutions, and construction
+                      services.
+                    </p>
+                  </div>
+                  <div
+                    style="background: #00000080; border-radius: 28.83px"
+                    class="box mb-3 d-flex align-items-center"
+                  >
+                    <img
+                      class="rounded"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                    />
+                    <p class="fw-bolder my-0 fs-4 text-white rounded">
+                      We utilize modern technology in all our services,
+                      providing the latest solutions.
+                    </p>
+                  </div>
+                  <div
+                    style="background: #00000080; border-radius: 28.83px"
+                    class="box mb-3 d-flex align-items-center"
+                  >
+                    <img
+                      class="rounded"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                    />
+                    <p class="fw-bolder my-0 fs-4 text-white rounded">
+                      Customized solutions: tailored to meet and meet the
+                      diverse needs of our clients.
+                    </p>
+                  </div>
+                  <div
+                    style="background: #00000080; border-radius: 28.83px"
+                    class="box mb-3 d-flex align-items-center"
+                  >
+                    <img
+                      class="rounded"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                    />
+                    <p class="fw-bolder my-0 fs-4 text-white rounded">
+                      We bring the world to your fingertips: We connect
+                      continents and enable organizations to deliver their
+                      products and access their resources from anywhere in the
+                      world through our strategic partnerships in the Middle
+                      East, Turkey, Asia, and Africa.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <t t-call="theme_tawridat.partners" />
+            <t t-call="theme_tawridat.faQs" />
+          </div>
+        </div>
+      </xpath>
+    </template>
+  </data>
+</odoo>

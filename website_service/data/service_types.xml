@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <!-- Service Type: Core Services -->
+        <record id="service_type_core" model="website.service.type">
+            <field name="name">Core Services</field>
+            <field name="sequence">10</field>
+            <field name="description">Main facility management services including HVAC, electrical, plumbing, and other essential technical services for maintaining and operating facilities.</field>
+        </record>
+
+        <!-- Service Type: Support Services -->
+        <record id="service_type_support" model="website.service.type">
+            <field name="name">Support Services</field>
+            <field name="sequence">20</field>
+            <field name="description">Supporting services including 24/7 support, consulting, training, and other auxiliary services that complement our core offerings.</field>
+        </record>
+    </data>
+</odoo>

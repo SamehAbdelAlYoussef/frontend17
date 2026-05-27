@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="inherit_navbar_ul_ms_3" inherit_id="website.template_header_default">
+            <xpath expr="//ul[contains(@class, 'navbar-nav') and contains(@class, 'justify-content-end')]" position="attributes">
+                <attribute name="class" add="ms-md-5" separator=" " />
+            </xpath>
+        </template>
+        <template id="inherit_language_selector_remove_desktop"
+                  inherit_id="website.header_language_selector">
+            <xpath expr="//li" position="attributes">
+                <attribute name="t-attf-class"
+                           add="d-lg-none"
+                           separator=" " />
+            </xpath>
+        </template>
+        <template id="inherit_language_selector_before" inherit_id="website.header_search_box">
+            <xpath expr="//li[@t-attf-class='#{_item_class}']" position="before">
+                <t t-call="portal.language_selector" />
+
+            </xpath>
+        </template>
+        <template id="inherit_language_selector_contact" inherit_id="portal.language_selector">
+            <xpath expr="//div[@t-attf-class='js_language_selector #{_div_classes} d-print-none']" position="after">
+                <a href="/contactus" class="oe_unremovable d-lg-none my-3 mb120 btn btn-primary btn_cta">Contact Us</a>
+            </xpath>
+        </template>
+        <template id="inherit_language_selector_button" inherit_id="portal.language_selector">
+            <xpath expr="//button" position="attributes">
+                <attribute name="t-attf-class"
+                           add="text-primary bg-transparent me"
+                           remove="btn #{_btn_class or 'btn-sm btn-outline-secondary'}"
+                           separator=" " />
+            </xpath>
+        </template>
+        <template id="inherit_navbar_nav_class" inherit_id="website.template_header_default">
+            <xpath expr="//t[@t-set='_nav_class']" position="replace">
+                <t t-set="_nav_class" t-valuef="ms-auto" />
+            </xpath>
+        </template>
+        <template id="template_header_searchbar" inherit_id="website.template_header_mobile">
+            <xpath expr="//ul[@class='o_header_mobile_buttons_wrap navbar-nav flex-row align-items-center gap-2 mb-0']" position="inside" priority="50">
+                <li t-attf-class="order-first #{_item_class}">
+                    <a class="rounded-circle p-1 lh-1 text-primary o_not_editable" data-bs-toggle="modal" data-bs-target="#o_search_modal" role="button" title="Search" href="#">
+                        <i class="oi oi-search" />
+                    </a>
+                </li>
+            </xpath>
+        </template>
+        <template id="template_header_mobile_style" inherit_id="website.template_header_mobile">
+            <!-- Add custom class to offcanvas -->
+            <xpath expr="//t[@t-call='website.navbar']" position="replace" priority="30">
+                <t t-call="website.navbar">
+                    <t t-set="_navbar_classes" t-valuef="o_header_mobile d-block d-lg-none shadow-sm px-0" />
+                    <t t-set="_navbar_expand_class" t-valuef="None" />
+                    <t t-set="_navbar_name" t-valuef="Mobile" />
+
+                    <div id="o_main_nav" t-att-id="None" class="o_main_nav container flex-wrap justify-content-between">
+                        <!-- Brand -->
+                        <t t-call="website.placeholder_header_brand" />
+                        <ul class="o_header_mobile_buttons_wrap navbar-nav flex-row align-items-center gap-2 mb-0">
+                            <li class="o_not_editable">
+                                <button
+                                        class="nav-link  border-0 me-auto rounded-circle bg-primary-light p-2 o_not_editable"
+                                        type="button"
+                                        data-bs-toggle="offcanvas"
+                                        data-bs-target="#top_menu_collapse_mobile"
+                                        aria-controls="top_menu_collapse_mobile"
+                                        aria-expanded="false"
+                                        aria-label="Toggle navigation"
+                                >
+                                    <span class="navbar-toggler-icon" />
+                                </button>
+                            </li>
+                        </ul>
+                        <div t-attf-class="offcanvas #{_side if _side else 'offcanvas-end'} o_navbar_mobile" id="top_menu_collapse_mobile">
+                            <div class="offcanvas-header  justify-content-end o_not_editable">
+                                <button type="button" class="nav-link btn-close" data-bs-dismiss="offcanvas" aria-label="Close" />
+                            </div>
+                            <div class="offcanvas-body d-flex flex-column justify-content-between h-100 w-100">
+                                <ul class="navbar-nav">
+                                    <!-- Search bar -->
+                                    <!-- logo -->
+                                    <a data-name="Navbar Logo" href="/" t-attf-class="navbar-brand mb-4 logo #{_link_class}">
+                                        <span t-field="website.logo" t-options="{'widget': 'image', 'width': 95, 'height': 40}" role="img" t-att-aria-label="'Logo of %s' % website.name"
+                                              t-att-title="website.name" />
+                                    </a>
+                                    <!-- Menu -->
+                                    <t t-set="counter" t-value="0" />
+                                    <t t-foreach="website.menu_id.child_id" t-as="submenu">
+                                        <t t-set="counter" t-value="counter + 1" />
+
+                                        <!-- Add <hr> before the first item -->
+                                        <t t-if="counter == 1">
+                                            <hr class="my-1" />
+                                        </t>
+
+                                        <t t-call="website.submenu">
+                                            <t t-set="item_class" t-valuef="nav-item my-2 fw-bold" />
+                                            <t t-set="link_class" t-valuef="nav-link py-3 p-2" />
+                                            <t t-set="dropdown_toggler_classes" t-valuef="'d-flex justify-content-between align-items-center'" />
+                                            <t t-set="dropdown_menu_classes" t-valuef="'position-relative rounded-0 o_dropdown_without_offset'" />
+                                        </t>
+
+                                    </t>
+                                    <!-- Text element -->
+                                    <t t-call="website.placeholder_header_text_element">
+                                        <t t-set="_div_class" t-valuef="mt-2 border-top pt-2 o_border_contrast" />
+                                    </t>
+                                    <!-- Social -->
+                                    <t t-call="website.placeholder_header_social_links">
+                                        <t t-set="_div_class" t-valuef="mt-2 border-top pt-2 o_border_contrast" />
+                                    </t>
+                                </ul>
+                                <ul class="navbar-nav gap-2 mt-3 w-100">
+                                    <!-- Sign In -->
+                                    <!-- User Dropdown -->
+                                    <!-- Language Selector -->
+                                    <t t-call="website.placeholder_header_language_selector">
+                                        <t t-set="_btn_class" t-valuef="btn-outline-secondary d-flex align-items-center w-100 px-2" />
+                                        <t t-set="_txt_class" t-valuef="me-auto small" />
+                                        <t t-set="_flag_class" t-valuef="me-2" />
+                                        <t t-set="_div_classes" t-valuef="dropup" />
+                                        <t t-set="_dropdown_menu_class" t-valuef="w-100" />
+                                    </t>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+
+            </xpath>
+        </template>
+    </data>
+</odoo>

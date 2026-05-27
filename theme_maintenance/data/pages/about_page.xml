@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="aboutus_template" name="About Us">
+            <t t-set="additional_title" t-valuef="About Us"/>
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-aboutus">
+                    <section class="hero_section ">
+                        <div class="hero pt72 pb72">
+                            <!-- Decorative images -->
+                            <div class="hero__media opacity-75" aria-hidden="true">
+                                <img src="/theme_maintenance/static/src/imgs/y_about/hero_about1.webp" alt="img1"/>
+                                <img src="/theme_maintenance/static/src/imgs/y_about/hero_about4.webp" alt="img2"/>
+                                <img src="/theme_maintenance/static/src/imgs/y_about/hero_about2 .webp" alt="img3"
+                                     class="end-50"/>
+                                <img src="/theme_maintenance/static/src/imgs/y_about/hero_about3.webp" alt="img4"/>
+                            </div>
+
+                            <!-- Text content -->
+                            <div class="hero__text text-white text-center container">
+                                <div class="d-flex flex-column gap-lg-4 gap-3">
+                                    <h1 class="display-1">Pioneers of Facility Management in Qatar</h1>
+                                    <h4>Drawing on proven expertise and innovative vision, we provide extraordinary
+                                        facility
+                                        management solutions founded on quality, sustainability, and creative
+                                        transformation.
+                                        As leaders in Qatar’s facility management industry, we harmonize human expertise
+                                        and
+                                        advanced technology to shape secure, high-performing, and future-focused
+                                        environments that foster success for organizations and individuals..
+                                    </h4>
+                                    <div class="d-flex align-content-center justify-content-center gap-2  disc_blogs">
+                                        <a t-attf-href="/contactus" class="btn btn-primary text-dark">Contact us</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pb72 pt72">
+                        <div class="container">
+                            <div class="row py-lg-5">
+                                <div class="col-xl-6 mb-xl-0 mb-4">
+                                    <div class="row">
+
+
+                                        <div class="col-xl-6">
+                                            <h2>Vision 2023 for Facilities:</h2>
+                                        </div>
+                                        <h4 class="col-xl-6 text-muted">To lead the facility management industry in
+                                            Qatar, and
+                                            become the top choice for Qatari clients by delivering creative and
+                                            sustainable solutions that boost facilities performance, while adhering to
+                                            the highest international standards and fostering continuous innovation.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-xl-6 ps-xl-4">
+                                    <div class="row">
+
+
+                                        <div class="col-xl-6">
+                                            <h2>Our Mission:</h2>
+                                        </div>
+                                        <h4 class="col-xl-6 text-muted">We are committed to providing integrated
+                                            facility
+                                            management services through innovative experts and intelligent technology.
+                                            With passion, we strive to create safe, efficient, and sustainable
+                                            facilities to meet our clients’ needs and exceed their expectations.
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="container-fluid">
+
+
+                            <div class="row flex-lg-nowrap flex-wrap pt-lg-5 pt-2 overflow-x-auto justify-content-start about-mission">
+
+                                <div class="col-lg-3">
+                                    <img src="/theme_maintenance/static/src/imgs/y_about/person-working.webp"
+                                         alt="working-man" class=" py-lg-0 py-2 w-100 w-100 h-100 rounded-5 w-cover"/>
+                                </div>
+                                <div class="col-lg-3 col-6">
+
+                                    <img src="/theme_maintenance/static/src/imgs/y_about/bearded-gardener.webp"
+                                         alt="gardner" class=" py-lg-0 py-2 w-100 h-100 rounded-5 w-cover"/>
+                                </div>
+                                <div class="col-lg-3 col-6">
+
+                                    <img src="/theme_maintenance/static/src/imgs/y_about/manager-supervisor.webp"
+                                         alt="supervisor" class="w-100 h-100 rounded-5 w-cover py-lg-0 py-2"/>
+                                </div>
+                                <div class="col-lg-3 col-6">
+
+                                    <img src="/theme_maintenance/static/src/imgs/y_about/unrecognizable-man.webp"
+                                         alt="man"
+                                         class="w-100 h-100 rounded-5 w-cover py-lg-0 py-2"/>
+                                </div>
+                                <div class="col-lg-3 col-6">
+
+                                    <img src="/theme_maintenance/static/src/imgs/y_about/team-leader.webp"
+                                         alt="team-leader" class=" py-lg-0 py-2 w-100 h-100 rounded-5 w-cover"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="eng-sec pb72 pt72 bg-light bottom_bg ">
+                        <div class="engineer_section-inner">
+                            <div class="container pt-lg-5 ">
+
+
+                                <div class="row py-lg-5 ">
+                                    <div class="col-xl-6 position-relative engineer_about_container p-5 ">
+
+                                        <img src="/theme_maintenance/static/src/imgs/y_about/business-manager.webp"
+                                             class="img-fluid rounded-4 position-relative w-cover engineer_img w-100 h-100"
+                                             style="z-index:3;"/>
+                                    </div>
+                                    <div class="col-xl-6 d-flex flex-column gap-lg-2 justify-content-center txt-eng">
+                                        <div>
+
+                                            <h2>Our Values</h2>
+                                        </div>
+                                        <ul class="list-unstyled values-list-bs">
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Professionalism</h3>
+                                                </div>
+                                                <!--                                                <div class="col-12 col-md-8 col-lg-9 desc">-->
+                                                <!--                                                    <h6 class="mb-0">Through providing services with extraordinary-->
+                                                <!--                                                        quality-->
+                                                <!--                                                        and discipline to exceed client expectations.-->
+                                                <!--                                                    </h6>-->
+                                                <!--                                                </div>-->
+                                            </li>
+
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Collaboration</h3>
+                                                </div>
+
+                                            </li>
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Sustainability</h3>
+                                                </div>
+                                            </li>
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Digital Transformation &amp;
+                                                        Innovation
+                                                    </h3>
+                                                </div>
+                                            </li>
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Client Focus</h3>
+                                                </div>
+                                            </li>
+                                            <li class="row g-3 align-items-start py-2">
+                                                <div class="col-12 col-md-4 col-lg-3">
+                                                    <h3 class="mb-0">Agility</h3>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pb72 pt72 dark-bg text-white">
+                        <div class="container">
+                            <div class="row justify-content-around align-items-start">
+
+
+                                <div class="col-xl-3 pt32 text-center text-xl-start mb-5 mb-xl-0">
+                                    <h4 class="text-primary">Our Achievements in Numbers</h4>
+                                    <h2 class="mb24">Milestones That Define Our Journey</h2>
+                                    <h4 class="text-500">Since our launch, we have consistently delivered high-quality
+                                        results,
+                                        strengthened
+                                        by diverse projects and long-term client trust.
+                                    </h4>
+                                </div>
+                                <div class="col-xl-5">
+                                    <div class="row justify-content-between">
+                                        <div class="col-lg-6 pb-3 text-center text-lg-start">
+                                            <h2>95%</h2>
+                                            <h4>client satisfaction rate</h4>
+                                        </div>
+                                        <div class="col-lg-6 pb-3 text-center text-lg-start">
+                                            <h2>+300</h2>
+                                            <h4>Facilities with full maintenance works completed</h4>
+                                        </div>
+                                        <div class="col-lg-6 pb-3 text-center text-lg-start">
+                                            <h2>50+</h2>
+                                            <h4>active maintenance and management projects</h4>
+                                        </div>
+                                        <div class="col-lg-6 pb-3 text-center text-lg-start">
+                                            <h2>10+</h2>
+                                            <h4>Years of proven experience</h4>
+                                        </div>
+                                        <div class="col-lg-6 pb-3 text-center text-lg-start">
+                                            <h2>60 minutes</h2>
+                                            <h4>Average emergency response time</h4>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt72 pb72">
+                        <div class="container text-center  pt-lg-4 pb-lg-5">
+
+                            <div class="row justify-content-center mb-5">
+                                <div class="col-lg-9">
+                                    <h2 class="mb-3">Your Questions Matter… Let’s Connect!</h2>
+                                    <h4 class="text-muted">
+                                        Whether you’re a first-time client or a long-term partner, here are answers to
+                                        some of the most Frequently Asked Questions to help you enjoy a smooth
+                                        experience with Taqat for Facility Management.
+                                    </h4>
+                                </div>
+                            </div>
+
+                            <div class="row justify-content-center g-0 pb-lg-4">
+                                <div class="col-lg-9">
+
+                                    <!-- Item -->
+                                    <div class="pb-5 pt-4 border-top border-bottom border-1 border-primary">
+                                        <h3 class="fw-bold mb-2">What services do you provide?</h3>
+                                        <h6 class="mb-0 text-muted small">
+                                            We provide a full suite of solutions, including system maintenance,
+                                            cleaning, security, landscaping, waste management, and customized services
+                                            for residential and commercial properties.
+                                        </h6>
+                                    </div>
+
+                                    <div class="pb-5 pt-4 border-top border-bottom border-1 border-primary">
+                                        <h3 class="fw-bold mb-2">Are emergency services available 24/7?</h3>
+                                        <h6 class="mb-0 text-muted">Absolutely… Our technical teams are on standby
+                                            day and night, ensuring a rapid response within 60 minutes in our coverage
+                                            areas.
+                                        </h6>
+                                    </div>
+
+                                    <div class="pb-5 pt-4 border-top border-bottom border-1 border-primary">
+                                        <h3 class="fw-bold mb-2">Do I need an annual contract?</h3>
+                                        <h6 class="mb-0 text-muted">Not at all, as we provide flexible service
+                                            models, from annual contracts to on-demand requests, with packages designed
+                                            to fit every requirement.
+                                        </h6>
+                                    </div>
+
+                                    <div class="pb-5 pt-4 border-top border-bottom border-1 border-primary">
+                                        <h3 class="fw-bold mb-2">Why choose Taqat for Facility Management?</h3>
+                                        <h6 class="mb-0 text-muted">We provide an experienced team, advanced
+                                            technologies, competitive fees, and fast response times… all dedicated to
+                                            delivering quality and efficiency in every project.
+                                        </h6>
+                                    </div>
+
+                                    <div class="pb-5 pt-4 ">
+                                        <h3 class="fw-bold mb-2">Do you serve only residential properties?</h3>
+                                        <h6 class="mb-0 text-muted">No, we cater to a wide range of properties,
+                                            including residential communities, commercial towers, government facilities,
+                                            and industrial sites, with solutions customized for each.
+                                        </h6>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                    <section class="s_three_columns o_cc  pt32 pb32 o_colored_level" data-vcss="001"
+                             data-snippet="s_three_columns" data-name="Columns" style="background-image: none;">
+                        <div class="container">
+                            <div class="d-flex flex-column justify-content-center align-items-center text-center gap-3">
+                                <h4 class="text-primary">Our team</h4>
+                                <div style="max-width:950px; ">
+
+                                    <h1>Professionalism Inspiring Excellence…Expertise Creating Impact</h1>
+                                </div>
+
+                                <h4 class="text-muted">We believe outstanding facility management starts with
+                                    exceptional people. That’s
+                                    why our team consists of a distinguished team of experts, technicians, and
+                                    consultants who have the passion and possess exceptional skills to uphold the
+                                    highest standards of quality and sustainability to deliver results that go beyond
+                                    your expectations.
+                                </h4>
+
+                            </div>
+                            <div class=" row d-flex align-items-stretch mt-lg-5 mt-3 w-100">
+                                <div class="col-lg-3 s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 rounded-3 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_1.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3 rounded-4  position-absolute w-75 mb-4">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">Eslam Hafez</h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 rounded-3 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_1.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3 rounded-4  position-absolute   w-75 mb-4">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">Eslam Hafez</h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 rounded-3 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_1.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3 rounded-4  position-absolute   w-75 mb-4">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">Eslam Hafez</h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_2.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3 rounded-4  position-absolute w-75 mb-4">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">iron tawfiq</h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_3.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3 rounded-4  rounded-4  position-absolute w-75 mb-4">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">Mohamed Badawy
+                                            </h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="s_col_no_bgcolor pt16 pb16">
+                                    <div class=" card rounded-5 text-bg-white h-100 d-flex align-items-center justify-content-end">
+                                        <img class="card-img-top fixed-card-height h-100 w-cover"
+                                             src="/theme_maintenance/static/src/imgs/y_about/person_1.webp" alt=""
+                                             loading="lazy" data-mimetype="image/jpeg" data-original-id="259"
+                                             data-original-src="/web/image/website.library_image_11"
+                                             data-mimetype-before-conversion="image/jpeg"/>
+                                        <div class="bg-white p-3  rounded-4  position-absolute w-75 mb-4 ">
+                                            <h3 class="card-title o_default_snippet_text line-clamp-2">Shikabala</h3>
+                                            <p class="card-text o_default_snippet_text line-clamp-2">Consultant at Lorem
+                                                Ipsum
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <div class="carousel-nav text-center mt-4">
+                                <button class="scroll-left scroll-btn btn btn-light position-absolute start-0 translate-middle-y p-2 mx-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"
+                                         fill="none">
+                                        <path d="M22.6958 14.436H5.48568M5.48568 14.436C5.48568 14.436 10.364 11.2277 11.3552 8.56641M5.48568 14.436C5.48568 14.436 9.79826 17.4505 11.3552 20.3055"
+                                              stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                    </svg>
+                                </button>
+                                <button class="scroll-right scroll-btn btn btn-light position-absolute end-0 translate-middle-y  p-2 mx-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"
+                                         fill="none">
+                                        <path d="M5.3042 14.436H22.5143M22.5143 14.436C22.5143 14.436 17.636 11.2277 16.6448 8.56641M22.5143 14.436C22.5143 14.436 18.2017 17.4505 16.6448 20.3055"
+                                              stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                        </div>
+                    </section>
+
+
+                </div>
+            </t>
+        </template>
+
+        <record id="aboutus_page" model="theme.website.page">
+            <field name="view_id" ref="aboutus_template"/>
+            <field name="is_published" eval="True"/>
+            <field name="url">/aboutus</field>
+        </record>
+        <!-- Case 1: Create a new navbar menu -->
+        <record id="aboutus_menu" model="theme.website.menu">
+            <field name="name">About Us</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+    </data>
+</odoo>

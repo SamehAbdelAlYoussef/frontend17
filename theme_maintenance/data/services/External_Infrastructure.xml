@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_infrastructure" name="Infrastructure Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why us
+                            </h4>
+                            <h2>Why choose Taqat for External Infrastructure Works?</h2>
+                            <h4>
+                                Because we possess the expertise and technology to deliver robust, safe, and sustainable
+                                infrastructure, our solutions are integrated, thoroughly studied, and implemented in
+                                accordance with the highest international engineering standards.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Site Readiness for Operation</h3>
+                                        <h4>We implement core networks (electricity, water, sewage, and roads) with
+                                            precision, ensuring the site is ready for operation without delays or
+                                            rework.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Integrated Services Under One Management
+                                        </h3>
+                                        <h4>We provide unified management for all infrastructure elements, simplifying
+                                            coordination, reducing costs, and avoiding the chaos of fragmented
+                                            execution.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Commitment to Environmental &amp; Design
+                                            Standards
+                                        </h3>
+                                        <h4>We ensure proper drainage, insulation, and ground stability, all in line
+                                            with top local and international specifications.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Reduced Risks During and After
+                                            Execution
+                                        </h3>
+                                        <h4>Through soil testing, land leveling, and solid infrastructure designs, we
+                                            minimize risks of subsidence or future complications.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How Does the Client Benefit from This Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">At Taqat for Facility Management,
+                            we deliver comprehensive external infrastructure that enables clients to prepare sites for
+                            immediate operation or stable construction. Our precise engineering approach ensures
+                            efficiency, durability, and full compliance with international standards.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Site Readiness for Construction</h3>
+                                <h4 class="line-clamp-5">We implement core networks (electricity, water, sewage, roads)
+                                    with precision, making
+                                    the site ready for operation without delays or rework.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Cost Reduction</h3>
+                                <h4 class="line-clamp-5">With our expertise in planned infrastructure execution from the
+                                    ground up, we reduce the
+                                    likelihood of modifications or re-implementation later.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Enhanced Project Quality from the Ground Up</h3>
+                                <h4 class="line-clamp-5">We provide solid infrastructure that ensures better performance
+                                    of building systems
+                                    (electricity, sewage, roads…) and enhances the long-term operational value of your
+                                    project.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the External Infrastructure Works needs of
+                                a wide range of sectors, with highly skilled teams and reliable services tailored to the
+                                unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Shopping malls</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Homes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial facilities </h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Health care facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Schools and universities</h2>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of External Infrastructure
+                                            service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams using quality materials and modern equipment.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent quality through regular
+                                            inspections and rapid support for any maintenance needs.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of External
+                                                        Infrastructure service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams using quality materials and modern equipment.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent quality
+                                                        through regular
+                                                        inspections and rapid support for any maintenance needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="theme_service_infrastructure" model="theme.website.service">
+            <field name="name">Building the Foundation for Sustainable Infrastructure</field>
+            <field name="sequence">70</field>
+            <field name="view_id" ref="theme_service_view_infrastructure"/>
+            <field name="description">
+                <![CDATA[We provide comprehensive external infrastructure services, including water and sewage networks, electricity, roads, and stormwater drainage — all executed with high implementation standards to ensure durability and long-term sustainability. With Taqat for Facility Management, you get an integrated infrastructure that supports the growth of your projects and serves your needs for years to come.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M21.75 3H20.25V1.80037C20.25 1.2225 19.8158 0.75 19.2863 0.75H14.4623C13.9343 0.75 13.5 1.2225 13.5 1.80037V3H4.47787L2.25 7.5H3.79688V10.5H3.54637L2.29688 12L3.54637 13.5H3.82013V14.3055C3.82013 14.5091 3.97725 14.6737 4.17188 14.6737C4.7535 14.6737 5.22675 15.1703 5.22675 15.7804C5.22675 16.3905 4.7535 16.887 4.17188 16.887C3.59025 16.887 3.117 16.3905 3.117 15.7804C3.117 15.5768 2.9595 15.4121 2.76525 15.4121C2.57063 15.4121 2.4135 15.5768 2.4135 15.7804C2.41425 16.7981 3.2025 17.625 4.17188 17.625C5.14125 17.625 5.92987 16.7981 5.92987 15.7808C5.92987 14.8901 5.325 14.1446 4.52362 13.974V13.5H4.797L6.04688 12L4.797 10.5H4.54688V7.5H13.5V10.1996C13.5 10.6976 13.8229 11.115 14.25 11.2222V23.25H15.2344V21L18.5156 22.125L15.2344 23.25H19.5V11.2219C19.9275 11.115 20.25 10.6976 20.25 10.1996V7.5H21.75V6.375H20.9708L21.75 4.89563V3ZM3.99112 6.375L4.86713 4.57538L5.81437 6.375H3.99112ZM5.64937 4.125H7.20675L6.42825 5.60437L5.64937 4.125ZM7.04212 6.375L7.821 4.89563L8.60025 6.375H7.04212ZM8.43525 4.125H9.99262L9.21375 5.60437L8.43525 4.125ZM9.82837 6.375L10.6069 4.89563L11.3854 6.375H9.82837ZM11.2211 4.125H12.7785L12 5.60437L11.2211 4.125ZM13.5 6.375H12.6139L13.3924 4.89563L13.5 5.1V6.375ZM18.5156 21L15.2344 19.875L18.5156 18.75V21ZM15.2344 18.75V16.5L18.5156 17.6257L15.2344 18.75ZM18.5156 16.5L15.2344 15.375L18.5156 14.25V16.5ZM15.2344 14.25V12.0007L18.5156 13.125L15.2344 14.25ZM18.5156 12.0007L16.3275 11.25H18.5156V12.0007ZM19.0781 5.718C19.0781 6.07912 18.8246 6.375 18.5156 6.375H15.1399C14.8309 6.375 14.5781 6.07912 14.5781 5.718V2.53425C14.5781 2.17087 14.8309 1.875 15.1399 1.875H18.5156C18.8246 1.875 19.0781 2.17087 19.0781 2.53425V5.718ZM20.3569 5.60437L20.25 5.40112V4.125H21.1354L20.3569 5.60437Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[External Infrastructure Works]]></field>
+            <field name="image_1920" type="base64"
+                   file="theme_maintenance/static/src/imgs/y_home/construction-site6.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/service7.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_core"/>
+        </record>
+    </data>
+</odoo>

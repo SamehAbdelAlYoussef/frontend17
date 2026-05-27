@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_control_systems" name="Control Systems Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why Choose us?
+                            </h4>
+                            <h2>Why Choose Taqat’s Control &amp; Monitoring Systems?</h2>
+                            <h4>
+                                We provide extraordinary control and monitoring solutions that enable you to achieve
+                                high operational efficiency and give you comprehensive monitoring of your facility’s
+                                status to ensure faster response to daily challenges.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Integrated &amp; Customizable Solutions
+                                        </h3>
+                                        <h4>We design control systems customized to each facility's needs, covering
+                                            lighting, air conditioning, energy, and security management.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Innovative Technology &amp; Instant
+                                            Control
+                                        </h3>
+                                        <h4>We deliver digital systems that enable real-time monitoring and instant
+                                            decision-making to boost operational efficiency.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Integration with Facility Management
+                                            Systems (CMMS –
+                                            BMS - Odoo)
+                                        </h3>
+                                        <h4>We integrate control systems with other facility management systems to
+                                            create a connected, easily monitored operating environment.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Regular Reports &amp; Operational
+                                            Insights
+                                        </h3>
+                                        <h4>We provide customized reports that help you understand system performance,
+                                            identify improvement opportunities, and make data-driven decisions.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How do you Benefit from This Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">Taqat’s control and monitoring
+                            systems give you instant visibility and integrated control over your facility to boost
+                            efficiency, reduce costs, and improve operational security.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Centralized Facility Management</h3>
+                                <h4 class="line-clamp-5">Our solutions allow you to track the performance of every
+                                    element in your facility so
+                                    you can cut costs, improve resource allocation, and improve productivity.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Improved Operational Efficiency</h3>
+                                <h4 class="line-clamp-5">Smart control of lighting, air conditioning, and equipment
+                                    minimizes waste and
+                                    distributes energy effectively according to actual needs.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Enhanced Security &amp; Access Control</h3>
+                                <h4 class="line-clamp-5">By integrating with entry and exit systems, our solution
+                                    ensures safety and provides
+                                    stronger oversight of movement within the facility.
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the Control &amp; Monitoring Systems needs
+                                of a wide range of sectors, with highly skilled teams and reliable services tailored to
+                                the unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporate Offices &amp; Companies </h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Communities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Educational Facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels &amp; Hospitality</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals &amp; Healthcare Centers</h2>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That's why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Control &amp; Monitoring
+                                            Systems service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams using advanced control systems and technology.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent quality performance
+                                            through regular visits and fast support for any post-service feedback.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Control
+                                                        &amp; Monitoring Systems service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams using advanced control systems and
+                                                        technology.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent quality
+                                                        performance through regular visits and fast support for any
+                                                        post-service feedback.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="theme_service_control_systems" model="theme.website.service">
+            <field name="name">Comprehensive Control. Continuous Safety.</field>
+            <field name="sequence">60</field>
+            <field name="view_id" ref="theme_service_view_control_systems"/>
+            <field name="description">
+                <![CDATA[We provide advanced systems for building management and innovative platforms that control lighting, air conditioning, energy, and security.  Our solutions give you full visibility and instant control to improve operational efficiency, save energy, and ensure the highest levels of safety and precision.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M18.618 7.46232L6.403 2.08532C6.28208 2.03189 6.15177 2.00296 6.0196 2.00022C5.88743 1.99747 5.75603 2.02096 5.633 2.06932C5.51006 2.1179 5.39798 2.19037 5.30323 2.28255C5.20848 2.37472 5.13295 2.48477 5.081 2.60632L2.081 9.60632C1.97653 9.85005 1.97315 10.1253 2.07161 10.3715C2.17006 10.6178 2.36228 10.8148 2.606 10.9193L9.563 13.9003L8.323 17.0003H4V14.0003H2V22.0003H4V19.0003H8.323C9.146 19.0003 9.875 18.5063 10.179 17.7423L11.401 14.6883L14.82 16.1533C15.0626 16.2576 15.3367 16.2616 15.5823 16.1646C15.8279 16.0675 16.0252 15.8773 16.131 15.6353L19.131 8.77832C19.2371 8.53574 19.2427 8.26096 19.1466 8.01426C19.0504 7.76755 18.8603 7.56906 18.618 7.46232ZM19.93 16.3723L18.072 15.6303L20.07 10.6303L21.928 11.3713L19.93 16.3723Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Control Monitoring Systems]]></field>
+            <field name="image_1920" type="base64"
+                   file="theme_maintenance/static/src/imgs/y_home/cctv5.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/service6.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_core"/>
+        </record>
+    </data>
+</odoo>

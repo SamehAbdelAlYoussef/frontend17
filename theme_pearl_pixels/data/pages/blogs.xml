@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="custom_style" inherit_id="website_blog.index">
+            <xpath expr="//div[@id='wrap']" position="attributes">
+                <attribute name="class" add="bg-primary overflow-hidden " separator=" " />
+            </xpath>
+        </template>
+        <template id="custom_website_blogs" inherit_id="website_blog.blog_post_short">
+            <xpath expr="//section[@id='o_wblog_index_content']" position="inside">
+                <t t-call="theme_pearl_pixels.contact_us_snippets" />
+            </xpath>
+            <xpath expr="//div[@id='o_wblog_blog_top']" position="replace">
+                <section id="hero_blogs" class="py-lg-5">
+                    <div class="container mb-lg-5 py-lg-5 ">
+                        <div class="row mb-lg-5 pb-5 justify-content-between align-items-center  py-5">
+                            <div class="col-lg-6 text-center text-lg-start z-index-1">
+                                <h1 class="display-2 fs-1 typewriter  text-uppercase fw-bold">Pixels Blog</h1>
+                                <p style="max-width: 430px; line-height: 24px;"
+                                   class="pt-3 m-auto text-capitalize  pb-4 m-lg-0">Welcome to the
+                                    Pearl Pixels
+                                    Blog!
+                                    Stay
+                                    updated
+                                    with the latest trends, insights, and strategies in digital marketing. Explore
+                                    expert
+                                    tips on SEO, social media, content marketing, and more to elevate your brand's
+                                    online
+                                    presence.
+                                </p>
+                                <a href="/contactus"
+                                   class="btn text-nowrap global__animated_btn_hovered btn-outline-primary">Need Your
+                                    Space
+                                </a>
+                            </div>
+                            <div class="col-lg-5  mt-4 mt-lg-0 ">
+                                <img class=" position-xl-absolute   image_blogs "
+                                     style="width: 897px;"
+                                     src="/theme_pearl_pixels/static/src/images/global/hero_blogs.webp" loading="eager"
+                                     alt="hero" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+        </template>
+        <template id="custom_blogs_nav" inherit_id="website_blog.blogs_nav">
+            <xpath expr="//div[hasclass('container')]" position="replace">
+                <div t-attf-class="container  mb-3    section_filter_blogs  bg-primary gap-2 w-100 #{len(blogs) > 4 and 'flex-nowrap' or ' '}"
+                     class="container pt-3 pt-lg-0">
+                    <div class="col-lg-6">
+                        <h1 class="fw-bold pb-4 title_blogs pb-lg-0 text-dark ">Latest Articles</h1>
+                    </div>
+                    <div class="col-lg-6  ">
+                        <!-- Desktop -->
+                        <t t-call="website.website_search_box_input">
+                            <t t-set="_form_classes"
+                               t-valuef="#{not len(blogs) &gt; 1 and 'ms-auto'} flex-grow-1 input_blogs  w-75 rounded-3  top-0 start-0 w-lg-100 d-none input_search flex-lg-grow-0 " />
+                            <t t-set="_classes" t-valuef="" />
+                            <t t-set="_input_classes" t-valuef="border-3  " />
+                            <t t-set="search_type" t-valuef="blogs" />
+                            <t t-set="action" t-value="blog_url(tag=tag,search=search)" />
+                            <t t-set="display_description" t-valuef="true" />
+                            <t t-set="display_detail" t-valuef="false" />
+                            <input type="hidden" name="tag" t-att-value="tag" />
+                            <input type="hidden" name="date_begin" t-att-value="date_begin" />
+                            <input type="hidden" name="date_end" t-att-value="date_end" />
+                        </t>
+                        <div class="filter_blogs  p-0 ">
+                            <ul t-if="len(blogs) > 1"
+                                class="   list-inline flex-nowrap list_search_js text-dark justify-content-lg-end  gap-4 d-flex">
+
+                                <li class="nav-item">
+                                    <a href="/blog"
+                                       t-attf-class="  fw-lighter rounded-circle btn btn-outline-dark fw-bold #{(not blog) and 'active'}">
+                                        All Posts
+                                    </a>
+                                </li>
+                                <li class="nav-item" t-foreach="blogs" t-as="nav_blog">
+                                    <a t-attf-href="/blog/#{slug(nav_blog)}"
+                                       t-cache="nav_blog,blog and nav_blog.id == blog.id"
+                                       t-attf-class="rounded-circle fw-lighter  btn btn-outline-dark #{(blog and nav_blog.id == blog.id) and 'active' or ''}">
+                                        <b t-field="nav_blog.name" />
+                                    </a>
+                                </li>
+                                <li>
+                                    <button class="btn btn-outline-dark submit_search_js fw-lighter rounded-circle">
+                                        <span class="pe-2 z-index-2  d-inline-block">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                 viewBox="0 0 24 24"
+                                                 fill="none">
+                                                <g clip-path="url(#clip0_207_3835)">
+                                                    <path d="M18.2853 14.8578H17.1378V17.1453H14.8578V18.2853H12.5703V19.4253H15.9978V20.5728H17.1378V21.7128H18.2853V22.8603H19.4253V24.0003H20.5728V22.8603H21.7128V21.7128H22.8528V20.5728H24.0003V19.4253H22.8528V18.2853H21.7128V17.1453H20.5728V15.9978H19.4253V12.5703H18.2853V14.8578Z"
+                                                          fill="#000001" />
+                                                    <path d="M20.5733 8.00195H19.4258V12.5695H20.5733V8.00195Z"
+                                                          fill="#000001" />
+                                                    <path d="M19.4252 5.71484H18.2852V8.00234H19.4252V5.71484Z"
+                                                          fill="#000001" />
+                                                    <path d="M18.2842 3.42773H17.1367V5.71523H18.2842V3.42773Z"
+                                                          fill="#000001" />
+                                                    <path d="M17.1361 9.14258H15.9961V11.4301H17.1361V9.14258Z"
+                                                          fill="#000001" />
+                                                    <path d="M15.9994 6.85547H14.8594V9.14297H15.9994V6.85547Z"
+                                                          fill="#000001" />
+                                                    <path d="M17.1394 2.28711H14.8594V3.42711H17.1394V2.28711Z"
+                                                          fill="#000001" />
+                                                    <path d="M14.8578 5.71484H12.5703V6.85484H14.8578V5.71484Z"
+                                                          fill="#000001" />
+                                                    <path d="M14.8578 1.14062H12.5703V2.28813H14.8578V1.14062Z"
+                                                          fill="#000001" />
+                                                    <path d="M12.5688 4.57422H10.2812V5.71422H12.5688V4.57422Z"
+                                                          fill="#000001" />
+                                                    <path d="M12.5711 19.4258H7.99609V20.5733H12.5711V19.4258Z"
+                                                          fill="#000001" />
+                                                    <path d="M12.5711 0H7.99609V1.14H12.5711V0Z" fill="#000001" />
+                                                    <path d="M7.99484 18.2852H5.71484V19.4252H7.99484V18.2852Z"
+                                                          fill="#000001" />
+                                                    <path d="M7.99484 1.14062H5.71484V2.28813H7.99484V1.14062Z"
+                                                          fill="#000001" />
+                                                    <path d="M5.71328 17.1445H3.42578V18.2845H5.71328V17.1445Z"
+                                                          fill="#000001" />
+                                                    <path d="M5.71328 2.28711H3.42578V3.42711H5.71328V2.28711Z"
+                                                          fill="#000001" />
+                                                    <path d="M3.42906 14.8574H2.28906V17.1449H3.42906V14.8574Z"
+                                                          fill="#000001" />
+                                                    <path d="M3.42906 3.42773H2.28906V5.71523H3.42906V3.42773Z"
+                                                          fill="#000001" />
+                                                    <path d="M2.28813 12.5703H1.14062V14.8578H2.28813V12.5703Z"
+                                                          fill="#000001" />
+                                                    <path d="M2.28813 5.71484H1.14062V8.00234H2.28813V5.71484Z"
+                                                          fill="#000001" />
+                                                    <path d="M1.14 8.00195H0V12.5695H1.14V8.00195Z" fill="#000001" />
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_207_3835">
+                                                        <rect width="24" height="24" fill="white" />
+                                                    </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </span>
+                                        Search
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                        <div t-if="len(blogs) > 1"
+                             t-attf-class="order-2 d-none #{not wblog_nav_offcanvas and 'dropdown flex-grow-1 flex-sm-grow-0 min-w-0'}">
+                            <t t-if="wblog_nav_offcanvas">
+                                <a class="btn btn-light"
+                                   role="button"
+                                   t-att-title="blog.name if blog else wblog_all_title_string"
+                                   data-bs-toggle="offcanvas"
+                                   data-bs-target="#o_wblog_offcanvas"
+                                   aria-controls="o_wblog_offcanvas">
+                                    <i class="fa fa-navicon" role="img" />
+                                </a>
+                                <div id="o_wblog_offcanvas" class="offcanvas offcanvas-end d-lg-none">
+                                    <div class="offcanvas-header">
+                                        <h5 class="offcanvas-title my-0">Blogs</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                                aria-label="Close" />
+                                    </div>
+                                    <div class="offcanvas-body">
+                                        <ul class="nav navbar-nav">
+                                            <li class="nav-item">
+                                                <a href="/blog" t-attf-class="nav-link #{(not blog) and 'active'}"
+                                                   t-att-title="wblog_all_title_string">All
+                                                </a>
+                                            </li>
+                                            <li t-foreach="blogs" t-as="nav_blog" class="nav-item">
+                                                <a t-attf-href="/blog/#{slug(nav_blog)}"
+                                                   t-attf-class="nav-link #{(blog and nav_blog.id == blog.id) and 'active' or ''}"
+                                                   t-att-title="nav_blog.name">
+                                                    <span t-field="nav_blog.name" />
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </t>
+                            <t t-else="">
+                                <a class="btn btn-light dropdown-toggle d-flex align-items-center justify-content-between"
+                                   role="button"
+                                   t-att-title="blog.name if blog else wblog_all_title_string"
+                                   data-bs-toggle="dropdown"
+                                   aria-expanded="false">
+                                    <span t-if="blog" class="text-truncate" t-field="blog.name" />
+                                    <span t-else="" class="text-truncate">All</span>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li>
+                                        <a href="/blog" t-attf-class="dropdown-item #{(not blog) and 'active'}"
+                                           title="All Blogs">All
+                                        </a>
+                                    </li>
+                                    <li t-foreach="blogs" t-as="nav_blog">
+                                        <a t-attf-href="/blog/#{slug(nav_blog)}"
+                                           t-attf-class="dropdown-item #{(blog and nav_blog.id == blog.id) and 'active' or ''}"
+                                           t-att-title="nav_blog.name">
+                                            <span t-field="nav_blog.name" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </t>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </template>
+        <template id="custom_blogs_nav_styling" inherit_id="website_blog.blogs_nav">
+            <xpath expr="//nav[contains(@t-attf-class, 'navbar navbar-expand-lg')]" position="attributes">
+                <attribute name="t-attf-class"
+                           remove="navbar-light"
+                           add="pt-5 mt-lg-4"
+                           separator=" " />
+            </xpath>
+        </template>
+        <template id="custom_blog" inherit_id="website_blog.posts_loop">
+            <xpath expr="//t[@t-foreach='posts']" position="replace">
+                <t t-foreach="posts" t-as="blog_post">
+
+                    <div id="articles_blogs" class="col-lg-3 mb-5">
+
+
+                        <div t-attf-class="latest_blogs position-relative h-100 d-flex {{'opacity-75' if not blog_post.website_published else 'opacity-100'}} flex-column">
+                            <p t-if="not blog_post.website_published" style="left: 50px;"
+                               class="position-absolute top-0 p-2  z-index-1  translate-middle badge rounded-pill bg-danger">
+                                UnPublished
+                                <span class="visually-hidden">unread messages</span>
+                            </p>
+                            <t t-call="website.record_cover">
+                                <t t-set="_record" t-value="blog_post" />
+                                <t t-set="additionnal_classes"
+                                   t-value="'o_list_cover custom_image z-index-0  rounded-0 o_not_editable ' + (not opt_blog_cards_design and ' rounded overflow-hidden shadow mb-3' or '')" />
+                            </t>
+
+                            <div class="pb-3">
+                                <div class="d-flex flex-wrap gap-2 align-items-center">
+                                    <p style="font-size: 14px;" class="text-dark" t-field="blog_post.blog_id.name" />
+                                    <span style="border: 2px solid black; top: -6px;"
+                                          class="text-dark d-none position-relative d-lg-inline-block" />
+                                    <p style="font-size: 14px;" class="text-dark" t-field="blog_post.post_date"
+                                       t-options="{'widget': 'date', 'format': 'd MMMM yyyy'}" />
+                                </div>
+                                <h5 class="text-dark limit-2-lines pb-2 fw-bolder" t-field="blog_post.name" />
+                            </div>
+
+
+                            <div style="border-top: 3px solid #EDCB6B;" id="pages_blogs"
+                                 class="mt-auto  overflow-hidden">
+                                <a
+                                        style="width: 135px !important;"
+                                        t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                        class="btn_read_more overflow-hidden  read_more_blogs text-nowrap text-dark w-100 d-block  py-3">
+                                    Read More
+                                    <span class="ps-2">
+                                        <!-- svg-->
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                    d="M2.92893 11.1781L3.51819 10.5888L4.10744 11.1781L4.6967 10.5888L5.28596 11.1781L5.87521 10.5888L6.46447 11.1781L7.05372 10.5888L7.64298 11.1781L8.23223 10.5888L8.82149 11.1781L9.41074 10.5888L10 11.1781L10.5893 10.5888L11.1785 11.1781L11.7678 10.5888L12.357 11.1781L12.9463 10.5888L13.5355 11.1781L14.1248 10.5888L14.714 11.1781L11.1785 14.7136L12.357 15.8921L18.2496 9.99958L12.357 4.10702L11.1785 5.28553L14.714 8.82107L14.1248 9.41032L13.5355 8.82107L12.9463 9.41032L12.357 8.82107L11.7678 9.41032L11.1785 8.82107L10.5893 9.41032L10 8.82107L9.41074 9.41032L8.82149 8.82107L8.23223 9.41032L7.64298 8.82107L7.05372 9.41032L6.46447 8.82107L5.87521 9.41032L5.28596 8.82107L4.6967 9.41032L4.10744 8.82107L3.51819 9.41032L2.92893 8.82107L1.75042 9.99958L2.92893 11.1781Z"
+                                                    fill="#161616" />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </t>
+            </xpath>
+        </template>
+        <!--details-->
+        <template id="custom_header_blogs_details" inherit_id="website_blog.blog_post_complete">
+            <xpath expr="//section[@id='o_wblog_post_main']" position="after">
+                <section id="related_blogs" class="py-5 ">
+                    <div class="container">
+                        <div class="row">
+                            <div class="">
+                                <t t-set="posts"
+                                   t-value="request.env['blog.post'].search([
+                                ('blog_id', '=', blog_post.blog_id.id),
+                                ('id', '!=', blog_post.id)
+                                ], order='create_date desc', limit=4)" />
+                                <h4 class="text-dark pb-2 text-center pt-3  pb-5  mb-3">Related Blogs</h4>
+                                <div class="row">
+                                    <t t-foreach="posts" t-as="blog_post">
+                                        <div t-attf-class="col-lg-3 position-relative  z-index-0 {{'opacity-75' if not blog_post.website_published else 'opacity-100' }} pb-lg-3  mb-5">
+                                            <p t-if="not blog_post.website_published" style="left: 50px;"
+                                               class="position-absolute top-0 p-2  z-index-1  translate-middle badge rounded-pill bg-danger">
+                                                UnPublished
+                                                <span class="visually-hidden">unread messages</span>
+                                            </p>
+                                            <t t-call="website.record_cover">
+                                                <t t-set="_record" t-value="blog_post" />
+                                                <t t-set="additionnal_classes"
+                                                   t-value="'o_list_cover custom_image z-index-0 o_not_editable  rounded-0 ' + (not opt_blog_cards_design and ' rounded overflow-hidden shadow mb-3' or '')" />
+                                            </t>
+
+                                            <div class="pb-3">
+                                                <div class="d-flex flex-wrap gap-2 align-items-center">
+                                                    <p style="font-size: 14px;" class="text-dark"
+                                                       t-field="blog_post.blog_id.name" />
+                                                    <span style="border: 2px solid black; top: -6px;"
+                                                          class="text-dark d-none position-relative d-lg-inline-block" />
+                                                    <p style="font-size: 14px;" class="text-dark"
+                                                       t-field="blog_post.post_date"
+                                                       t-options="{'widget': 'date', 'format': 'd MMMM yyyy'}" />
+                                                </div>
+                                                <h5 class="text-dark limit-2-lines pb-2 fw-bolder"
+                                                    t-field="blog_post.name" />
+                                            </div>
+                                            <div id="pages_blogs" style="border-top: 3px solid #EDCB6B;"
+                                                 class="mt-auto  overflow-hidden">
+                                                <a
+                                                        style="width: 135px !important;"
+                                                        t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                        class="btn_read_more read_more_blogs overflow-hidden text-nowrap text-dark w-100 d-block  py-3">
+                                                    Read More
+                                                    <span class="ps-2">
+                                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                             xmlns="http://www.w3.org/2000/svg">
+                                                            <path
+                                                                    d="M2.92893 11.1781L3.51819 10.5888L4.10744 11.1781L4.6967 10.5888L5.28596 11.1781L5.87521 10.5888L6.46447 11.1781L7.05372 10.5888L7.64298 11.1781L8.23223 10.5888L8.82149 11.1781L9.41074 10.5888L10 11.1781L10.5893 10.5888L11.1785 11.1781L11.7678 10.5888L12.357 11.1781L12.9463 10.5888L13.5355 11.1781L14.1248 10.5888L14.714 11.1781L11.1785 14.7136L12.357 15.8921L18.2496 9.99958L12.357 4.10702L11.1785 5.28553L14.714 8.82107L14.1248 9.41032L13.5355 8.82107L12.9463 9.41032L12.357 8.82107L11.7678 9.41032L11.1785 8.82107L10.5893 9.41032L10 8.82107L9.41074 9.41032L8.82149 8.82107L8.23223 9.41032L7.64298 8.82107L7.05372 9.41032L6.46447 8.82107L5.87521 9.41032L5.28596 8.82107L4.6967 9.41032L4.10744 8.82107L3.51819 9.41032L2.92893 8.82107L1.75042 9.99958L2.92893 11.1781Z"
+                                                                    fill="#161616" />
+                                                        </svg>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </t>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+            <xpath expr="//section[@id='o_wblog_post_main']" position="replace">
+                <section class="pb-3" style="background: #FFF;">
+                    <div class="container mt-3 mb-5 py-4">
+                        <div class="row pt-4 ">
+                            <div class="col-lg-8">
+                                <div t-field="blog_post.content"
+                                     data-editor-message="WRITE HERE OR DRAG BUILDING BLOCKS"
+                                     t-attf-class="o_wblog_post_content_field text-dark #{'js_tweet' if opt_blog_post_select_to_tweet else ''} #{'js_comment' if opt_blog_post_select_to_comment else ''} #{'o_wblog_read_text' if opt_blog_post_readable else ''}" />
+                            </div>
+                            <div class="col-lg-4">
+                                <div style="max-width:280px" id="sideBar"
+                                     class="d-flex latest_blogs  m-auto align-items-center text-start justify-content-end flex-column ">
+                                    <div class="o_wblog_sidebar_block text-center text-lg-start col-12 pb-5">
+                                        <h5 class="   text-dark pt-5 pt-lg-0 pb-3 mb-4  fw-bold">Share with</h5>
+                                        <div class="o_wblog_social_links  text-dark gap-3 d-flex justify-content-center justify-content-lg-start  flex-wrap mx-n1 o_not_editable">
+                                            <t t-set="classes" t-translation="off">bg-100 mx-1 mb-2 rounded-circle
+                                                d-flex
+                                                align-items-center justify-content-center text-decoration-none
+                                            </t>
+                                            <a href="#" aria-label="Facebook" title="Share on Facebook"
+                                               t-attf-class="o_facebook text-dark ">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                                     viewBox="0 0 32 32" fill="none">
+                                                    <path d="M20.1592 7.09272H22.6658V2.85272C21.4522 2.72652 20.2327 2.66421 19.0125 2.66606C15.3858 2.66606 12.9058 4.87939 12.9058 8.93272V12.4261H8.8125V17.1727H12.9058V29.3327H17.8125V17.1727H21.8925L22.5058 12.4261H17.8125V9.39939C17.8125 7.99939 18.1858 7.09272 20.1592 7.09272Z"
+                                                          fill="#161616" />
+                                                </svg>
+                                            </a>
+                                            <a href="#" aria-label="Twitter" title="Share on Twitter"
+                                               t-attf-class="o_twitter text-dark  text-dark">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                                     viewBox="0 0 32 32" fill="none">
+                                                    <path d="M8.33438 4H4.24531L13.1787 13.9402L2.66927 27.4667H10.8981L17.3432 19.263L24.7179 27.4667H28.8094L19.2542 16.8345L29.3359 4H20.8983L15.0724 11.4985L8.33438 4ZM9.76951 25.0839H7.50371L22.1294 6.25761H24.5609L9.76951 25.0839Z"
+                                                          fill="#161616" />
+                                                </svg>
+                                            </a>
+                                            <a href="#" aria-label="LinkedIn" title="Share on LinkedIn"
+                                               t-attf-class="o_linkedin d-none ">
+                                                <i class="fa fa-linkedin  text-dark" aria-label="LinkedIn"
+                                                   title="LinkedIn" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="w-100 pt-3 pt-lg-0">
+                                        <t t-set="posts"
+                                           t-value="request.env['blog.post'].search([], order='create_date desc', limit=2)" />
+                                        <h5 class="text-dark pb-4 pb-lg-3 text-center text-lg-start ">Latest Blogs</h5>
+                                        <t t-foreach="posts" t-as="blog_post">
+                                            <div t-attf-class="col-lg-12 z-index-0 position-relative {{ 'opacity-75' if not blog_post.website_published else 'opacity-100' }} w-100 mb-5">
+                                                <p t-if="not blog_post.website_published" style="left: 50px;"
+                                                   class="position-absolute top-0 p-2  z-index-1  translate-middle badge rounded-pill bg-danger">
+                                                    UnPublished
+                                                    <span class="visually-hidden">unread messages</span>
+                                                </p>
+                                                <t t-call="website.record_cover">
+                                                    <t t-set="_record" t-value="blog_post" />
+                                                    <t t-set="additionnal_classes"
+                                                       t-value="'o_list_cover rounded-0 z-index-0 custom_image o_not_editable ' + (not opt_blog_cards_design and ' rounded overflow-hidden shadow mb-3' or '')" />
+                                                </t>
+
+                                                <div class="pb-3">
+                                                    <div class="d-flex flex-nowrap gap-2 align-items-center">
+                                                        <p style="font-size: 14px;" class="text-dark"
+                                                           t-field="blog_post.blog_id.name" />
+                                                        <span style="border: 2px solid black; top: -6px;"
+                                                              class="text-dark d-none position-relative d-lg-inline-block" />
+                                                        <p style="font-size: 14px;" class="text-dark text-nowrap"
+                                                           t-field="blog_post.post_date"
+                                                           t-options="{'widget': 'date', 'format': 'd MMMM yyyy'}" />
+                                                    </div>
+                                                    <h5 class="text-dark limit-2-lines pb-2 fw-bolder"
+                                                        t-field="blog_post.name" />
+                                                </div>
+
+
+                                                <div id="pages_blogs" style="border-top: 3px solid #EDCB6B;"
+                                                     class="mt-auto   overflow-hidden">
+                                                    <a
+                                                            style="width: 135px !important;"
+                                                            t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                            class="btn_read_more read_more_blogs overflow-hidden text-nowrap text-dark w-100 d-block  py-3">
+                                                        Read More
+                                                        <span class="ps-2">
+                                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                                 xmlns="http://www.w3.org/2000/svg">
+                                                                <path
+                                                                        d="M2.92893 11.1781L3.51819 10.5888L4.10744 11.1781L4.6967 10.5888L5.28596 11.1781L5.87521 10.5888L6.46447 11.1781L7.05372 10.5888L7.64298 11.1781L8.23223 10.5888L8.82149 11.1781L9.41074 10.5888L10 11.1781L10.5893 10.5888L11.1785 11.1781L11.7678 10.5888L12.357 11.1781L12.9463 10.5888L13.5355 11.1781L14.1248 10.5888L14.714 11.1781L11.1785 14.7136L12.357 15.8921L18.2496 9.99958L12.357 4.10702L11.1785 5.28553L14.714 8.82107L14.1248 9.41032L13.5355 8.82107L12.9463 9.41032L12.357 8.82107L11.7678 9.41032L11.1785 8.82107L10.5893 9.41032L10 8.82107L9.41074 9.41032L8.82149 8.82107L8.23223 9.41032L7.64298 8.82107L7.05372 9.41032L6.46447 8.82107L5.87521 9.41032L5.28596 8.82107L4.6967 9.41032L4.10744 8.82107L3.51819 9.41032L2.92893 8.82107L1.75042 9.99958L2.92893 11.1781Z"
+                                                                        fill="#161616" />
+                                                            </svg>
+                                                        </span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </t>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+            <xpath expr="//section[@id='o_wblog_post_top']" position="replace">
+                <section id="hero_blogs" class="pt-5 pb-3">
+                    <div class="container ">
+                        <div class="row  pb-5 justify-content-between align-items-center  py-5">
+                            <div class="content_blogs">
+                                <div class="image_blog_bost">
+                                    <t t-call="website.record_cover">
+                                        <t t-set="_record" t-value="blog_post" />
+                                        <t t-set="snippet_autofocus" t-value="True" />
+                                        <t t-set="use_filters" t-value="True" />
+                                        <t t-set="use_size" t-value="True" />
+                                        <t t-set="additionnal_classes"
+                                           t-value="'o_wblog_post_page_cover image_custom_blog'" />
+
+                                    </t>
+                                </div>
+                                <h2 class="pt-4" t-field="blog_post.name" />
+                                <div style='' class="pt-3 mt-2">
+                                    <div class="d-flex gap-2   align-items-center ">
+                                        <p style="font-size: 14px;" class="" t-out="blog_post.author_name" />
+                                        <span style="border: 2px solid white; top: -6px;  "
+                                              class=" rounded-3 d-none position-relative d-lg-inline-block" />
+                                        <p style="font-size: 14px;" class="text-white" t-field="blog_post.post_date"
+                                           t-options="{'widget': 'date', 'format': 'd MMMM yyyy'}" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+        </template>
+        <template id="custom_opt_blog_post_read_next" inherit_id="website_blog.opt_blog_post_read_next">
+            <xpath expr="//div[@t-if='next_post']" position="replace" />
+        </template>
+    </data>
+</odoo>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Odoo Services Template -->
+
+    <template
+            id="theme_service_view_odoo_services"
+            name="Digital Marketing Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h2 class="h4 mb64 text-center">Explore Our Odoo services</h2>
+                <h3 class="h4 mb64">OOdoo Implementation</h3>
+                <p class="h6 fw-normal m-0 leading-[30px]">
+                    Are you looking for an efficient way to manage your operations?
+                    Our "Odoo implementation" service connects your entire business processes smoothly, maximizes
+                    productivity, reduces manual errors, and improves collaboration of your team… how do we help you
+                    achieve these? Through:
+                </p>
+
+                <ul class="m-0 p-o">
+                    <li class="h6 fw-normal m-0 leading-[30px]">Seamless integration of Odoo into your business
+                        operations.
+                    </li>
+                    <li class="h6 fw-normal m-0 leading-[30px]">Personalized configuration of modules to suit your
+                        workflows.
+                    </li>
+                    <li class="h6 fw-normal m-0 leading-[30px]">Comprehensive training for your team to ensure smooth
+                        adoption.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <div class="img__has_line_left-z-0 h-100">
+                            <img decoding="async" loading="lazy" class="object-fit-cover h-100 position-relative"
+                                 src="/theme_pearl_pixels/static/src/images/services/odoo_services/txt-img-1.webp"
+                                 alt="Odoo Implementation" style="z-index: 2;" />
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="px-lg-4">
+                            <h3 class="h4 mb16 text-white">Odoo Implementation</h3>
+                            <p class="h6 fw-normal m-0 leading-[30px]">
+                                Looking for a solution that adapts to your business?
+                                <br />
+                                Our custom development service provides a fully unified and efficient system designed
+                                for your unique requirements and a streamlined solution that drives your business
+                                forward… how do we help you achieve these? Through:
+                            </p>
+
+                            <ul class="m-0 p-o mt8">
+                                <li class="h6 fw-normal m-0 leading-[30px]">Development of bespoke modules and
+                                    features.
+                                </li>
+                                <li class="h6 fw-normal m-0 leading-[30px]">Enhancement of existing functionalities to
+                                    better serve your processes.
+                                </li>
+                                <li class="h6 fw-normal m-0 leading-[30px]">Integration with third-party applications
+                                    for a unified system.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="px-lg-4 mt64">
+                            <h3 class="h4 mb16 text-white">Project Recovery</h3>
+                            <p class="h6 fw-normal m-0 leading-[30px]">
+                                Is your Odoo project off-course?
+                                <br />
+                                Our project recovery solutions help you get back on track by assessing, troubleshooting,
+                                and resolving issues while strategically realigning your project with business goals to
+                                ensure your project aligns with your business goals successfully… how do we help you
+                                achieve these? Through:
+                            </p>
+
+                            <ul class="m-0 p-o mt8">
+                                <li class="h6 fw-normal m-0 leading-[30px]">Assessment and revitalization of stalled or
+                                    failed Odoo projects.
+                                </li>
+                                <li class="h6 fw-normal m-0 leading-[30px]">Troubleshooting and resolving implementation
+                                    issues.
+                                </li>
+                                <li class="h6 fw-normal m-0 leading-[30px]">Strategic planning to realign projects with
+                                    business objectives.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white text-secondary pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72 pe-lg-5">
+                            <h5 class="mb16">
+                                Business Process Re-engineering
+                            </h5>
+                            <div class="has_line_left">
+                                <p class="h6 fw-normal m-0 leading-[30px]">
+                                    Through a group of remarkable Business Process Re-engineering solutions, we optimize
+                                    your existing workflows, redesigning them for cost reduction and improved efficiency
+                                    to boost operational performance… how do we help you achieve these? Through:
+                                </p>
+
+                                <ul class="m-0 p-o mt8">
+                                    <li class="h6 fw-normal m-0 leading-[30px]">In-depth analysis of current processes
+                                        for optimization.
+                                    </li>
+                                    <li class="h6 fw-normal m-0 leading-[30px]">Redesign of workflows to enhance
+                                        efficiency and reduce costs.
+                                    </li>
+                                    <li class="h6 fw-normal m-0 leading-[30px]">Implementation of best practices aligned
+                                        with industry standards.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pe-lg-5">
+                            <h5 class="mb16">
+                                Business Process Design
+                            </h5>
+                            <div class="has_line_left">
+
+                                <p class="h6 fw-normal m-0 leading-[30px]">
+                                    Our service designs business processes from the ground up to ensure alignment with
+                                    your strategic objectives and Odoo features and conduct smooth implementation that
+                                    leads to long-term success… how does our service help you achieve these? Through:
+                                </p>
+                                <ul class="m-0 p-o mt8">
+                                    <li class="h6 fw-normal m-0 leading-[30px]">Crafting of new business processes from
+                                        the ground up.
+                                    </li>
+                                    <li class="h6 fw-normal m-0 leading-[30px]">Alignment of processes with strategic
+                                        goals and Odoo capabilities.
+                                    </li>
+                                    <li class="h6 fw-normal m-0 leading-[30px]">Documentation and training to ensure
+                                        effective implementation.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/odoo_services/txt-img-2.webp"
+                             alt="Active Email Marketing" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Odoo Services Record -->
+
+    <record
+            id="theme_service_odoo_services"
+            model="theme.website.service"
+    >
+        <field name="name">Odoo Services</field>
+        <field name="sequence">35</field>
+        <field name="view_id" ref="theme_service_view_odoo_services" />
+        <field name="description">
+            <![CDATA[Enhance workflows, resolve project issues, and align your systems with strategic goals through our Odoo services, which maximize your business performance effectively.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1.52 9.14005H30.48V28.9501H32V3.05005H30.48V7.62005H1.52V3.05005H0V28.9501H1.52V9.14005Z" fill="#F1F1F1"/>
+          <path d="M30.48 28.9501H1.52002V30.4801H30.48V28.9501Z" fill="#F1F1F1"/>
+          <path d="M4.56982 12.1901V25.9101H27.4298V12.1901H4.56982ZM13.7098 19.8101H12.1898V21.3301H10.6698V22.8601H9.13982V21.3301H10.6698V19.8101H12.1898V18.2901H10.6698V16.7601H9.13982V15.2401H10.6698V16.7601H12.1898V18.2901H13.7098V19.8101ZM22.8598 19.8101H16.7598V18.2901H22.8598V19.8101Z" fill="#F1F1F1"/>
+          <path d="M10.6701 4.57007H9.14014V6.10007H10.6701V4.57007Z" fill="#F1F1F1"/>
+          <path d="M7.6201 4.57007H6.1001V6.10007H7.6201V4.57007Z" fill="#F1F1F1"/>
+          <path d="M4.56981 4.57007H3.0498V6.10007H4.56981V4.57007Z" fill="#F1F1F1"/>
+          <path d="M30.48 1.52002H1.52002V3.05002H30.48V1.52002Z" fill="#F1F1F1"/>
+        </svg>
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <h4 class="display-4 mb8 fw-bold">Odoo Implementation</h4>
+        <ul>
+          <li>Seamless integration of Odoo into your business operations.</li>
+          <li>Personalized configuration of modules to suit your workflows.</li>
+          <li>Comprehensive training for your team to ensure smooth adoption.</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Custom Development</h4>
+        <ul>
+          <li>Development of bespoke modules and features.</li>
+          <li>Enhancement of existing functionalities to better serve your processes.</li>
+          <li>Integration with third-party applications for a unified system.</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Business Process Re-engineering</h4>
+        <ul>
+          <li>In-depth analysis of current processes for optimization.</li>
+          <li>Redesign of workflows to enhance efficiency and reduce costs.</li>
+          <li>Implementation of best practices aligned with industry standards.</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Project Recovery</h4>
+        <ul>
+          <li>Assessment and revitalization of stalled or failed Odoo projects.</li>
+          <li>Troubleshooting and resolving implementation issues.</li>
+          <li>Strategic planning to realign projects with business objectives.</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Business Process Design</h4>
+        <ul>
+          <li>Crafting of new business processes from the ground up.</li>
+          <li>Alignment of processes with strategic goals and Odoo capabilities.</li>
+          <li>Documentation and training to ensure effective implementation.</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/odoo_services.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

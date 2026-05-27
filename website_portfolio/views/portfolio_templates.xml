@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Portfolio Detail Page Template -->
+    <template id="portfolio_detail_template" name="Portfolio Detail">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure"/>
+        </t>
+    </template>
+</odoo>

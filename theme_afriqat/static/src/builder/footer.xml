@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+<!-- Theme Footer - Option -->
+    <t t-name="theme_relief_center.FooterTemplateOption" t-inherit="website.FooterTemplateOption" t-inherit-mode="extension">
+        <xpath expr="//BuilderSelect[@action=&quot;'websiteConfigFooter'&quot;]" position="inside">
+            <BuilderSelectItem title.translate="Custom Theme" actionParam="{ view: 'theme_relief_center.theme_custom_footer', vars: { 'footer-template': 'custom-theme' } }">
+                <Img src="'/theme_relief_center/static/src/sources/template_footer_opt.svg'" class="'theme_relief_center_footer'"/>
+            </BuilderSelectItem>
+        </xpath>
+    </t>
+</templates>

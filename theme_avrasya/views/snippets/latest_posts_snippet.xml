@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="avrasya_latest_posts_snippet" name="Avrasya Latest Posts">
+        <t t-set="latest_posts" t-value="request.env['blog.post'].search([ ('post_date', '&lt;=', datetime.datetime.now())], order='post_date desc', limit=4)"/>
+
+        <section class="pt80 pb80" aria-label="Check Our Blog">
+            <div class="container">
+                <div class="text-center mb40">
+                    <h3 class="h4 mb16">Check Our Blog</h3>
+                    <p class="m-0 mx-auto" style="max-width: 870px">
+                        Our blog provides a variety of articles and in-depth analyses
+                        focusing on the latest trends in international trade and logistics
+                        services to help you enhance your strategic decisions and expand
+                        your business horizons.
+                    </p>
+                </div>
+
+                <div class="row">
+                    <t t-foreach="latest_posts" t-as="post">
+                        <div class="col-md-6 col-lg-4 col-xl-3">
+                            <div class="item o_not_editable rounded-md card__shadow">
+                                <article t-att-class="'opacity-75 rounded-md card__shadow overflow-hidden position-relative mb-4 mb-lg-0' if not post.website_published else 'rounded-md card__shadow overflow-hidden position-relative mb-4 mb-lg-0'">
+                                    <div style="max-height: 218px; min-height: 218px" class="mb-4 mb-md-0 overflow-hidden">
+                                        <t t-call="website.record_cover">
+                                            <t t-set="_record" t-value="post"/>
+                                            <t t-set="additionnal_classes" t-valuef="o_not_editable taqat-blog-cover overflow-hidden shadow mb-3"/>
+                                        </t>
+                                    </div>
+                                    <div class="p-4">
+                                        <div class="text-muted d-flex flex-column justify-content-between h-100">
+                                            <div>
+                                                <h3 class="h6 mb12" style="min-height: calc(2 * 28.8px)">
+                                                    <t t-esc="post.name"/>
+                                                </h3>
+                                                <div class="d-flex align-items-center justify-content-between">
+                                                    <time t-field="post.post_date" class="text-nowrap" t-options="{'widget': 'datetime', 'date_only': 'true', 'format': 'MMMM d, yyyy'}"/>
+                                                    <svg width="4" height="5" viewBox="0 0 4 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="mx-3 flex-shrink-0">
+                                                        <rect y="0.5" width="4" height="4" rx="2" fill="#3D3E3F"/>
+                                                    </svg>
+                                                    <span class="text-truncate" style="max-width: 100%">
+                                                        <t t-esc="post.author_name"/>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <a t-att-href="post.website_url" class="btn text-primary d-flex align-items-center fw-bold p-0 mt-4 d-block w-fit gap-3">
+                                                    More
+                                                    <svg width="7" height="29" viewBox="0 0 7 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M1 9L5.26762 14.3182L1 19.6364" stroke="#09294F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span t-if="not post.website_published" class="bg-danger text-white small py-1 px-2 position-absolute o_not_editable" style="top: 0; right: 0">unpublished</span>
+                                </article>
+                            </div>
+                        </div>
+                    </t>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

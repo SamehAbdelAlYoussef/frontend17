@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <template
+    id="blog_post_short_customize"
+    inherit_id="website_blog.blog_post_short"
+    active="True"
+  >
+    <xpath expr="//div[@id='o_wblog_blog_top']" position="replace">
+      <div class="container pt-4 pt-lg-5">
+        <div class="hero_section_top py-3 py-lg-5">
+          <div class="container">
+            <div class="row py-2 py-md-4">
+              <div class="content text-center">
+                <p class="widget m-auto mb-3 fw-bolder fs-3">Our Blogs</p>
+                <h3 class="display-1 pt-2 m-auto fw-bold text-secondary">
+                  Discover the Latest Insights and Key Perspectives with Us!
+                </h3>
+                <p class="pt-4 text-secondary m-auto w-4">
+                  Welcome to the Tawridat blog... Here, you'll find the latest
+                  articles, in-depth analysis, and news on the latest
+                  developments and trends in business, technology, trade, and
+                  renewable <br class="d-md-none" />
+                  energy.<br class="d-md-none" />
+                  Follow along with expert and professional insights and stay
+                  ahead in your industry with expert insights and professional
+                  opinions!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </xpath>
+  </template>
+
+  <!-- delet justify content center -->
+  <template
+    id="custom_remove_justify"
+    inherit_id="website_blog.blog_post_short"
+    active="True"
+  >
+    <xpath
+      expr="//div[@id='o_wblog_posts_loop_container']"
+      position="attributes"
+    >
+      <attribute name="t-attf-class">col</attribute>
+    </xpath>
+  </template>
+
+  <template id="custome_blog_posts" inherit_id="website_blog.posts_loop">
+    <xpath expr="//article[@name='blog_post']" position="replace">
+      <article
+        class="card_blogs"
+        t-cache="blog_post,opt_blog_list_view,opt_blog_readable,active_tag_ids"
+      >
+        <a
+          class="d-block"
+          style="position: relative !important"
+          t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+        >
+          <t t-if="not blog_post.is_published">
+            <div
+              style="width: fit-content !important; text-align: start"
+              class="badge badge-warning position-absolute top-0 p-2 bg-danger z-index-1"
+            >
+              Unpublished
+            </div>
+          </t>
+          <div
+            t-attf-class="row    {{ 'opacity-50' if not blog_post.is_published else '' }}  box justify-content-center align-items-center"
+          >
+            <div class="col-lg-4 p-0">
+              <t t-call="website.record_cover">
+                <t t-set="_record" t-value="blog_post" />
+                <t
+                  t-set="additionnal_classes"
+                  t-value="'o_list_cover o_not_editable ' + (not opt_blog_cards_design and ' rounded overflow-hidden shadow mb-3' or '')"
+                />
+              </t>
+            </div>
+
+            <div class="col-lg-8 justify-content-center align-items-center">
+              <div class="d-flex mt-3 mt-lg-0  mb-2 justify-content-between">
+                <p class="widget w-4" t-out="blog_post.blog_id.name" />
+                <time
+                  t-field="blog_post.post_date"
+                  class="text-nowrap text-secondary px-2"
+                  style="font-weight: 500"
+                  t-options="{'widget': 'datetime', 'date_only': 'true', 'format': 'medium'}"
+                />
+              </div>
+
+              <p
+                t-field="blog_post.name"
+                style="max-width: 378px"
+                t-attf-class="mb-2  mb-lg-3 text-secondary fs-3 text-reset text-decoration-none o_blog_post_title my-0 #{'h3' if opt_blog_list_view else ('h5' if opt_blog_readable else 'h6')}"
+              >
+                Untitled Post
+              </p>
+              <div
+                t-if="opt_blog_list_view"
+                t-field="blog_post.teaser"
+                class="mt-2 text-secondary mb-4 rounded-2 w-4 o_wblog_read_text"
+              />
+            </div>
+          </div>
+        </a>
+      </article>
+    </xpath>
+  </template>
+  <!-- DELET HR -->
+  <template id="blog_post" inherit_id="website_blog.posts_loop">
+    <xpath
+      expr="//div[@t-if='opt_blog_list_view and not blog_post_last']"
+      position="replace"
+    />
+  </template>
+  <template id="navbar_nav" inherit_id="website_blog.blogs_nav">
+    <xpath
+      expr="//nav[@t-attf-class='navbar navbar-expand-lg navbar-light pt-4 pb-0 px-0 #{additionnal_classes}']"
+      position="replace"
+    >
+      <div class="container navbars">
+        <p class="widget m-auto fs-3 mb-3">Blog categories</p>
+        <div class="row py-2 py-md-4">
+          <li style="list-style: none" class="nav-item col-md mb-2">
+            <a
+              t-if="len(blogs) > 1"
+              style="padding: 16px 24px !important"
+              href="/blog"
+              t-attf-class=" fs-3 text-start text-lg-center text-secondary  fw-bold w-100  btn  border    #{(not blog) and 'active'}"
+              >All Blogs</a
+            >
+          </li>
+
+          <li
+            style="list-style: none"
+            t-if="len(blogs) > 1"
+            class="nav-item col-md mb-2"
+            t-foreach="blogs"
+            t-as="nav_blog"
+          >
+            <a
+              style="padding: 16px 24px !important"
+              t-attf-href="/blog/#{slug(nav_blog)}"
+              t-cache="nav_blog,blog and nav_blog.id == blog.id"
+              t-attf-class="d-block w-100 text-start text-lg-center text-secondary  fs-3 btn border nav-link #{(blog and nav_blog.id == blog.id) and 'active' or ''}"
+            >
+              <b t-field="nav_blog.name" />
+            </a>
+          </li>
+        </div>
+      </div>
+    </xpath>
+  </template>
+
+  <template id="custom_hide_pager_ul" inherit_id="portal.pager">
+    <xpath expr="//ul" position="replace">
+      <ul
+        t-if="pager['page_count'] > 1"
+        t-attf-class="#{ classname or '' } pagination m-0 #{_classes} d-flex align-items-center  gap-5"
+        t-att-style="style or None"
+      >
+        <li
+          style="font-weight: 500"
+          t-attf-class="d-flex align-items-center justify-content-between #{'disabled opacity-50' if pager['page']['num'] == 1 else ''}"
+        >
+          <a
+            t-att-href=" pager['page_previous']['url'] if pager['page']['num'] != 1 else None"
+            t-attf-class="      fs-3 text-secondary  "
+          >
+            <i
+              style="width: 5.5px; height: 11px"
+              class="bi pe-2 fs-5 bi-caret-left-fill"
+            ></i>
+            pref
+          </a>
+        </li>
+
+        <a
+          style="font-weight: 500"
+          t-att-href="pager['page_next']['url'] if pager['page']['num'] != pager['page_count'] else None"
+          t-attf-class="page-item fs-3 text-secondary #{'disabled opacity-50' if pager['page']['num'] == pager['page_count'] else ''}"
+        >
+          next
+          <i class="bi fs-5 ps-2 bi-caret-right-fill"></i>
+        </a>
+      </ul>
+    </xpath>
+  </template>
+
+  <template id="conntainer_blogs" inherit_id="website_blog.blog_post_short">
+    <xpath
+      expr="//section[@id='o_wblog_index_content']/div[1]"
+      position="before"
+    >
+      <div class="container pt-md-5">
+        <div class=" ">
+          <p t-if="not blog" class="widget fs-3 mb-3 mt-3 mt-lg-1 fw-bold">
+            All Blogs
+          </p>
+          <p
+            t-else=""
+            class="widget fs-3 mb-3 mt-3 mt-lg-1 fw-bold"
+            t-out="blog.name"
+          />
+          <h1 class="text-secondary fs-1 fw-bold">Blogs</h1>
+          <p class="text-secondary" style="max-width: 955px">
+            Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod
+            tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim
+            veniam, quis nostrum exercitationem ullam corporis suscipit
+            laboriosLorem ipsum dolor sit amet, consectetur adipisci elit.
+          </p>
+        </div>
+      </div>
+    </xpath>
+  </template>
+
+  <template
+    id="blog_single_ccustome"
+    inherit_id="website_blog.blog_post_complete"
+  >
+    <xpath
+      expr="//section[@id='o_wblog_post_top']//div[@id='o_wblog_post_subtitle']"
+      position="after"
+    >
+      <div class="d-flex gap-2 mt-2">
+        <p t-out="blog_post.author_name" class="pe-3" />
+        <li>
+          <time
+            t-field="blog_post.post_date"
+            class="text-nowrap p-0 m-0 text-white"
+            style="font-weight: 500"
+            t-options="{'widget': 'datetime', 'date_only': 'true', 'format': 'medium'}"
+          />
+        </li>
+      </div>
+    </xpath>
+  </template>
+  <template id="recored_cover" inherit_id="website_blog.blog_post_complete">
+    <xpath expr="//section[@id='o_wblog_post_main']" position="replace">
+      <div class="container py-4 pt-lg-0">
+        <div class="row justify-content-between my-lg-5">
+          <div class="col-lg-8">
+            <div
+              id="o_wblog_post_content"
+              t-attf-class="#{opt_blog_post_readable and 'mx-0 w-100 flex-shrink-0' or 'w-lg-75'}"
+            >
+              <t t-call="website_blog.blog_post_content" />
+            </div>
+          </div>
+          <div class="col-lg-3 flex-end">
+            <p
+              class="tetx-secondary py-3 py-lg-0 text-start fw-bolder fs-3 mb-3"
+            >
+              share blog
+            </p>
+            <div
+              class="o_wblog_sidebar_block order-lg-last mb-4 share_links text-sm-center"
+            >
+              <div
+                class="o_wblog_social_links ps-1 ps-md-0 d-flex align-items-start justify-content-bettwen gap-3 flex-wrap mx-n1 o_not_editable"
+              >
+                <a
+                  href="#"
+                  aria-label="Facebook"
+                  title="Share on Facebook"
+                  t-attf-class="o_facebook #{classes}"
+                >
+                  <i
+                    class="fa fa-facebook-square text-facebook icon-location"
+                    style="color: black !important; font-size: 32px"
+                  />
+                </a>
+                <a
+                  href="#"
+                  aria-label="Twitter"
+                  title="Share on Twitter"
+                  t-attf-class="o_twitter #{classes}"
+                >
+                  <i
+                    class="fa fa-twitter text-twitter share_postes_links"
+                    style="color: black !important; font-size: 32px"
+                    aria-label="Twitter"
+                    title="Twitter"
+                  />
+                </a>
+                <a
+                  class="share_postes_links"
+                  href="#"
+                  aria-label="LinkedIn"
+                  title="Share on LinkedIn"
+                  t-attf-class="o_linkedin #{classes}"
+                >
+                  <i
+                    class="fa fa-linkedin text-linkedin"
+                    style="color: black !important; font-size: 32px"
+                    aria-label="LinkedIn"
+                    title="LinkedIn"
+                  />
+                </a>
+                <a
+                  class="share_postes_links"
+                  href="#"
+                  aria-label="youtube"
+                  title="Share on youtube"
+                  t-attf-class="o_youtube #{classes}"
+                >
+                  <i
+                    class="fa fa-youtube text-youtube"
+                    style="color: black !important; font-size: 32px"
+                    aria-label="youtube"
+                    title="youtube"
+                  />
+                </a>
+              </div>
+            </div>
+            <h3
+              class="fs-3 my-4 fw-bolder-tex-secondary"
+              style="max-width: 280px"
+            >
+              Subscribe to our newsletter and get a selection of great articles
+              every week.
+            </h3>
+            <section
+              class="s_newsletter_block s_newsletter_list o_colored_level"
+              data-list-id="1"
+              data-snippet="s_newsletter_block"
+              data-name="Newsletter Block"
+              style="background-image: none"
+            >
+              <div class="o_colored_level">
+                <div
+                  class="s_newsletter_subscribe_form s_newsletter_list js_subscribe"
+                  data-vxml="001"
+                  data-list-id="0"
+                  data-name="Newsletter Form"
+                  data-snippet="s_newsletter_subscribe_form"
+                >
+                  <input
+                    style="
+                      border: 1px solid #48457e;
+                      padding: 12px;
+                      background-color: white;
+                    "
+                    type="email"
+                    name="email"
+                    class="js_subscribe_value form-control"
+                    placeholder="Enter your email address"
+                  />
+                  <a
+                    role="button"
+                    href="#"
+                    class="btn fw-bold mt-3 w-100 btn-secondary js_subscribe_btn o_submit o_default_snippet_text"
+                    >Get a free Consultation</a
+                  >
+                  <a
+                    role="button"
+                    href="#"
+                    class="btn w-100 mt-3 btn-success js_subscribed_btn d-none o_submit o_default_snippet_text"
+                    disabled="disabled"
+                    >Thanks</a
+                  >
+                </div>
+              </div>
+            </section>
+            <p class="text-secondary fw-bolder fs-3 my-3">Recent Blogs</p>
+            <t t-set="recent_posts" t-value="request.env['blog.post'].search([('id', '!=', blog_post.id), ('blog_id', '!=', blog_post.blog_id.id)], limit=2, order='post_date DESC')"/>
+            <t t-foreach="recent_posts" t-as="recent">
+              <a
+                t-attf-href="/blog/#{slug(recent.blog_id)}/{{ slug(recent) }}"
+                class="box_recent_post my-3 d-flex flex-column"
+              >
+                <t t-if="not recent.is_published">
+                  <div
+                    class="badge badge-warning position-absolute top-0 p-2 bg-danger z-index-1"
+                  >
+                    Unpublished
+                  </div>
+                </t>
+                <div class="w-100">
+                  <t t-call="website.record_cover">
+                    <t t-set="_record" t-value="recent"/>
+                    <t t-set="additionnal_classes"
+                       t-value="'o_list_cover o_not_editable rounded-5 overflow-hidden'"/>
+                  </t>
+                </div>
+                <div
+                  class="d-flex content-date flex-wrap pt-3 justify-content-between"
+                >
+                  <p
+                    class="widget line-clamp-1 w-4"
+                    t-out="recent.blog_id.name"
+                  />
+                  <time
+                    t-field="recent.post_date"
+                    class="text-secondary w-2"
+                    t-options="{'widget': 'datetime', 'date_only': 'true',  'format': 'MMMM d, YYYY'}"
+                  />
+                </div>
+                <p class="description mb-auto fs-3 text-secondary line-clamp-2">
+                  <t t-out="recent.name" />
+                </p>
+              </a>
+            </t>
+          </div>
+        </div>
+      </div>
+    </xpath>
+  </template>
+
+  <template
+    id="display_footer_view"
+    inherit_id="website_blog.opt_blog_post_read_next"
+  >
+    <xpath expr="//div[@id='o_wblog_next_container']" position="replace">
+      <div class="container">
+        <t t-set="related_posts" t-value="request.env['blog.post'].search([('blog_id', '=', blog_post.blog_id.id), ('id', '!=', blog_post.id)], limit=3)"/>
+        <div class="row pb-5" t-if="related_posts">
+          <p class="text-center fw-bold fs-1 text-secondary">Related Blogs</p>
+          <t t-foreach="related_posts" t-as="related">
+            <div class="col-lg-4 mb-3">
+              <a
+                style="position: relative"
+                t-attf-href="/blog/#{slug(related.blog_id)}/{{ slug(related) }}"
+                class="box_recent_post w-100 h-100 mb-4 d-flex flex-column"
+              >
+                <t t-if=" not related.is_published">
+                  <div
+                    class="badge badge-warning position-absolute top-0 p-2 bg-danger z-index-1"
+                  >
+                    Unpublished
+                  </div>
+                </t>
+                <div class="w-100">
+                  <t t-call="website.record_cover">
+                    <t t-set="_record" t-value="related"/>
+                    <t t-set="additionnal_classes"
+                       t-value="'o_list_cover o_not_editable rounded-5 overflow-hidden'"/>
+                  </t>
+                </div>
+                <div
+                  class="d-flex content-date flex-wrap pt-3 justify-content-between"
+                >
+                  <p
+                    class="widget line-clamp-1 w-4"
+                    t-out="related.blog_id.name"
+                  />
+                  <time
+                    t-field="related.post_date"
+                    class="text-secondary w-2"
+                    t-options="{'widget': 'datetime', 'date_only': 'true',  'format': 'MMMM d, YYYY'}"
+                  />
+                </div>
+                <p class="description mb-auto fs-3 text-secondary line-clamp-2">
+                  <t t-out="related.name" />
+                </p>
+              </a>
+            </div>
+          </t>
+        </div>
+      </div>
+    </xpath>
+  </template>
+</odoo>

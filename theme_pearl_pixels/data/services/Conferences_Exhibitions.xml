@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Conference and Exhibitions Template -->
+
+    <template
+            id="theme_service_view_conferences_exhibitions"
+            name="Media Services Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h3 class="h4 mb64">Our Conference and Exhibitions Services</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Organizing
+                            <br />
+                            remarkable events
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Are you dreaming of organizing out-of-the-world events that impress your guests?
+                            <br />
+                            Our events organization service turns your vision into reality with custom-tailored event
+                            planning that includes every detail, ensuring an unforgettable experience that exceeds
+                            expectations and delivers lasting impact.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row mt64">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Printing &amp; Execution
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Want to create lasting impact visuals?
+                            <br />
+                            Want every detail to influence?
+                            <br />
+                            With our Printing &amp; Execution service, we provide high-quality printing of event
+                            materials and ensure smooth, efficient execution to leave your guests with a seamless and
+                            stunning event experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row justify-content-between flex-column-reverse flex-lg-row" style="row-gap: 32px;">
+                    <div class="col-lg-5">
+                        <div class="pe-lg-4">
+                            <h5 class="mb16">
+                                Providing International Logistics services
+                            </h5>
+                            <p class="m-0 h6 pe-lg-3 fw-normal leading-[30px]">
+                                Our International Logistics services provide efficient and reliable solutions to ensure
+                                cost-effectiveness and seamless coordination to meet your business needs.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="img__has_line_right-z-0">
+                            <picture>
+                                <source media="(max-width: 767px)"
+                                        srcset="/theme_pearl_pixels/static/src/images/services/conference_and_exhibitions/mobile/txt-img-1.webp" />
+                                <img decoding="async" loading="lazy"
+                                     class="h-100 object-fit-cover w-100 position-relative z-2"
+                                     src="/theme_pearl_pixels/static/src/images/services/conference_and_exhibitions/txt-img-1.webp"
+                                     alt="Providing International Logistics services" />
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Conference and Exhibitions Record -->
+
+    <record
+            id="theme_service_conferences_exhibitions"
+            model="theme.website.service"
+    >
+        <field name="name">Conferences &amp; Exhibitions</field>
+        <field name="sequence">30</field>
+        <field name="view_id" ref="theme_service_view_conferences_exhibitions" />
+        <field name="description">
+            <![CDATA[Are you looking to organize and manage "out of the world" events and exhibitions?! This is what we provide you with: our exceptional expertise in developing and managing extraordinary conferences and exhibitions.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[<svg width="33" height="32" viewBox="0 0 33 32" fill="none"
+      xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#clip0_218_5359)">
+      <path d="M2.02
+      24.3799H30.97V25.8999H32.5V22.8599H29.45V6.08995H27.92V22.8599H26.4V21.3299H24.88V22.8599H15.73V21.3299H14.21V22.8599H12.69V6.08995H27.92V4.56995H5.07V6.08995H11.16V12.1899H5.07V6.08995H3.54V22.8599H0.5V25.8999H2.02V24.3799ZM5.07
+      15.2399H11.16V21.3299H5.07V15.2399Z" fill="#F1F1F1"/> <path d="M30.97
+      25.8999H2.02002V27.4299H30.97V25.8999Z" fill="#F1F1F1"/> <path d="M24.8801
+      19.8099H21.8301V21.3299H24.8801V19.8099Z" fill="#F1F1F1"/> <path
+      d="M23.3501 16.7599H21.8301V18.2799H23.3501V16.7599Z" fill="#F1F1F1"/>
+      <path d="M21.8298 18.2799H18.7798V19.8099H21.8298V18.2799Z"
+      fill="#F1F1F1"/> <path d="M18.78 19.8099H15.73V21.3299H18.78V19.8099Z"
+      fill="#F1F1F1"/> <path d="M18.7798
+      16.7599H17.2598V18.2799H18.7798V16.7599Z" fill="#F1F1F1"/> <path d="M23.35
+      13.7099V16.7599H24.88V12.1899H23.35V10.6599H21.83V9.13989H18.78V10.6599H17.26V12.1899H15.73V16.7599H17.26V13.7099H23.35Z"
+      fill="#F1F1F1"/> <path d="M9.63984
+      18.2799H6.58984V19.8099H9.63984V18.2799Z" fill="#F1F1F1"/> <path
+      d="M9.63984 9.13989H6.58984V10.6599H9.63984V9.13989Z" fill="#F1F1F1"/>
+      </g> <defs> <clipPath id="clip0_218_5359"> <rect width="32" height="32"
+      fill="white" transform="translate(0.5)"/> </clipPath> </defs> </svg>
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <ul>
+          <li>Organizing events.</li>
+          <li>Printing & Execution.</li>
+          <li>Providing International Logistics services</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/conferences_exhibitions.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

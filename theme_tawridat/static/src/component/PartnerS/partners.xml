@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="theme_tawridat.partner">
+    <section class="container">
+      <div class="row">
+        <t t-foreach="state.partners" t-as="partner" t-key="partner_index">
+          <div class="col-4">
+            <img
+              t-attf-src="/web/image/website.partners/{{ partner.id }}/image"
+              class="m-auto d-block image-partners rounded-42 mb-4 w-100"
+              t-att-alt="partner.name"
+            />
+          </div>
+        </t>
+      </div>
+    </section>
+  </t>
+</templates>

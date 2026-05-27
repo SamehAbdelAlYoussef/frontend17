@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="head_event_blog" inherit_id="website_blog.blog_post_short" active="True" priority="30">
+
+            <xpath expr="//div[@id='o_wblog_blog_top']" position="replace">
+                <div id="o_wblog_blog_top">
+                    <section class="about-hero-section"
+                             style="background-image: url('/theme_afriqat/static/src/sources/img/blog.webp')">
+                        <div class="breadcrumb-section py-5"
+                             style="
+                                 background-image: url('/theme_afriqat/static/src/sources/img/breadcrumb.png');
+                                background-position: 15% center;
+                                background-repeat: no-repeat;
+                                 ">
+                            <div class="container position-relative z-index-1">
+                                <nav aria-label="breadcrumb" class="breadcrumb-wrap">
+                                    <ol class="breadcrumb mb-0">
+                                        <li class="breadcrumb-item">
+                                            <a href="/" class="mx-2 text-white">Home</a>
+                                        </li>
+                                        <li class="breadcrumb-item active text-secondary">
+                                            <span class="mx-2">Blog</span>
+                                        </li>
+                                    </ol>
+                                </nav>
+
+                                <h1 class="fw-bold text-uppercase ps-3 m-4">Blog</h1>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </xpath>
+        </template>
+        <template id="blogs_nav_remove" inherit_id="website_blog.blogs_nav">
+            <xpath expr="//nav" position="replace" />
+        </template>
+        <template id="afriqat_blog_content" inherit_id="website_blog.blog_post_short" active="True" priority="30">
+            <xpath expr="//section[@id='o_wblog_index_content']" position="replace">
+                <div id="o_wblog_posts_loop">
+                    <section class="mt-5">
+                        <div class="container">
+                            <!-- ========== MOBILE SEARCH (TOP) ========== -->
+                            <div class="overflow-hidden col-lg-6 d-lg-none mb-4">
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <h4 class="mb-0">Search</h4>
+                                        <!-- MOBILE TAG TOGGLER BUTTON -->
+                                        <!-- Trigger button -->
+                                        <a class="d-lg-none"
+                                           data-bs-toggle="modal"
+                                           data-bs-target="#mobileBlogTagsModal">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                <path d="M5 12V4M19 20V17M5 20V16M19 13V4M12 7V4M12 20V11" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+                                                <path d="M5 16C6.10457 16 7 15.1046 7 14C7 12.8954 6.10457 12 5 12C3.89543 12 3 12.8954 3 14C3 15.1046 3.89543 16 5 16Z" stroke="black"
+                                                      stroke-width="1.5"
+                                                      stroke-linecap="round" />
+                                                <path d="M12 11C13.1046 11 14 10.1046 14 9C14 7.89543 13.1046 7 12 7C10.8954 7 10 7.89543 10 9C10 10.1046 10.8954 11 12 11Z" stroke="black"
+                                                      stroke-width="1.5" stroke-linecap="round" />
+                                                <path d="M19 17C20.1046 17 21 16.1046 21 15C21 13.8954 20.1046 13 19 13C17.8954 13 17 13.8954 17 15C17 16.1046 17.8954 17 19 17Z" stroke="black"
+                                                      stroke-width="1.5" stroke-linecap="round" />
+                                            </svg>
+                                        </a>
+                                        <!-- Modal -->
+                                        <div class="modal fade mobile-bottom-modal"
+                                             id="mobileBlogTagsModal"
+                                             tabindex="-1"
+                                             aria-hidden="true">
+                                            <div class="modal-dialog">
+                                                <div class="mt-5 modal-content">
+                                                    <!-- Header -->
+                                                    <div class="d-flex gap-2 m-3">
+                                                        <svg class="mt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                            <path d="M5 12V4M19 20V17M5 20V16M19 13V4M12 7V4M12 20V11" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+                                                            <path d="M5 16C6.10457 16 7 15.1046 7 14C7 12.8954 6.10457 12 5 12C3.89543 12 3 12.8954 3 14C3 15.1046 3.89543 16 5 16Z" stroke="black"
+                                                                  stroke-width="1.5" stroke-linecap="round" />
+                                                            <path d="M12 11C13.1046 11 14 10.1046 14 9C14 7.89543 13.1046 7 12 7C10.8954 7 10 7.89543 10 9C10 10.1046 10.8954 11 12 11Z" stroke="black"
+                                                                  stroke-width="1.5" stroke-linecap="round" />
+                                                            <path d="M19 17C20.1046 17 21 16.1046 21 15C21 13.8954 20.1046 13 19 13C17.8954 13 17 13.8954 17 15C17 16.1046 17.8954 17 19 17Z"
+                                                                  stroke="black"
+                                                                  stroke-width="1.5" stroke-linecap="round" />
+                                                        </svg>
+                                                        <h5 class="modal-title">Filter</h5>
+                                                    </div>
+                                                    <!-- Modal Body (REPLACED) -->
+                                                    <div class="mx-4">
+                                                        <div t-if="other_tags or tag_category"
+                                                             class="o_wblog_sidebar_block py-3">
+                                                            <h6 class="pb-2 mb-4 fw-bold">Tags</h6>
+                                                            <div class="h5">
+                                                                <t t-foreach="tag_category" t-as="nav_tag_category">
+                                                                    <div class="border-0">
+                                                                        <t t-call="website_blog.tags_list">
+                                                                            <t t-set="categ_title"
+                                                                               t-value="nav_tag_category.name" />
+                                                                            <t t-set="tags"
+                                                                               t-value="nav_tag_category.tag_ids" />
+                                                                            <t t-set="showInactive"
+                                                                               t-value="True" />
+                                                                        </t>
+                                                                    </div>
+                                                                </t>
+                                                                <t t-call="website_blog.tags_list">
+                                                                    <t t-set="hide_title"
+                                                                       t-value="not len(tag_category)" />
+                                                                    <t t-set="categ_title">Others</t>
+                                                                    <t t-set="tags"
+                                                                       t-value="other_tags" />
+                                                                    <t t-set="showInactive"
+                                                                       t-value="True" />
+                                                                </t>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--   mobile end tags-->
+                                <nav t-attf-class=" navbar-expand-lg navbar-light pb-0 px-0 #{additionnal_classes}">
+                                    <div class=" o_colored_level o_snippet_mobile_invisible"
+                                         data-invisible="1">
+                                        <form method="get"
+                                              data-snippet="s_searchbar_input"
+                                              class="o_searchbar_form o_wait_lazy_js s_searchbar_input"
+                                              action="/blog">
+                                            <div role="search" class="input-group rounded-3  bg-white px-3"
+                                                 style="border: 1px solid var(--Light-Gray, #7E8B85);
+">
+                                                <!-- INPUT with icon as placeholder -->
+                                                <input type="search"
+                                                       name="search"
+                                                       class="search-query form-control oe_search_box border-0 shadow-none bg-transparent position-relative"
+                                                       placeholder="Search..."
+                                                       style="background: url('/theme_afriqat/static/src/sources/img/search.svg') no-repeat 10px center;
+              padding-left: 35px;
+              background-size: 1em;"
+                                                       data-search-type="blogs"
+                                                       data-limit="5"
+                                                       data-display-description="true"
+                                                       data-display-detail="true"
+                                                       data-order-by="name asc" />
+
+                                                <!-- button removed as requested -->
+
+                                            </div>
+
+                                            <input name="order"
+                                                   type="hidden"
+                                                   class="o_search_order_by oe_unremovable"
+                                                   value="name asc" />
+                                        </form>
+                                    </div>
+                                </nav>
+                            </div>
+                            <div class="row">
+                                <!-- Left SIDE (POSTS GRID col-lg-7) -->
+                                <div class="col-lg-7">
+                                    <t t-if="posts">
+                                        <t t-foreach="posts" t-as="blog_post">
+                                            <div class="mb-5">
+                                                <!-- IMAGE CLICK AREA -->
+                                                <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                   class="d-block position-relative rounded-4 overflow-hidden  blog-cover-wrapper">
+
+                                                    <t t-call="website.record_cover">
+                                                        <t t-set="_record" t-value="blog_post" />
+                                                    </t>
+
+                                                    <!-- Overlay -->
+                                                    <span class="blogs-overlay" />
+
+                                                    <!-- Badge -->
+                                                    <span class="badge position-absolute top-0 start-0 m-3 bg-dark rounded-3 px-3 py-2">
+                                                        <t t-esc="blog_post.blog_id.name" />
+                                                    </span>
+                                                </a>
+
+                                                <!-- DATE -->
+                                                <div class="d-flex align-items-center gap-2 small my-3">
+                                                    <!-- SVG for calendar -->
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                                        <g clip-path="url(#clip0_372_4879)">
+                                                            <path d="M19.9375 22H2.0625C0.92125 22 0 21.0788 0 19.9375V3.4375C0 2.29625 0.92125 1.375 2.0625 1.375H19.9375C21.0788 1.375 22 2.29625 22 3.4375V19.9375C22 21.0788 21.0788 22 19.9375 22ZM2.0625 2.75C1.6775 2.75 1.375 3.0525 1.375 3.4375V19.9375C1.375 20.3225 1.6775 20.625 2.0625 20.625H19.9375C20.3225 20.625 20.625 20.3225 20.625 19.9375V3.4375C20.625 3.0525 20.3225 2.75 19.9375 2.75H2.0625Z"
+                                                                  fill="#3F4944" />
+                                                            <path d="M6.1875 5.5C5.8025 5.5 5.5 5.1975 5.5 4.8125V0.6875C5.5 0.3025 5.8025 0 6.1875 0C6.5725 0 6.875 0.3025 6.875 0.6875V4.8125C6.875 5.1975 6.5725 5.5 6.1875 5.5ZM15.8125 5.5C15.4275 5.5 15.125 5.1975 15.125 4.8125V0.6875C15.125 0.3025 15.4275 0 15.8125 0C16.1975 0 16.5 0.3025 16.5 0.6875V4.8125C16.5 5.1975 16.1975 5.5 15.8125 5.5ZM21.3125 8.25H0.6875C0.3025 8.25 0 7.9475 0 7.5625C0 7.1775 0.3025 6.875 0.6875 6.875H21.3125C21.6975 6.875 22 7.1775 22 7.5625C22 7.9475 21.6975 8.25 21.3125 8.25Z"
+                                                                  fill="#3F4944" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_372_4879">
+                                                                <rect width="22" height="22" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                    <span t-field="blog_post.post_date"
+                                                          t-options="{'format':'dd MMMM, YYYY','date_only': true}" />
+                                                </div>
+                                                <!-- TITLE -->
+                                                <h5 class="">
+                                                    <div t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                         t-field="blog_post.name"
+                                                         t-attf-class="d-block text-reset text-decoration-none o_blog_post_title my-0 #{'h3' if opt_blog_list_view else ('h5' if opt_blog_readable else 'h6')}">
+                                                        Untitled Post
+                                                    </div>
+                                                </h5>
+                                                <!-- TEASER -->
+                                                <p class="">
+                                                    <t t-cache="blog_post,str(active_tag_ids)">
+                                                        <div t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}" class="text-muted text-decoration-none">
+                                                            <div t-if="opt_blog_list_view" t-field="blog_post.teaser" class="mt-2 o_wblog_read_text" />
+                                                            <div t-else="" t-field="blog_post.teaser" t-attf-class="mt-2 #{opt_blog_readable and 'o_wblog_normalize_font'}" />
+                                                        </div>
+                                                    </t>
+                                                </p>
+
+                                                <!-- LEARN MORE LINK -->
+                                                <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                   class="fw-semibold text-primary blog-btn d-inline-flex align-items-center gap-1 mt-2">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                        <path d="M19 12L5 12M19 12L13 18M19 12L13 6" stroke="#2C5D4A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                                    </svg>
+                                                    Learn More
+                                                </a>
+
+                                            </div>
+                                        </t>
+                                    </t>
+                                    <t t-else="">
+                                        <div class="text-center py-5 text-muted">
+                                            <h2 class="text-primary">No blog found</h2>
+                                        </div>
+                                    </t>
+                                </div>
+                                <!-- Right SIDEBAR -->
+                                <div id="o_wblog_sidebar" class=" col-lg-5 mb-4">
+                                    <div class="d-none d-lg-block">
+                                        <h3>Search</h3>
+                                        <nav t-attf-class=" navbar-expand-lg navbar-light pb-0 px-0 #{additionnal_classes}">
+                                            <div class=" o_colored_level d-lg-block d-none o_snippet_mobile_invisible"
+                                                 data-invisible="1">
+                                                <form method="get"
+                                                      data-snippet="s_searchbar_input"
+                                                      class="o_searchbar_form o_wait_lazy_js s_searchbar_input"
+                                                      action="/blog">
+                                                    <div role="search" class="input-group rounded-3  bg-white px-3"
+                                                         style="border: 1px solid var(--Light-Gray, #7E8B85);
+">
+                                                        <!-- INPUT with icon as placeholder -->
+                                                        <input type="search"
+                                                               name="search"
+                                                               class="search-query form-control oe_search_box border-0 shadow-none bg-transparent position-relative"
+                                                               placeholder="Search..."
+                                                               style="background: url('/theme_afriqat/static/src/sources/img/search.svg') no-repeat 10px center;
+              padding-left: 35px;
+              background-size: 1em;"
+                                                               data-search-type="blogs"
+                                                               data-limit="5"
+                                                               data-display-description="true"
+                                                               data-display-detail="true"
+                                                               data-order-by="name asc" />
+
+                                                        <!-- button removed as requested -->
+
+                                                    </div>
+
+                                                    <input name="order"
+                                                           type="hidden"
+                                                           class="o_search_order_by oe_unremovable"
+                                                           value="name asc" />
+                                                </form>
+                                            </div>
+                                        </nav>
+                                    </div>
+                                    <!-- ARTICLE SECTION -->
+                                    <t t-set="website_article_ids" t-value="request.env['blog.post'].search([('id', 'not in', posts.ids)], order='visits desc', limit=3)" />
+                                    <div t-if="website_article_ids" id="website_article" class="py-4">
+                                        <div class="container">
+                                            <h3 class="mb-4">Trending Articles</h3>
+                                            <t t-foreach="website_article_ids" t-as="blog_post">
+                                                <article class="d-flex align-items-start gap-3 mb-4">
+                                                    <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                                       class="d-block position-relative rounded-4 overflow-hidden">
+                                                        <t t-call="website.record_cover">
+                                                            <t t-set="_record" t-value="blog_post" />
+                                                        </t>
+                                                    </a>
+
+                                                    <div class="w-100">
+                                                        <div class="d-flex justify-content-between align-items-start">
+                                                            <div class="d-flex align-items-center gap-2">
+                                                                <span class="text-primary fw-bold">
+                                                                    <t t-esc="blog_post.blog_id.name" />
+                                                                </span>
+                                                            </div>
+
+                                                            <small class="text-muted small text-nowrap"
+                                                                   t-esc="blog_post.post_date and blog_post.post_date.strftime('%d %b, %Y') or blog_post.create_date.strftime('%d %b, %Y')" />
+                                                        </div>
+
+                                                        <p class="mt-1 mb-0 fw-bold"
+                                                           style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;"
+                                                           t-esc="blog_post.name" />
+                                                    </div>
+                                                </article>
+                                            </t>
+                                        </div>
+                                    </div>
+
+                                    <!-- TAGS -->
+                                    <div t-if="other_tags or tag_category" class="d-none d-lg-block o_wblog_sidebar_block py-3">
+                                        <h6 class="pb-2 mb-4 fw-bold">Tags</h6>
+                                        <div class="h5">
+                                            <t t-foreach="tag_category" t-as="nav_tag_category">
+                                                <div class="border-0">
+                                                    <t t-call="website_blog.tags_list">
+                                                        <t t-set='categ_title' t-value="nav_tag_category.name" />
+                                                        <t t-set='tags' t-value='nav_tag_category.tag_ids' />
+                                                        <t t-set="showInactive" t-value="True" />
+                                                    </t>
+                                                </div>
+                                            </t>
+
+                                            <t t-call="website_blog.tags_list">
+                                                <t t-set='hide_title' t-value='not len(tag_category)' />
+                                                <t t-set='categ_title'>Others</t>
+                                                <t t-set='tags' t-value='other_tags' />
+                                                <t t-set="showInactive" t-value="True" />
+                                            </t>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Recent blogs -->
+                    <t t-set="recent_blog_ids" t-value="request.env['blog.post'].search([('id', 'not in', posts.ids)],order='post_date desc',limit=4)" />
+                    <t t-call="theme_afriqat.website_recent_blogs" />
+                    <!-- Contact us -->
+                    <t t-call="theme_afriqat.website_get_in_touch" />
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>
