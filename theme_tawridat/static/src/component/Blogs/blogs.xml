@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="theme_tawridat.blogs">
+    <!-- loader -->
+    <t t-if="state.laoding">
+      <div class="text-center text-secondary my-4">
+        <div
+          class="spinner-border"
+          style="width: 5rem; height: 5rem"
+          role="status"
+        ></div>
+        <p style="font-style: italic" class="fs-3 mt-2 text-secondary">
+          loading...
+        </p>
+      </div>
+    </t>
+    <!--end loader -->
+    <t t-else="">
+      <div
+        t-ref="carousel"
+        class="owl-carousel box-blog box-blogs o_not_editable owl-theme"
+      >
+        <t t-foreach="state.posts" t-as="post" t-key="post_index">
+          <article class="item h-100" style="height: 100% !important">
+            <a
+              t-attf-href="/blog/#{post.blog_id[0]}/{{ post.id }}"
+              t-attf-class="box_recent_post h-100 {{
+                post.is_published ? '' : 'opacity-50'
+              }} shadow-sm rounded-5 my-3 d-flex flex-column"
+              style="
+                padding: 16px;
+                background-color: #f8f8f8;
+                border: 1px solid #48457e4d;
+              "
+            >
+              <t t-if="!post.is_published">
+                <div
+                  class="badge badge-warning position-absolute top-0 p-2 bg-danger z-index-1"
+                >
+                  Unpublished
+                </div>
+              </t>
+
+              <div class="o_record_cover_container d-flex flex-column o_colored_level o_cc" style="height: 200px !important;">
+                <div
+                  class="o_record_cover_image o_not_editable rounded-5"
+                  t-attf-style="background-image: url('{{ post.coverUrl }}'); background-size: cover; background-position: center;"
+                />
+              </div>
+              <div
+                class="d-flex content-date flex-wrap pt-3 justify-content-between"
+              >
+                <p class="widget line-clamp-1 w-4" t-out="post.blog_id[1]" />
+
+                <time t-out="post.formattedDate" class="text-secondary w-2" />
+              </div>
+              <p
+                style="height: 72px"
+                class="line-clamp-2 description mb-auto fs-3 text-secondary line-clamp-2"
+                t-out="post.name"
+              />
+            </a>
+          </article>
+        </t>
+      </div>
+    </t>
+  </t>
+</templates>

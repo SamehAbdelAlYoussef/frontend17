@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_website_service_public,website.service.public,model_website_service,,1,0,0,0
+access_website_service_user,website.service.user,model_website_service,base.group_user,1,1,1,1
+access_website_service_type_public,website.service.type.public,model_website_service_type,,1,0,0,0
+access_website_service_type_user,website.service.type.user,model_website_service_type,base.group_user,1,1,1,1
+access_theme_website_service_user,theme.website.service.user,model_theme_website_service,base.group_user,1,1,1,1
+access_theme_website_service_portal,theme.website.service.portal,model_theme_website_service,base.group_portal,1,0,0,0
+access_theme_website_service_public,theme.website.service.public,model_theme_website_service,,1,0,0,0

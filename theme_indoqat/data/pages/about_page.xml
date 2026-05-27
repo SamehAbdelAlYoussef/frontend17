@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="aboutus_template" name="About Us">
+            <t t-set="additional_title" t-valuef="About Us"/>
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-aboutus">
+                    <section class="pt40 pb80">
+                        <div class="container hero_container p-xl-5">
+                            <h2 class="h4 text-primary mb24 o_animable o_animate o_anim_fade_in o_anim_from_top"
+                                style="--wanim-duration: 1s; --wanim-intensity: 60;">About IndoQat
+                            </h2>
+                            <div class="row flex-column justify-content-between align-items-start gap-3  gap-lg-5">
+
+                                <!-- Added gap and padding -->
+                                <div class="heading-title d-flex flex-column flex-lg-row  w-100 gap-3 gap-lg-5">
+
+                                    <div class="o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                         style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                        <h3 class="h3 upper-text txt-dark">
+                                            <span class="text-primary">Indoqat</span>
+                                            is a multi-sector investment and development company established in Jakarta,
+                                            Indonesia with the
+                                            objective of connecting promising opportunities in the Indonesian market
+                                            with investment trends.
+                                        </h3>
+                                    </div>
+
+                                    <div class="d-flex flex-column o_animable o_animate o_anim_slide_in o_anim_from_right"
+                                         style="--wanim-duration: 1.2s; --wanim-delay: 0.4s; --wanim-intensity: 70;">
+                                        <p class="txt-dark fs-5 lower-text">
+                                            <span class="txt-dark fw-bold">Indoqat</span>
+                                            adheres to the highest professional standards in real estate development and
+                                            is expanding its portfolio to include key sectors such as renewable energy,
+                                            agricultural investment, and import/export.
+                                        </p>
+                                        <p class="txt-dark fs-5 lower-text">
+                                            Indoqat also focuses on environmental sustainability and social
+                                            responsibility by committing to an effective and integrated sustainable
+                                            growth model.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                                <div class="text-center o_animable o_animate o_anim_zoom_in"
+                                     style="--wanim-duration: 1.5s; --wanim-delay: 0.6s; --wanim-intensity: 80;">
+                                    <picture>
+                                        <source srcset="/theme_indoqat/static/src/imgs/about_us_images/about_mobile.webp"
+                                                media="(max-width: 767px)"/>
+                                        <img laoding="lazy"
+                                             src="/theme_indoqat/static/src/imgs/about_us_images/HeroGroup.webp"
+                                             alt="About Indoqat"
+                                             class="img-fluid w-100"/>
+                                    </picture>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!--					Our Mission Section-->
+                    <section class="pt80 pb80">
+
+                        <div class="container  d-flex flex-column flex-xl-row align-items-xl-center justify-content-center gap-3 gap-lg-1 ">
+                            <div class="row p-xl-5 justify-content-xl-between justify-content-center gap-3">
+
+                                <h2 class="text-primary h4 mb24 order-xl-0 order-1 o_animable o_animate o_anim_fade_in o_anim_from_top"
+                                    style="--wanim-duration: 1s; --wanim-intensity: 60;">Our Misson
+                                </h2>
+
+                                <div class="d-flex flex-column gap-4 col-xl-9  order-xl-1 order-2 misson-text o_animable o_animate o_anim_fade_in"
+                                     style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    <h3 class="txt-dark w-100 h2">
+                                        To lead the
+                                        development and management of comprehensive projects by covering planning,
+                                        execution, and operation processes in an integrated manner
+                                    </h3>
+                                    <p class="txt-dark fs-3 w-100">
+                                        We strive to create innovative solutions that balance investment returns with
+                                        societal value and strengthen
+                                        Indoqat's reputation as a reliable partner in the Indonesian market
+                                    </p>
+                                </div>
+                                <div class="d-flex flex-column align-self-center justify-self-center col-xl-3 order-xl-2 order-0 o_animable o_animate o_anim_fade_in"
+                                     style="max-width:220px; --wanim-duration: 1.5s; --wanim-intensity: 60;">
+                                    <img laoding="lazy"
+                                         src="/theme_indoqat/static/src/imgs/about_us_images/Quatation.webp"
+                                         alt="About Indoqat"
+                                         style=" object-fit: cover;"
+                                         class="w-100"
+                                    />
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                    <!--                    Vision Content-->
+                    <section class="pt80 pb80 vision-content ">
+                        <div class="container ">
+                            <div class="row vision text-white rounded-5 overflow-hidden justify-content-between">
+
+
+                                <!-- Left: Content -->
+                                <div class="col-lg-5 d-flex flex-column justify-content-center px-3 py-4 mx-lg-5  gap-xl-4 gap-2 order-lg-1 order-2  vision_left o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                     style="--wanim-duration: 1.2s; --wanim-intensity: 75;">
+
+                                    <!-- Icon -->
+                                    <div class="mb-3 vision_icon  ">
+                                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M20.1888 2.5C13.1804 2.5 7.5 8.18042 7.5 15.1888C7.5 19.45 9.59962 23.2192 12.8192 25.5175H18.5646V18.9808C17.2593 18.74 15.9995 18.2061 14.8895 17.376C14.3133 16.9463 14.3165 16.113 14.8244 15.6052L15.4689 14.9606C15.8758 14.5537 16.5301 14.5635 17.0054 14.889C18.9194 16.2008 21.4616 16.2008 23.3758 14.889C23.851 14.5635 24.5053 14.5537 24.9122 14.9606L25.5568 15.6052C26.0646 16.113 26.0711 16.9463 25.4917 17.376C24.3816 18.2028 23.1219 18.7367 21.8165 18.9808V25.5175H27.562C30.7814 23.2161 32.8811 19.45 32.8811 15.1888C32.8811 8.18042 27.2007 2.5 20.1924 2.5H20.1888Z"
+                                                  fill="#F13223"/>
+                                            <path d="M23.4427 34.4889C23.4427 36.2858 21.9844 37.7442 20.1875 37.7442C18.3906 37.7442 16.9323 36.2858 16.9323 34.4889C16.9323 32.6921 18.3906 33.929 20.1875 33.929C21.9844 33.929 23.4427 32.692 23.4427 34.4889Z"
+                                                  fill="#D6D6D6"/>
+                                            <path d="M13.166 28.8511V30.7977C13.166 33.4084 14.9759 35.5989 17.4077 36.1785C17.5346 36.3869 17.6844 36.5789 17.8536 36.7547C17.8992 36.8003 17.9448 36.8458 17.9904 36.8882C18.5698 37.4187 19.3413 37.7443 20.1909 37.7443C21.0405 37.7443 21.8119 37.4188 22.3914 36.8882C22.4369 36.8458 22.4825 36.8003 22.5281 36.7547C22.6973 36.5822 22.8471 36.3869 22.974 36.1785C25.4057 35.5959 27.2157 33.4084 27.2157 30.7977V28.8511H13.166Z"
+                                                  fill="#D6D6D6"/>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Headline -->
+                                    <h2 class="display-2 fw-bold text-white">Our Vision</h2>
+
+                                    <!-- Subheadline -->
+                                    <h4 class="fw-bold text-white display-4">
+                                        To transform <span class="text-primary">Indoqat</span> into a trusted regional
+                                        investment platform.
+                                    </h4>
+
+                                    <!-- Description -->
+                                    <p class="text-secondary-emphasis mb-0 fs-6">
+                                        By combining local and international expertise and capabilities and providing
+                                        high-quality real estate and development projects that deliver long-term
+                                        economic and social impact, we aim to enable Indoqat to effectively lead the
+                                        sustainable development process in Indonesian society.
+                                    </p>
+                                </div>
+
+                                <!-- Right: Image -->
+                                <div class="col-lg-5  d-flex justify-content-lg-end justify-content-center  order-lg-2 order-1 vision_photo_container o_animable o_animate o_anim_slide_in o_anim_from_right"
+                                     style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                    <img laoding="lazy"
+                                         src="/theme_indoqat/static/src/imgs/about_us_images/visionPhoto.webp"
+                                         alt="Vision Photo"
+                                         class="w-100 h-100 object-fit-cover rounded-4 vision_photo"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!--                    Values Content-->
+
+                    <section class="pt80 pb80">
+                        <div class="container p-xl-5">
+                            <h6 class="text-primary fw-bold h4 mb24 o_animable o_animate o_anim_fade_in o_anim_from_top"
+                                style="--wanim-duration: 1s; --wanim-intensity: 60;">Our Values
+                            </h6>
+
+                            <!-- Single row controlling all layout -->
+                            <div class="row gy-3 ">
+
+                                <!-- Text block: bigger on md, 5 cols on lg -->
+                                <div class="col-xxl-6 d-flex flex-column gap-3 values-txt o_animable o_animate o_anim_fade_in"
+                                     style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    <h2 class="fw-bold h1 txt-dark">The base of all our successes</h2>
+                                    <p class="txt-dark display-6">
+                                        At IndoQat, we do not see our values as mere slogans… we consider them the core
+                                        of every decision we make, the spirit of every project we develop, and the
+                                        pillar upon which we innovate our creative solutions to effectively achieve the
+                                        goals we aspire to.
+                                    </p>
+                                </div>
+
+
+                                <!-- Card 1 -->
+                                <div class="col-lg-6 col-xxl-3 o_animable o_animate o_anim_bounce_in"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 65;">
+                                    <div class="value-card value-card-light p-3 rounded-4 h-100 d-flex flex-column gap-3 gap-lg-4 justify-content-between">
+                                        <div class="icon mb-3 icon-bg-dark p-3">
+                                            <svg width="40" height="34" viewBox="0 0 40 34" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M38.706 14.1674C38.1668 13.4805 37.4768 12.9267 36.6893 12.5491C35.9019 12.1714 35.0382 11.9799 34.1649 11.9894H24.2001V5.54079C24.2002 4.23563 23.6836 2.98349 22.7634 2.05794C21.8432 1.13238 20.5941 0.608637 19.2889 0.601114C18.3785 0.597403 17.4855 0.85056 16.7124 1.33151C15.9394 1.81246 15.3177 2.5017 14.9187 3.32007L10.4345 12.3738C10.2888 12.5052 10.1719 12.6654 10.091 12.8443C10.0102 13.0231 9.9672 13.2167 9.96476 13.413V30.1395C9.96476 30.2339 9.92727 30.3244 9.86053 30.3912C9.79379 30.4579 9.70327 30.4954 9.60888 30.4954H3.20296C3.10857 30.4954 3.01805 30.4579 2.95131 30.3912C2.88457 30.3244 2.84708 30.2339 2.84708 30.1395V15.1924C2.84708 15.098 2.88457 15.0075 2.95131 14.9407C3.01805 14.874 3.10857 14.8365 3.20296 14.8365H5.69415C6.0717 14.8365 6.43378 14.6865 6.70074 14.4195C6.96771 14.1526 7.11769 13.7905 7.11769 13.413C7.11769 13.0354 6.96771 12.6733 6.70074 12.4064C6.43378 12.1394 6.0717 11.9894 5.69415 11.9894H3.20296C2.35348 11.9894 1.5388 12.3269 0.938125 12.9275C0.337454 13.5282 0 14.3429 0 15.1924V30.1395C0 30.989 0.337454 31.8037 0.938125 32.4044C1.5388 33.005 2.35348 33.3425 3.20296 33.3425H9.60888C10.4584 33.3425 11.273 33.005 11.8737 32.4044C12.4744 31.8037 12.8118 30.989 12.8118 30.1395V13.9966L17.4668 4.58702C17.6328 4.2451 17.8917 3.95688 18.214 3.75545C18.5363 3.55401 18.9089 3.44752 19.2889 3.44819C19.5619 3.45005 19.8318 3.50566 20.0832 3.61183C20.3347 3.718 20.5627 3.87266 20.7544 4.06698C20.9461 4.2613 21.0976 4.49147 21.2003 4.74434C21.303 4.99722 21.3549 5.26785 21.3531 5.54079V13.413C21.3531 13.7905 21.503 14.1526 21.77 14.4195C22.037 14.6865 22.3991 14.8365 22.7766 14.8365H34.1649C34.6023 14.8378 35.0338 14.9369 35.4279 15.1266C35.822 15.3162 36.1687 15.5916 36.4426 15.9326C36.724 16.2866 36.9215 16.6999 37.0202 17.1412C37.1188 17.5826 37.116 18.0406 37.012 18.4807L34.4211 29.8691C34.3792 30.0612 34.2733 30.2335 34.1207 30.3576C33.9682 30.4818 33.7779 30.5504 33.5813 30.5524H17.0825C16.7049 30.5524 16.3428 30.7023 16.0759 30.9693C15.8089 31.2363 15.6589 31.5983 15.6589 31.9759C15.6589 32.3534 15.8089 32.7155 16.0759 32.9825C16.3428 33.2494 16.7049 33.3994 17.0825 33.3994H33.624C34.4602 33.4053 35.2736 33.1266 35.9306 32.6093C36.5876 32.092 37.0493 31.3666 37.2397 30.5524L39.8591 19.1071C40.0509 18.25 40.0469 17.3607 39.8472 16.5055C39.6476 15.6502 39.2575 14.851 38.706 14.1674Z"
+                                                      fill="white"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold h4 mb-3">Integrity</h5>
+                                            <p class="txt-dark small display-6">
+                                                We adhere to the highest standards of integrity and transparency in all
+                                                our services and projects.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 (Innovation) -->
+                                <div class="col-lg-6 col-xxl-3 o_animate o_anim_bounce_in"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.4s; --wanim-intensity: 65;">
+                                    <div class="value-card bg-primary text-white p-3 rounded-4 h-100 overflow-hidden d-flex flex-column gap-3 gap-lg-4 justify-content-between">
+                                        <div class="d-flex justify-content-between align-items-start">
+                                            <div class="icon mb-3 bg-light p-3">
+                                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M20 30V21.25M20 21.25C20.8632 21.25 21.701 21.1407 22.5 20.9351M20 21.25C19.1368 21.25 18.2991 21.1407 17.5 20.9351M23.75 33.399C22.5353 33.6295 21.2817 33.75 20 33.75C18.7183 33.75 17.4647 33.6295 16.25 33.399M22.5 37.37C21.6784 37.4559 20.8443 37.5 20 37.5C19.1557 37.5 18.3216 37.4559 17.5 37.37M23.75 30V29.6806C23.75 28.0424 24.8471 26.6417 26.2641 25.8196C29.9926 23.6563 32.5 19.6209 32.5 15C32.5 8.09644 26.9036 2.5 20 2.5C13.0964 2.5 7.5 8.09644 7.5 15C7.5 19.6209 10.0074 23.6563 13.7359 25.8196C15.1529 26.6417 16.25 28.0424 16.25 29.6806V30"
+                                                          stroke="#F13223" stroke-width="2.5" stroke-linecap="round"
+                                                          stroke-linejoin="round"/>
+                                                </svg>
+                                            </div>
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/about_us_images/Vector.webp"
+                                                 alt="globe" style="max-height:189px;" class="values-vector"/>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold h4 mb-3">Innovation</h5>
+                                            <p class="small display-6">
+                                                We rely on creativity and the latest technologies to provide advanced
+                                                solutions.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Excellence (Card 3): bigger on md -->
+                                <div class="col-xxl-6 o_animable o_animate o_anim_bounce_in"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.5s; --wanim-intensity: 65;">
+                                    <div class="value-card value-card-light p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+                                        <div class="icon mb-3 icon-bg-dark p-3">
+                                            <svg width="40" height="36" viewBox="0 0 40 36" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M9.00033 22.1948C9.32434 21.9875 9.42138 21.5566 9.21414 21.2326C7.91647 19.1931 7.23063 16.8347 7.23063 14.4087C7.23063 7.36748 12.959 1.63913 20.0002 1.63913C27.0413 1.63913 32.7697 7.36748 32.7697 14.4087C32.7697 16.8346 32.0839 19.1947 30.7862 21.2326C30.579 21.5566 30.6743 21.9892 31 22.1948C31.1151 22.2688 31.2467 22.3033 31.3734 22.3033C31.6036 22.3033 31.8306 22.1898 31.9621 21.981C33.4029 19.7178 34.1644 17.0976 34.1644 14.4071C34.1644 6.59629 27.8108 0.242676 20 0.242676C12.1891 0.242676 5.83381 6.59797 5.83381 14.4071C5.83381 17.0995 6.59532 19.7178 8.0361 21.981C8.24169 22.305 8.67096 22.4004 8.99828 22.1948H9.00033Z"
+                                                      fill="white"/>
+                                                <path d="M28.2536 12.032C28.5727 11.7113 28.6796 11.2491 28.5332 10.8248C28.3918 10.4087 28.0316 10.1143 27.6072 10.06L23.0696 9.39224L21.0417 5.29195C20.6535 4.49428 19.3476 4.49428 18.9611 5.28866L16.9315 9.39223L12.4036 10.0583C11.9694 10.1159 11.6108 10.4103 11.4677 10.8297C11.323 11.254 11.4299 11.7146 11.7555 12.0402L15.0384 15.2309L14.2621 19.7442C14.1831 20.18 14.3558 20.6142 14.7127 20.8757C15.0729 21.1422 15.5417 21.1816 15.9463 20.9711L20.0054 18.8346L24.0597 20.9744C24.2307 21.0632 24.4149 21.106 24.5975 21.106C24.8409 21.106 25.0826 21.0287 25.2882 20.8757C25.6451 20.6142 25.8178 20.18 25.7405 19.7491L24.9642 15.2295L28.2471 12.0388L28.2553 12.0306L28.2536 12.032ZM23.7273 14.4875C23.5612 14.6487 23.4872 14.879 23.525 15.106L24.2833 19.5156L20.3327 17.4301C20.1287 17.3216 19.8836 17.3216 19.6813 17.4285L15.7192 19.5156L16.4774 15.106C16.5169 14.879 16.4396 14.6488 16.2751 14.4875L13.0695 11.3725L17.4973 10.7211C17.7243 10.6866 17.92 10.5452 18.022 10.3396L20.0005 6.33469L21.9808 10.3396C22.0827 10.5452 22.2785 10.6866 22.5054 10.7211L26.9332 11.3725L23.7273 14.4875Z"
+                                                      fill="white"/>
+                                                <path d="M37.6407 31.2672L39.8857 27.8593C40.0255 27.6504 40.0371 27.3708 39.9203 27.1504C39.792 26.93 39.5601 26.7902 39.3035 26.7902H33.7823V26.6521C33.7823 25.0781 32.5011 23.7969 30.9271 23.7969H9.0739C7.4999 23.7969 6.21869 25.0781 6.21869 26.6521V26.7902H0.694121C0.439189 26.7902 0.205621 26.93 0.0888644 27.1504C-0.0394246 27.3708 -0.0262669 27.6504 0.11189 27.8593L2.35692 31.2672L0.11189 34.6751C-0.0262639 34.8955 -0.0394259 35.1636 0.0888644 35.3971C0.205638 35.6175 0.437542 35.7573 0.694121 35.7573H12.0557C12.4389 35.7573 12.753 35.4431 12.753 35.0599V32.7738H27.243V35.0599C27.243 35.4432 27.5571 35.7573 27.9403 35.7573H39.3018C39.5584 35.7573 39.7903 35.6175 39.9186 35.3971C40.0354 35.1652 40.0239 34.8971 39.8841 34.6751L37.639 31.2672H37.6407ZM7.61327 26.6504C7.61327 25.8461 8.26787 25.1899 9.0738 25.1899H30.927C31.7313 25.1899 32.3876 25.8445 32.3876 26.6504V31.3758L7.6131 31.3775L7.61327 26.6504ZM11.3583 34.3594H1.9967L3.7763 31.6489C3.92762 31.417 3.92762 31.1144 3.7763 30.8923L1.9967 28.1703H6.21855V32.0716C6.21855 32.4564 6.53105 32.7689 6.91589 32.7689H11.3584L11.3583 34.3594ZM28.6393 34.3594V32.7706H33.0852C33.4701 32.7706 33.7825 32.4581 33.7825 32.0732V28.172H38.0128L36.2332 30.894C36.0704 31.1144 36.0704 31.417 36.2332 31.6506L38.0128 34.3611H28.6394L28.6393 34.3594Z"
+                                                      fill="white"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold h4 mb-3">Excellence</h5>
+                                            <p class="txt-dark small display-6">
+                                                We strive to achieve the highest levels of quality to enhance customer
+                                                satisfaction.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="col-lg-6 col-xxl-3 o_animate o_anim_bounce_in"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.6s; --wanim-intensity: 65;">
+                                    <div class="value-card value-card-dark text-white p-3 rounded-4 h-100 d-flex flex-column gap-3 gap-lg-4 justify-content-between">
+                                        <div class="icon mb-3 bg-light p-3">
+                                            <svg width="42" height="38" viewBox="0 0 42 38" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M37.4719 4.61819C35.1373 2.32769 32.0539 1.05029 28.7944 1.05029C25.9313 1.05029 23.2443 2.01935 21.0419 3.78128C18.8395 2.01935 16.1526 1.05029 13.2894 1.05029C10.0299 1.05029 6.9465 2.32769 4.61195 4.61819C2.2774 6.95275 1 10.0361 1 13.2957C1 16.5552 2.2774 19.6386 4.5679 21.9732L8.48819 25.8935L8.53223 25.9375C9.14891 26.5542 9.94178 26.8185 10.7346 26.8185C10.8668 26.8185 10.9989 26.8185 11.087 26.7744C10.9989 27.6994 11.2632 28.6244 11.968 29.3292C12.5406 29.9018 13.3335 30.2102 14.1263 30.2102C14.2585 30.2102 14.3906 30.2102 14.4787 30.1661C14.4787 30.2983 14.4347 30.4304 14.4347 30.5185C14.4347 31.3554 14.743 32.1042 15.3597 32.6769C15.9764 33.2935 16.7692 33.5578 17.5181 33.5578C17.6502 33.5578 17.7823 33.5578 17.8704 33.5138C17.8704 33.6459 17.8264 33.7781 17.8264 33.8662C17.8264 34.7031 18.1347 35.4519 18.7514 36.0686C19.3681 36.6852 20.1609 36.9495 20.9538 36.9495C21.7467 36.9495 22.5395 36.6412 23.1562 36.0686L37.4278 21.841C39.7624 19.5065 40.9957 16.4231 40.9957 13.1635C41.0838 10.0361 39.8064 6.95275 37.4719 4.61819ZM5.58101 21.0922C5.53696 21.0922 5.53696 21.0922 5.58101 21.0922C3.51074 19.0219 2.36549 16.2469 2.36549 13.2957C2.36549 10.3445 3.51074 7.61347 5.58101 5.54321C7.65127 3.47294 10.4263 2.32769 13.3335 2.32769C15.8002 2.32769 18.1347 3.1646 20.0729 4.66224C19.5002 5.19082 12.4966 12.1945 11.3073 13.3838C10.4704 14.2207 10.5584 15.41 11.5275 16.3791C11.8799 16.7314 12.3644 17.0398 12.937 17.26L8.57628 21.6208C8.1358 22.0613 7.82746 22.6779 7.73937 23.2506L5.58101 21.0922ZM36.5469 21.0922L22.2753 35.3638C21.5705 36.0686 20.4693 36.0686 19.7645 35.3638C19.4562 35.0114 19.28 34.5709 19.28 34.0864C19.28 33.6019 19.4562 33.1614 19.8086 32.8531L26.8563 25.8054C27.1206 25.5411 27.1206 25.1446 26.8563 24.8803C26.592 24.6161 26.1955 24.6161 25.9313 24.8803L18.8836 31.928C18.1788 32.6328 17.0776 32.6328 16.3728 31.928C16.0204 31.5757 15.8442 31.1352 15.8442 30.6947C15.8442 30.2102 16.0204 29.7697 16.3728 29.4614L23.4205 22.4136C23.6848 22.1494 23.6848 21.7529 23.4205 21.4886C23.1562 21.2243 22.7598 21.2243 22.4955 21.4886L15.4478 28.5363C15.0954 28.8887 14.6549 29.0649 14.2144 29.0649C13.7299 29.0649 13.2894 28.8887 12.9811 28.5363C12.2763 27.8316 12.2763 26.7304 12.9811 26.0256L20.0288 18.9779C20.2931 18.7136 20.2931 18.3172 20.0288 18.0529C19.7645 17.7886 19.3681 17.7886 19.1038 18.0529L12.0561 25.1006C11.3513 25.8054 10.2501 25.8054 9.54534 25.1006H9.58939L9.54534 25.0565C8.88462 24.3518 8.88462 23.2946 9.58939 22.5898L14.4347 17.6124C15.5799 17.6564 16.8133 17.3041 17.8704 16.2469L21.2181 12.8992C22.5395 14.0885 23.905 14.7933 25.2265 14.9695C26.8563 15.1897 28.3539 14.6171 29.6313 13.3838C29.8956 13.1195 29.8956 12.7231 29.6313 12.4588C29.367 12.1945 28.9706 12.1945 28.7063 12.4588C27.7372 13.4278 26.636 13.8683 25.4027 13.6921C24.2134 13.5159 22.8919 12.7671 21.6586 11.5338C21.3943 11.2695 20.9538 11.2695 20.7336 11.5338L16.9454 15.3219C16.1085 16.1588 15.1835 16.3791 14.3025 16.291C14.2585 16.291 14.2144 16.291 14.1263 16.291C13.4216 16.2029 12.8049 15.8505 12.4085 15.454C12.1442 15.1457 11.8799 14.7052 12.2323 14.3528C13.4656 13.1195 20.9979 5.58725 20.9979 5.58725C23.0681 3.51699 25.8432 2.37174 28.7503 2.37174C31.7016 2.37174 34.4325 3.51699 36.5028 5.58725C38.5731 7.65752 39.7183 10.4326 39.7183 13.3397C39.7624 16.2469 38.6171 19.0219 36.5469 21.0922Z"
+                                                      fill="#101010"/>
+                                                <path d="M5.58101 21.0922C5.53696 21.0922 5.53696 21.0922 5.58101 21.0922ZM5.58101 21.0922C3.51074 19.0219 2.36549 16.2469 2.36549 13.2957C2.36549 10.3445 3.51074 7.61347 5.58101 5.54321C7.65127 3.47294 10.4263 2.32769 13.3335 2.32769C15.8002 2.32769 18.1347 3.1646 20.0729 4.66224C19.5002 5.19082 12.4966 12.1945 11.3073 13.3838C10.4704 14.2207 10.5584 15.41 11.5275 16.3791C11.8799 16.7314 12.3644 17.0398 12.937 17.26L8.57628 21.6208C8.1358 22.0613 7.82746 22.6779 7.73937 23.2506L5.58101 21.0922ZM37.4719 4.61819C35.1373 2.32769 32.0539 1.05029 28.7944 1.05029C25.9313 1.05029 23.2443 2.01935 21.0419 3.78128C18.8395 2.01935 16.1526 1.05029 13.2894 1.05029C10.0299 1.05029 6.9465 2.32769 4.61195 4.61819C2.2774 6.95275 1 10.0361 1 13.2957C1 16.5552 2.2774 19.6386 4.5679 21.9732L8.48819 25.8935L8.53223 25.9375C9.14891 26.5542 9.94178 26.8185 10.7346 26.8185C10.8668 26.8185 10.9989 26.8185 11.087 26.7744C10.9989 27.6994 11.2632 28.6244 11.968 29.3292C12.5406 29.9018 13.3335 30.2102 14.1263 30.2102C14.2585 30.2102 14.3906 30.2102 14.4787 30.1661C14.4787 30.2983 14.4347 30.4304 14.4347 30.5185C14.4347 31.3554 14.743 32.1042 15.3597 32.6769C15.9764 33.2935 16.7692 33.5578 17.5181 33.5578C17.6502 33.5578 17.7823 33.5578 17.8704 33.5138C17.8704 33.6459 17.8264 33.7781 17.8264 33.8662C17.8264 34.7031 18.1347 35.4519 18.7514 36.0686C19.3681 36.6852 20.1609 36.9495 20.9538 36.9495C21.7467 36.9495 22.5395 36.6412 23.1562 36.0686L37.4278 21.841C39.7624 19.5065 40.9957 16.4231 40.9957 13.1635C41.0838 10.0361 39.8064 6.95275 37.4719 4.61819ZM36.5469 21.0922L22.2753 35.3638C21.5705 36.0686 20.4693 36.0686 19.7645 35.3638C19.4562 35.0114 19.28 34.5709 19.28 34.0864C19.28 33.6019 19.4562 33.1614 19.8086 32.8531L26.8563 25.8054C27.1206 25.5411 27.1206 25.1446 26.8563 24.8803C26.592 24.6161 26.1955 24.6161 25.9313 24.8803L18.8835 31.928C18.1788 32.6328 17.0776 32.6328 16.3728 31.928C16.0204 31.5757 15.8442 31.1352 15.8442 30.6947C15.8442 30.2102 16.0204 29.7697 16.3728 29.4614L23.4205 22.4136C23.6848 22.1494 23.6848 21.7529 23.4205 21.4886C23.1562 21.2243 22.7598 21.2243 22.4955 21.4886L15.4478 28.5363C15.0954 28.8887 14.6549 29.0649 14.2144 29.0649C13.7299 29.0649 13.2894 28.8887 12.9811 28.5363C12.2763 27.8316 12.2763 26.7304 12.9811 26.0256L20.0288 18.9779C20.2931 18.7136 20.2931 18.3172 20.0288 18.0529C19.7645 17.7886 19.3681 17.7886 19.1038 18.0529L12.0561 25.1006C11.3513 25.8054 10.2501 25.8054 9.54534 25.1006H9.58939L9.54534 25.0565C8.88462 24.3518 8.88462 23.2946 9.58939 22.5898L14.4347 17.6124C15.5799 17.6564 16.8133 17.3041 17.8704 16.2469L21.2181 12.8992C22.5395 14.0885 23.905 14.7933 25.2265 14.9695C26.8563 15.1897 28.3539 14.6171 29.6313 13.3838C29.8956 13.1195 29.8956 12.7231 29.6313 12.4588C29.367 12.1945 28.9706 12.1945 28.7063 12.4588C27.7372 13.4278 26.636 13.8683 25.4027 13.6921C24.2134 13.5159 22.8919 12.7671 21.6586 11.5338C21.3943 11.2695 20.9538 11.2695 20.7336 11.5338L16.9454 15.3219C16.1085 16.1588 15.1835 16.3791 14.3025 16.291C14.2585 16.291 14.2144 16.291 14.1263 16.291C13.4216 16.2029 12.8049 15.8505 12.4085 15.454C12.1442 15.1457 11.8799 14.7052 12.2323 14.3528C13.4656 13.1195 20.9979 5.58725 20.9979 5.58725C23.0681 3.51699 25.8432 2.37174 28.7503 2.37174C31.7016 2.37174 34.4325 3.51699 36.5028 5.58725C38.5731 7.65752 39.7183 10.4326 39.7183 13.3397C39.7624 16.2469 38.6171 19.0219 36.5469 21.0922Z"
+                                                      stroke="#101010"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold h4 mb-3">Collaboration</h5>
+                                            <p class="small display-6">
+                                                We build partnerships locally and internationally to exchange
+                                                expertise and enhance our ability to achieve desired strategic
+                                                goals.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 5 -->
+                                <div class="col-lg-6 col-xxl-3 o_animate o_anim_bounce_in"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.7s; --wanim-intensity: 65;">
+                                    <div class="value-card value-card-light p-3 rounded-4 h-100 d-flex flex-column gap-3 gap-lg-4 justify-content-between">
+                                        <div class="icon mb-3 icon-bg-dark p-3">
+                                            <svg width="40" height="30" viewBox="0 0 40 30" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M24.9527 5.32939C24.9527 3.32774 23.747 1.5203 21.8953 0.753876C20.0457 -0.0104935 17.9173 0.411821 16.5005 1.82862C15.0837 3.24331 14.6615 5.37377 15.4279 7.22342C16.1923 9.07518 17.9996 10.2808 20.0013 10.2808C22.7335 10.2745 24.9463 8.06163 24.9527 5.32939ZM17.2123 5.32939C17.2123 4.20189 17.8921 3.18412 18.9331 2.75342C19.9762 2.32057 21.1754 2.55916 21.9736 3.3573C22.7718 4.15546 23.0103 5.35474 22.5775 6.3957C22.1467 7.43877 21.129 8.11865 20.0015 8.11865C18.4643 8.11232 17.2186 6.86656 17.2123 5.32939Z"
+                                                      fill="white"/>
+                                                <path d="M31.3954 13.7841C33.4033 13.801 35.2213 12.6059 36.0004 10.7563C36.7817 8.90871 36.3678 6.77192 34.9553 5.34658C33.5427 3.92136 31.4101 3.49061 29.5541 4.25287C27.7003 5.01724 26.4883 6.82673 26.4883 8.83265C26.4883 11.5501 28.6779 13.7609 31.3954 13.7841ZM31.3954 6.04366C32.5292 6.02677 33.5575 6.69398 34.003 7.73494C34.4485 8.7759 34.2205 9.9815 33.4266 10.7881C32.6326 11.5947 31.4291 11.8417 30.3819 11.4131C29.3346 10.9844 28.6505 9.96459 28.6505 8.83287C28.6568 7.31051 29.8751 6.07323 31.3954 6.04366Z"
+                                                      fill="white"/>
+                                                <path d="M13.5149 8.83271C13.5149 6.82895 12.3093 5.02362 10.4575 4.2572C8.60789 3.49072 6.47954 3.91514 5.06274 5.33194C3.64595 6.74663 3.22369 8.87709 3.99011 10.7267C4.75659 12.5764 6.56186 13.7841 8.56351 13.7841C11.2979 13.7841 13.5149 11.5671 13.5149 8.83271ZM5.77447 8.83271C5.77447 7.70521 6.45435 6.68744 7.49742 6.25463C8.53838 5.82389 9.73766 6.06249 10.5358 6.86063C11.334 7.65878 11.5726 8.85806 11.1397 9.89902C10.709 10.9421 9.69123 11.622 8.56373 11.622C7.04348 11.5924 5.82306 10.353 5.81884 8.83271H5.77447Z"
+                                                      fill="white"/>
+                                                <path d="M31.2337 15.4921C29.9436 15.5174 28.6767 15.8426 27.5366 16.4422C27.1375 15.7074 26.6307 15.0381 26.0332 14.4532C24.1287 12.5677 21.4471 11.6872 18.7949 12.0799C16.143 12.4706 13.8309 14.0879 12.5512 16.4422C11.2822 15.7919 9.86969 15.4646 8.44441 15.4921C6.15978 15.5765 3.99976 16.5478 2.42232 18.2032C0.845037 19.8564 -0.0227359 22.0608 0.000453051 24.3452V28.4858C0.000453051 29.0834 0.483977 29.5669 1.08152 29.5669C1.67907 29.5669 2.16259 29.0834 2.16259 28.4858V24.3452C2.11191 20.7705 4.91596 17.8059 8.4863 17.654C9.62018 17.6265 10.7392 17.9031 11.7295 18.4542C11.5162 19.2313 11.4086 20.0357 11.4064 20.8423V26.6595C11.4064 28.2643 12.7071 29.567 14.3139 29.567C15.9208 29.567 17.2214 28.2642 17.2214 26.6595V24.0962C17.213 21.7799 16.2649 19.5629 14.5947 17.9563L14.2928 17.6755C15.2092 15.8385 16.9554 14.559 18.9824 14.2359C21.0094 13.915 23.068 14.5906 24.5082 16.0539C25.015 16.5416 25.4351 17.1117 25.7519 17.7409C23.8621 19.4385 22.7853 21.8604 22.7895 24.4003V26.7144C22.7895 28.3192 24.0923 29.6219 25.697 29.6219C27.3038 29.6219 28.6066 28.3191 28.6066 26.7123V20.5935C28.6129 19.865 28.5221 19.1366 28.3363 18.4314C29.2337 17.9225 30.2429 17.6438 31.2755 17.6206C33.0068 17.5931 34.677 18.2603 35.9143 19.4702C37.1495 20.678 37.8442 22.3355 37.8379 24.0647V28.4862C37.8379 29.0837 38.3214 29.5672 38.9189 29.5672C39.5165 29.5672 40 29.0837 40 28.4862V24.0964C40 21.7823 39.0731 19.5652 37.424 17.9392C35.7771 16.3134 33.5474 15.416 31.2333 15.4477L31.2337 15.4921ZM15.0177 24.1406V26.7018C15.0177 27.1136 14.6841 27.4472 14.2702 27.4472C13.8585 27.4472 13.5249 27.1135 13.5249 26.7018V20.0316C14.4941 21.1655 15.0346 22.6055 15.0494 24.0962L15.0177 24.1406ZM26.4873 26.6596C26.4873 27.0713 26.1537 27.4049 25.7419 27.4049C25.3302 27.4049 24.9945 27.0713 24.9945 26.6596V24.3455C24.9924 22.8083 25.5118 21.3134 26.4662 20.1078V20.5934L26.4873 26.6596Z"
+                                                      fill="white"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold h4 mb-3">Social Responsibility</h5>
+                                            <p class="txt-dark small display-6">
+                                                We are committed to executing humanitarian projects with the highest
+                                                efficiency to
+                                                support sustainable growth in communities most in need.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+
+                    <section class="text-center  ready-section pt80 pb80  ">
+                        <div class="container  p-xl-5">
+                            <div class="d-flex flex-column align-items-center">
+
+
+                                <h2 class="ready-title display-2 mb-lg-4 txt-dark o_animable o_animate o_anim_fade_in"
+                                    style="max-width:880px; --wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                    Ready to Start? Collaborate
+                                    with us now.
+                                </h2>
+                                <p class="ready-subtitle h4 o_animable o_animate o_anim_fade_in"
+                                   style="max-width:650px; --wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    Whether you're looking for consultative or humanitarian
+                                    logistics solutions, we provide the capabilities and
+                                    expertise you need to succeed.
+                                </p>
+
+                            </div>
+                            <button class="btn btn-primary px-4 py-2 mt-4 o_animable o_animate o_anim_zoom_in"
+                                    style="--wanim-duration: 1s; --wanim-delay: 0.4s; --wanim-intensity: 80;">
+                                Contact Us
+                                <span class="ms-3">
+                                    <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                              fill="#FEF3F2"/>
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
+                    </section>
+
+
+                </div>
+            </t>
+        </template>
+
+        <record id="aboutus_page" model="theme.website.page">
+            <field name="view_id" ref="aboutus_template"/>
+            <field name="is_published" eval="True"/>
+            <field name="url">/aboutus</field>
+        </record>
+        <!-- Case 1: Create a new navbar menu -->
+  
+    </data>
+</odoo>

@@ -1,0 +1,841 @@
+<odoo>
+  <record id="website_page" model="website.page">
+    <field name="name">Building Contracting</field>
+    <field name="is_published">True</field>
+    <field name="url">/building-contracting</field>
+    <field name="type">qweb</field>
+    <field name="key">theme_tawridat.building_contracting</field>
+    <field name="arch" type="xml">
+      <t
+        name="Building Contracting Page"
+        priority="30"
+        t-name="theme_tawridat.building_contracting"
+      >
+        <t t-call="website.layout">
+          <div id="wrap" class="oe_structure">
+            <div class="oe_structure" />
+            <div class="oe_structure" />
+            <section
+              class="hiro_section_trade_top py-5"
+              style="
+                background-image: url('/theme_tawridat/static/src/img/about_us/background-abou-us.webp');
+                background-position: center;
+                background-size: cover;
+              "
+            >
+              <div class="container py-2 py-md-4">
+                <div class="row align-items-center">
+                  <div class="col-lg-7">
+                    <p
+                      class="widget text-center m-auto fs-3 size-16 m-md-0 text-md-start mb-2 mb-md-4"
+                    >
+                      Building and Contracting Solutions
+                    </p>
+                    <h3
+                      style="max-width: 531px"
+                      class="text-secondary display-1 text-center text-md-start mb-4 display-1 fw-bold"
+                    >
+                      Build your vision with Tawridat
+                    </h3>
+                    <p
+                      style="max-width: 540px"
+                      class="text-secondary text-center text-md-start mb-2 mb-md-4 w-4"
+                    >
+                      At Tawridat... we offer a comprehensive range of
+                      construction and contracting solutions. Experts in the
+                      construction field develop our solutions to suit your next
+                      project and meet all its needs.
+                    </p>
+                    <div class="row flex-column flex-lg-row mx-auto m-lg-0">
+                      <a
+                        href="/contactus"
+                        class="btn col btn-secondary mt-0 text-white mb-3 mb-lg-0 me-md-4"
+                      >
+                        Get a Free Consultation
+                      </a>
+                      <a
+                        class="btn col btn-primary mt-0 text-white mb-3 mb-lg-0 me-lg-4"
+                        href="#OurServices"
+                      >
+                        Discover our solutions
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-lg-5">
+                    <img
+                      style="object-fit: contain"
+                      src="/theme_tawridat/static/src/img/Building_Contracting/dimension 1.webp"
+                      alt="mirror_world"
+                      loading="lazy"
+                      class="w-100 h-100"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section class="my-md-4 my-3">
+              <div class="container">
+                <p class="widget fs-3 size-16 m-auto w-4 mb-4">
+                  Our Constructionand Building Solutions
+                </p>
+                <div class="row">
+                  <p
+                    class="text-secondary m-auto mb-lg-5 text-center fs-2"
+                    style="max-width: 1104px; font-weight: 500"
+                  >
+                    Tawridat... A leading provider of exceptional Construction
+                    and Building Solutions. We have years of experience, a
+                    commitment to quality, and a customer-centric approach to
+                    every project. Whether you're developing commercial
+                    properties, industrial facilities, or institutional spaces,
+                    we have the resources and skills to turn your vision into
+                    reality.
+                  </p>
+                  <img
+                    class="d-none pt-3 mt-lg-0 w-100 d-sm-block mb-5"
+                    src="/theme_tawridat/static/src/img/Building_Contracting/Frame.webp"
+                    alt="image_hero_section"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <img
+                class="d-block w-100 pt-3 d-sm-none mb-5"
+                src="/theme_tawridat/static/src/img/Building_Contracting/mobile.webp"
+                alt="image_hero_section"
+                loading="lazy"
+              />
+            </section>
+            <div class="oe_structure" />
+            <section
+              id="general-contracting-section"
+              class="general-contracting py-3 py-lg-5"
+            >
+              <div class="container pb-lg-4">
+                <div class="row">
+                  <div
+                    class="col-lg-7 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                  >
+                    <p
+                      class="widget size-16 mb-3 mt-4 mt-md-3 mt-lg-0 fs-3 fw-bold"
+                    >
+                      General Contracting
+                    </p>
+                    <h3
+                      style="max-width: 800px"
+                      class="text-secondary fs-2 mb-3 fw-bold"
+                    >
+                      Comprehensive and integrated management of your project
+                      from start to finish
+                    </h3>
+                    <p class="text-secondary w-4 mb-3">
+                      We offer comprehensive implementation and project
+                      management solutions... from planning to final delivery.
+                    </p>
+                    <!-- boxes -->
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Complete project management: permits, scheduling,
+                        budgeting, and quality control.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Effective, cost-effective solutions: An extensive
+                        network of suppliers to ensure the best prices.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Collaborative approach: We work with you to ensure your
+                        vision and goals are achieved.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-lg-5 order-1 order-lg-2">
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/Group 4.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      class="w-100"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section
+              class="innovative-pure-Water-solutions"
+              style="background-color: #f6f6f6"
+            >
+              <img
+                src="/theme_tawridat/static/src/img/Building_Contracting/image.webp"
+                alt="Innovative-Pure-Water"
+                loading="lazy"
+                class="w-100 d-block d-sm-none"
+              />
+              <div class=" " style="overflow: hidden">
+                <div class="row">
+                  <div
+                    class="col-lg-8 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                  >
+                    <div class="container pe-lg-5 container-s">
+                      <p
+                        class="widget size-16 mb-3 mt-4 mt-md-3 mt-lg-0 fs-3 fw-bold"
+                      >
+                        Design and Build
+                      </p>
+                      <h3
+                        style="
+                          font-size: 32px !important;
+                          color: #3c3969 !important;
+                          font-weight: 700 !important;
+                        "
+                        class="text-secondary fs-2 mb-3 fw-bold"
+                      >
+                        Integrated solutions <br class="d-block d-md-none" />
+                        to accelerate your<br class="d-block d-md-none" />
+                        project<br class="d-block d-md-none" />
+                        implementation<br class="d-block d-md-none" />
+                        efficiently and
+                        <br class="d-block d-md-none" />effectively
+                      </h3>
+                      <p class="text-secondary w-4 mb-4">
+                        “design-build under one roof approach”,<br
+                          class="d-block d-md-none"
+                        />
+                        which reduces communication gaps, speeds<br
+                          class="d-block d-md-none"
+                        />
+                        up the project implementation, and ensures a
+                        <br class="d-block d-md-none" />distinguished and
+                        professional result.
+                      </p>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          one communication point: A dedicated project manager
+                          manages all details.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Early cost estimates: To reduce financial surprises
+                          during implementation.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Faster delivery: Overlapping the design and
+                          construction phases to accelerate completion without
+                          compromising quality.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none order-1 order-lg-2 d-sm-block">
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/image.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      class="w-100 d-none d-md-block"
+                      style="height: 100vh"
+                    />
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/image.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      class="w-100 d-block d-md-none"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="oe_structure" />
+            <section
+              class="innovative-pure-Water-solutions"
+              style="background-color: #f6f6f6; overflow: hidden"
+            >
+              <img
+                src="/theme_tawridat/static/src/img/Building_Contracting/imageEng.webp"
+                alt="Innovative-Pure-Water"
+                loading="lazy"
+                class="w-100 d-block d-sm-none"
+              />
+              <div class=" ">
+                <div class="row">
+                  <div
+                    class="col-lg-8 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                  >
+                    <div class="container pe-lg-5 container-s">
+                      <p
+                        class="widget size-16 mb-3 mt-3 mt-md-3 mt-lg-0 fs-3 fw-bold"
+                      >
+                        Construction Management
+                      </p>
+                      <h3
+                        class="text-secondary min-titele fs-2 mb-3 fw-bold"
+                        style="
+                          max-width: 820px;
+                          font-weight: 700 !important;
+                          color: #3c3969;
+                        "
+                      >
+                        Accurate supervision <br class="d-block d-md-none" />
+                        to ensure the optimal
+                        <br class="d-block d-md-none" />success of your<br
+                          class="d-block d-md-none"
+                        />
+                        project
+                      </h3>
+                      <p
+                        style="max-width: 820px"
+                        class="text-secondary w-4 mb-4"
+                      >
+                        Tawridat, your trusted advisor for handling
+                        construction, ensuring smooth execution that meets
+                        schedule, quality, and cost standards aspects.
+                      </p>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Risk Mitigation: Detecting and monitoring potential
+                          problems and working to prevent and resolve them
+                          proactively.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Quality Assurance: Implementing strict quality control
+                          procedures.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Transparency: Regular updates and financial reports to
+                          ensure clarity and transparency at every stage.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 d-none order-1 order-lg-2 d-sm-block">
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/imageEng.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      style="height: 100vh"
+                      class="w-100 d-none d-md-block"
+                    />
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/imageEng.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      style="height: 360px !important"
+                      class="w-100 d-block d-md-none"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- new section -->
+            <div class="oe_structure" />
+            <section class="Pre-construction-services py-5">
+              <div class="container py-lg-5">
+                <p class="widget size-16 mb-3 fs-3">
+                  Pre-Construction Services
+                </p>
+                <div class="row">
+                  <p
+                    class="fs-2 mb-3 fw-bold text-white"
+                    style="
+                      font-size: 32px !important ;
+                      font-weight: 700 !important;
+                    "
+                  >
+                    Tawridat planning = <br class="d-block d-md-none" />
+                    the key to success <br class="d-block d-md-none" />for your
+                    project
+                  </p>
+                  <p style="max-width: 925px" class="mb-4 text-white w-2">
+                    Accurate planning, cost estimating, and<br
+                      class="d-block d-md-none"
+                    />
+                    value engineering services to ensure<br
+                      class="d-block d-md-none"
+                    />
+                    optimal design and reduce costs and risks<br
+                      class="d-block d-md-none"
+                    />
+                    prior to construction.
+                  </p>
+                  <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                    <img
+                      style="width: 24px; height: 24px"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                      alt="Vector"
+                    />
+                    <p class="text-white size-16 my-0 py-0 fw-bolder fs-3">
+                      Feasibility Study: Evaluating the project's challenges and
+                      opportunities.
+                    </p>
+                  </div>
+                  <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                    <img
+                      style="width: 24px; height: 24px"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                      alt="Vector"
+                    />
+                    <p class="text-white size-16 my-0 py-0 fw-bolder fs-3">
+                      Detailed Cost Estimate: A clear understanding of budget
+                      requirements.
+                    </p>
+                  </div>
+                  <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                    <img
+                      style="width: 24px; height: 24px"
+                      src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                      alt="Vector"
+                    />
+                    <p class="text-white size-16 my-0 py-0 fw-bolder fs-3">
+                      Value Engineering: Exploring alternative design and
+                      construction solutions to maximize budget utilization.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- new section -->
+            <div class="oe_structure" />
+            <section class="general-contracting py-2 py-lg-5">
+              <div class="container py-3">
+                <div class="row align-items-center">
+                  <div
+                    class="col-lg-8 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                  >
+                    <p
+                      class="widget size-16 mb-3 mt-4 mt-md-3 mt-lg-0 fs-3 fw-bold"
+                    >
+                      Sustainable Construction
+                    </p>
+                    <h3
+                      style="
+                        max-width: 800px;
+                        font-size: 32px !important;
+                        font-weight: 700 !important;
+                        line-height: 40px;
+                      "
+                      class="text-secondary fs-2 mb-3 fw-bold"
+                    >
+                      Building an <br class="d-block d-lg-none" />
+                      Environmentally <br class="d-block d-lg-none" />Friendly
+                      Future
+                    </h3>
+                    <p class="text-secondary w-4 mb-3">
+                      Using environmentally friendly building techniques and
+                      materials to reduce harmful environmental impacts and<br
+                        class=" "
+                      />
+                      create a healthier environment.
+                    </p>
+                    <!-- boxes -->
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Sustainable building materials: Using green building
+                        materials to protect the environment.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Energy-efficient design techniques: To reduce energy
+                        consumption and carbon emissions.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                        style=""
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Recycling: Using resources from recycled materials to
+                        reduce environmental pollution.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 order-1 order-lg-2">
+                    <img
+                      src="/theme_tawridat/static/src/img/Building_Contracting/bootom_section_image.webp"
+                      alt="Innovative-Pure-Water"
+                      loading="lazy"
+                      class="w-100"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- new section -->
+            <div class="oe_structure" />
+            <section class="healthcare" style="background-color: #f6f6f6">
+              <!-- start mobile image -->
+              <div
+                class="d-block d-sm-none mb-lg-0 responsImgae"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  background-size: cover;
+                  background-position: center;
+                  background-image: url('/theme_tawridat/static/src/img/Building_Contracting/engeiner_botoom.webp');
+                "
+              ></div>
+              <div class=" " style="overflow: hidden">
+                <div class="row align-items-center gap-lg-5">
+                  <div class="col-lg-4">
+                    <div
+                      class="d-none mb-3 mb-lg-0 d-sm-block mb-2 mb-lg-0 responsImgae"
+                      style="
+                        width: 100%;
+                        height: 100vh;
+                        background-size: cover;
+                        background-position: center;
+                        background-image: url('/theme_tawridat/static/src/img/Building_Contracting/engeiner_botoom.webp');
+                      "
+                    ></div>
+                  </div>
+                  <div
+                    class="col-lg-7 d-flex justify-content-center flex-column"
+                  >
+                    <div class="container container-e">
+                      <p class="widget size-16 mt-md-3 mb-2 mb-md-4 fs-3">
+                        Specialized services
+                      </p>
+                      <p
+                        style="
+                          max-width: 700 !important;
+                          font-weight: 700 !important;
+                          color: #3c3969;
+                        "
+                        class="fs-2 mb-2 fw-bold text-secondary"
+                      >
+                        Specialised skills to ensure accurate execution of
+                        <br class="" />
+                        every detail
+                      </p>
+                      <p class="text-secondary w-2 mb-2">
+                        Specialized skills to accurately implement all the
+                        details of your project. <br class="" />
+                        The professional technicians team provides specialized
+                        services covering all aspects of the construction
+                        process.
+                      </p>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                        />
+                        <p
+                          style="font-weight: 500; max-width: 780px"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Concrete: Pouring concrete to form structural elements
+                          such as foundations, columns, beams, slabs, and
+                          ceilings.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                        />
+                        <p
+                          style="font-weight: 500; max-width: 780px"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Steel erection: Preparing and installing metal
+                          structures or steel reinforcement within a
+                          construction project.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                        />
+                        <p
+                          style="font-weight: 500; max-width: 780px"
+                          class="text-secondary size-16 fs-3 ms-2 my-0"
+                        >
+                          Site preparation and demolition: These include
+                          excavation and levelling, removing existing
+                          structures, and preparing for the commencement of new
+                          projects.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- new section -->
+            <div class="oe_structure" />
+            <section
+              class="tawridat-everywhere pt-5"
+              style="background-color: #f6f6f6"
+            >
+              <div class="container py-3 py-lg-5">
+                <div class="row">
+                  <div class="min-title mb-2 text-center">
+                    <p class="widget size-16 m-auto fs-3 mb-3 f">
+                      Tawridat Everywhere
+                    </p>
+                    <p
+                      style="
+                        font-size: 40px !important;
+                        font-weight: 700 !important;
+                      "
+                      class="fs-1 mb-2 mb-md-3 fw-bold text-secondary"
+                    >
+                      Your Ideal Partner <br class="d-block d-md-none" />
+                      for Building and<br class="d-block d-md-none" />
+                      Contracting
+                    </p>
+                    <p
+                      style="max-width: 1092px"
+                      class="text-secondary m-auto mb-3 w-4"
+                    >
+                      We have years of experience and
+                      <br class="d-block d-md-none" />commitment to quality, we
+                      bring years of <br class="d-block d-md-none" />experience,
+                      a commitment to quality, and a
+                      <br class="d-block d-md-none" />client-centric approach to
+                      every project.<br class="d-block d-md-none" />
+                      Whether you're developing commercial<br
+                        class="d-block d-md-none"
+                      />
+                      properties, industrial facilities, or institutional<br
+                        class="d-block d-md-none"
+                      />
+                      spaces, we have the resources and skills to<br
+                        class="d-block d-md-none"
+                      />
+                      turn your vision into reality.
+                    </p>
+                  </div>
+                  <div class="col-md-6 col-lg-3 mb-3">
+                    <div
+                      class="box h-100 rounded-4"
+                      style="padding: 24px; background-color: #615f80"
+                    >
+                      <h3
+                        style="
+                          color: #8ef0e2;
+                          height: 64px;
+                          font-size: 24px !important;
+                        "
+                        class="text-start fs-3 fw-bold"
+                      >
+                        Transparent and clear communication
+                      </h3>
+                      <p
+                        style="height: 144px"
+                        class="text-white mb-2 w-4 position-relative"
+                      >
+                        Our relationship with our clients is based on
+                        transparency, as we provide continuous updates to ensure
+                        that work runs smoothly.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3 mb-3">
+                    <div
+                      class="box h-100 rounded-4"
+                      style="padding: 24px; background-color: #615f80"
+                    >
+                      <h3
+                        style="
+                          color: #8ef0e2;
+                          height: 64px;
+                          font-size: 24px !important;
+                        "
+                        class="text-start fs-3 fw-bold mb-2"
+                      >
+                        Unrivalled quality
+                      </h3>
+                      <p
+                        style="height: 144px"
+                        class="text-white w-4 position-relative"
+                      >
+                        Quality is the foundation of building successful
+                        projects, so we use the finest materials and the best
+                        technologies.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3 mb-3">
+                    <div
+                      class="box h-100 rounded-4"
+                      style="padding: 24px; background-color: #615f80"
+                    >
+                      <h3
+                        style="
+                          color: #8ef0e2;
+                          height: 64px;
+                          font-size: 24px !important;
+                        "
+                        class="text-start fs-3 fw-bold mb-2"
+                      >
+                        Customer-centered approach
+                      </h3>
+                      <p
+                        style="height: 144px"
+                        class="text-white w-4 position-relative"
+                      >
+                        Customer satisfaction is our primary goal, so we adopt a
+                        collaborative approach based on a deep understanding of
+                        your needs while providing solutions that meet all your
+                        requirements.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3 mb-3">
+                    <div
+                      class="box h-100 rounded-4"
+                      style="padding: 24px; background-color: #615f80"
+                    >
+                      <h3
+                        style="
+                          color: #8ef0e2;
+                          height: 64px;
+                          font-size: 24px !important;
+                        "
+                        class="text-start fs-3 fw-bold mb-2"
+                      >
+                        A track record of success
+                      </h3>
+                      <p
+                        style="height: 144px"
+                        class="text-white w-4 position-relative"
+                      >
+                        We have a long and distinguished history of successfully
+                        and efficiently executing projects, adhering to quality,
+                        budget, and schedule. Our projects speak volumes about
+                        our success.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- new section -->
+            <div class="oe_structure" />
+            <t t-call="theme_tawridat.contact_us" />
+          </div>
+        </t>
+      </t>
+    </field>
+  </record>
+</odoo>

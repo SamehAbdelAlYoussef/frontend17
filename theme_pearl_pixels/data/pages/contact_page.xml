@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template name="Contact Us" id="contact_us_page" inherit_id="website.contactus"
+                  active="True">
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <div id="wrap" class="oe_structure main__content-area-contact">
+                    <section class="contact_hero hero pt40 pb40 text-primary">
+                        <div class="container py-lg-5">
+                            <div class="row py-lg-5">
+                                <div class="col-xl-6">
+                                    <div class="content_txt position-xl-relative d-flex flex-column align-items-center align-items-lg-start text-center text-lg-start gap-4">
+                                        <h1 class="text-uppercase">Need your own space</h1>
+                                        <p class="contact_hero-desc">Get in touch with Pearl Pixels! Whether you need
+                                            digital marketing solutions,
+                                            have inquiries, or want to collaborate, we're here to help. Contact us
+                                            today, and let's create impactful digital strategies to help your brand
+                                            succeed!
+                                        </p>
+                                        <div class="form_arrow d-flex gap-3 align-items-center mb-4 mb-xl-0">
+                                            <a href="#form_contact"
+                                               class="arrow_svg  p-2 border border-2 border-primary rounded-circle ">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                     viewBox="0 0 24 24" fill="none">
+                                                    <path d="M10.5847 3.51472L11.2918 4.22183L10.5847 4.92893L11.2918 5.63604L10.5847 6.34315L11.2918 7.05025L10.5847 7.75736L11.2918 8.46447L10.5847 9.17157L11.2918 9.87868L10.5847 10.5858L11.2918 11.2929L10.5847 12L11.2918 12.7071L10.5847 13.4142L11.2918 14.1213L10.5847 14.8284L11.2918 15.5355L10.5847 16.2426L11.2918 16.9497L10.5847 17.6569L6.34209 13.4142L4.92787 14.8284L11.9989 21.8995L19.07 14.8284L17.6558 13.4142L13.4132 17.6569L12.706 16.9497L13.4132 16.2426L12.706 15.5355L13.4132 14.8284L12.706 14.1213L13.4132 13.4142L12.706 12.7071L13.4132 12L12.706 11.2929L13.4132 10.5858L12.706 9.87868L13.4132 9.17157L12.706 8.46447L13.4132 7.75736L12.706 7.05025L13.4132 6.34315L12.706 5.63604L13.4132 4.92893L12.706 4.22183L13.4132 3.51472L11.9989 2.10051L10.5847 3.51472Z"
+                                                          fill="#F1F1F1" />
+                                                </svg>
+                                            </a>
+                                            <small style="max-width: 163px;">
+                                                Fill the form and we will call you back
+                                            </small>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-6">
+                                    <div class="content_img position-xl-absolute end-0 top-0" style="max-width:900px;">
+                                        <img src="/theme_pearl_pixels/static/src/images/y_contact/hero_contact.webp"
+                                             alt="hero"
+                                             class="w-100 h-100 object-fit-coveropacity-50"
+                                             loading="eager"
+                                        />
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                    <t t-call="theme_pearl_pixels.form_contact_us_snippets" />
+                    <t t-call="theme_pearl_pixels.pearlpixels_asked_questions_snippets" />
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="aboutus_menu" model="theme.website.menu">
+            <field name="name">About Us</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <record id="services_menu" model="theme.website.menu">
+            <field name="name">Services</field>
+            <field name="url">#</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+        <record id="trading_solutions_menu" model="theme.website.menu">
+            <field name="name">Trading Solutions</field>
+            <field name="url">/tradesolutions</field>
+            <field name="parent_id" ref="services_menu"/>
+            <field name="sequence" type="int">10</field>
+        </record>
+        <record id="building_contracting_menu" model="theme.website.menu">
+            <field name="name">Building &amp; Contracting</field>
+            <field name="url">/building-contracting</field>
+            <field name="parent_id" ref="services_menu"/>
+            <field name="sequence" type="int">20</field>
+        </record>
+        <record id="digital_solutions_menu" model="theme.website.menu">
+            <field name="name">Digital Solutions</field>
+            <field name="url">/digital-solutions</field>
+            <field name="parent_id" ref="services_menu"/>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <record id="blog_menu" model="theme.website.menu">
+            <field name="name">Blog</field>
+            <field name="url">/blog</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+        <record id="contactus_menu" model="theme.website.menu">
+            <field name="name">Contact Us</field>
+            <field name="url">/contactus</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+    </data>
+</odoo>

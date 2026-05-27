@@ -1,0 +1,62 @@
+<odoo>
+    <template id="website_success_carousel" name="Success Stories Block">
+        <section class="mt-5">
+            <div class="container">
+                <h3 class="fw-bold mb-4">Success Stories</h3>
+                <t t-set="stories" t-value="request.env['success.story'].sudo().search([('active','=',True)])" />
+                <div id="successCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner">
+                        <t t-set="chunk_size" t-value="1" />
+                        <t t-foreach="range(0, len(stories), chunk_size)" t-as="start">
+                            <div t-attf-class="carousel-item {{ 'active' if start == 0 else '' }}">
+                                <div class="bg-100 rounded">
+                                    <t t-foreach="stories[start:start+chunk_size]" t-as="s">
+                                        <!-- TEXT -->
+                                        <div class="story-card d-flex flex-column flex-md-row align-items-center">
+                                            <div class="story-text p-4">
+                                                <h5 class="fw-bold mb-2">
+                                                    <t t-esc="s.name" />
+                                                </h5>
+                                                <p class="mb-3">
+                                                    <t t-esc="s.description" />
+                                                </p>
+                                                <a t-att-href="s.url or '#'" class="d-flex align-items-center text-decoration-none">
+                                                    <i class="fa fa-arrow-right"></i>
+                                                    <span class="ms-2">Read More</span>
+                                                </a>
+                                            </div>
+                                            <!-- IMAGE -->
+                                            <div class="story-image order-first order-md-last">
+                                                <img t-att-src="'data:image/png;base64,%s' % s.image.decode()" class="img-fluid rounded-3" />
+                                            </div>
+                                        </div>
+                                    </t>
+                                </div>
+                            </div>
+                        </t>
+
+                    </div>
+
+                    <!-- DESKTOP arrows -->
+                    <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#successCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#successCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                    <!-- MOBILE arrows (centered below card) -->
+                    <div class="arrow-wrapper d-flex d-md-none">
+                        <button class="carousel-control-prev rounded" type="button" data-bs-target="#successCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" />
+                        </button>
+
+                        <button class="carousel-control-next rounded" type="button" data-bs-target="#successCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

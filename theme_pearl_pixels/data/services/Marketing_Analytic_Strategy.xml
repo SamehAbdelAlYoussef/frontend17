@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Marketing Anaylsis and Strategy Template -->
+
+    <template
+            id="theme_service_view_marketing_analysis_and_strategy"
+            name="Digital Marketing Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h2 class="h4 mb64 text-center">Our Marketing analytics and strategy Services</h2>
+                <h3 class="h4 mb64">Market Research and Analysis</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Competitor Analysis
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Our Competitor Analysis services give you an in-depth view of your competitors' strengths
+                            and weaknesses to help you evaluate competitors' strengths, weaknesses, and strategies,
+                            refine your plan, and identify opportunities to stay competitive in your industry.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <div class="img__has_line_left-z-0 h-100">
+                            <img decoding="async" loading="lazy" class="object-fit-cover h-100 position-relative z-2"
+                                 src="/theme_pearl_pixels/static/src/images/services/marketing_analysis_and_strategy/txt-img-1.webp"
+                                 alt="Customer Segmentation" />
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="mb64 text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Customer Segmentation
+                            </h4>
+                            <p class="m-0 h6 fw-normal leading-[30px]">
+                                Want to reach the right audience and maximizeyour marketing ROI?
+                                <br />
+                                <span class="m-0 px-lg-4 m-0 h6 fw-normal leading-[30px]">
+                                    Our Customer Segmentation services help you analyze your audience in an integrated
+                                    manner and divide them into groups to allow you an effective marketing strategy that
+                                    delivers personalized experiences to boost engagement and conversions
+                                </span>
+                            </p>
+                        </div>
+                        <div class="text-lg-center px-lg-4">
+                            <h4 class="mb16">
+                                Market Trend Analysis
+                            </h4>
+                            <p class="m-0 px-lg-5 h6 fw-normal leading-[30px]">
+                                Looking to boost your production performance?
+                                <br />
+                                Forecast the future and stay ahead of your industry shifts with Our Market Trend
+                                Analysis services, which help you understand market dynamics, predict upcoming changes,
+                                and identify growth opportunities to give your business the competitive edge it needs to
+                                succeed.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white text-secondary pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <h4 class="mb64">Analytics and Reporting</h4>
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72">
+                            <h5 class="mb16">
+                                Website Analytics
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                Wondering how to improve your website traffic?
+                                <br />
+                                You can track user activity, traffic sources, and engagement metrics through our Website
+                                Analytics service to get integrated insights that help you improve your website's
+                                design, content, and conversion rates.
+                            </p>
+                        </div>
+                        <div>
+                            <h5 class="mb16">
+                                Social Media Analytics
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                We track social media engagement, reach, and audience behavior to provide actionable
+                                insights that will help you improve your strategy, increase performance, and boost your
+                                social media presence.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/marketing_analysis_and_strategy/txt-img-2.webp"
+                             alt="Social Media Analytics" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="additional_single_service_section bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="text-center">
+                    <h5 class="mb16 h5 text-white">
+                        Campaign Performance Tracking
+                    </h5>
+                    <p class="leading-[30px] h6 fw-normal pe-1">
+                        Want to take your campaigns to the next level?
+                    </p>
+                    <p class="leading-[30px] h6 fw-normal pe-1 px-lg-5">
+                        Our Campaign Performance Tracking service tracks vital performance data to help you assess
+                        results and drive better outcomes to meet your marketing objectives.
+                    </p>
+                    <p class="leading-[30px] h6 fw-normal pe-1 m-0 px-lg-5">
+                        Our services enable you to adjust strategies, increase engagement, and maximize ROI with
+                        actionable insights to refine future campaigns.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Marketing Anaylsis and Strategy Record -->
+
+    <record
+            id="theme_service_marketing_analytic_strategy"
+            model="theme.website.service"
+    >
+        <field name="name">Marketing Analytic &amp; Strategy</field>
+        <field name="sequence">31</field>
+        <field name="view_id" ref="theme_service_view_marketing_analysis_and_strategy" />
+        <field name="description">
+            <![CDATA[To craft a winning marketing strategy, you need solid research and analysis… We provide comprehensive insights into your audience, market, and objectives to help you make informed decisions that drive results and align with your goals.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[<svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M23.36 18.28V13.71H9.64V18.28H0.5V32H32.5V18.28H23.36ZM9.64 30.47H2.03V19.81H9.64V30.47ZM21.83 30.47H11.17V15.24H21.83V30.47ZM30.98 30.47H23.36V19.81H30.98V30.47Z" fill="#F1F1F1"/>
+          <path d="M29.4499 21.33H24.8799V22.86H27.9299V24.38H24.8799V25.9H27.9299V27.43H24.8799V28.95H29.4499V21.33Z" fill="#F1F1F1"/>
+          <path d="M29.4502 6.08997H26.4102V7.61997H29.4502V6.08997Z" fill="#F1F1F1"/>
+          <path d="M26.4099 0H24.8799V1.52H26.4099V0Z" fill="#F1F1F1"/>
+          <path d="M24.8799 1.52002H23.3599V3.05002H24.8799V1.52002Z" fill="#F1F1F1"/>
+          <path d="M18.7902 22.86H17.2602V16.76H14.2202V18.28H15.7402V22.86H14.2202V24.38H18.7902V22.86Z" fill="#F1F1F1"/>
+          <path d="M17.2602 0H15.7402V3.05H17.2602V0Z" fill="#F1F1F1"/>
+          <path d="M9.64014 4.56995V10.6599H11.1701V12.1899H21.8301V10.6599H23.3601V4.56995H21.8301V6.08995H20.3101V7.61995H18.7901V6.08995H17.2601V4.56995H15.7401V6.08995H14.2201V7.61995H12.6901V6.08995H11.1701V4.56995H9.64014ZM18.7901 9.13995H20.3101V10.6599H18.7901V9.13995ZM15.7401 9.13995H17.2601V10.6599H15.7401V9.13995ZM12.6901 9.13995H14.2201V10.6599H12.6901V9.13995Z" fill="#F1F1F1"/>
+          <path d="M9.64012 1.52002H8.12012V3.05002H9.64012V1.52002Z" fill="#F1F1F1"/>
+          <path d="M8.1201 0H6.6001V1.52H8.1201V0Z" fill="#F1F1F1"/>
+          <path d="M8.1198 27.43H5.0698V25.9H8.1198V21.33H3.5498V22.86H6.5998V24.38H3.5498V28.95H8.1198V27.43Z" fill="#F1F1F1"/>
+          <path d="M6.59981 6.08997H3.5498V7.61997H6.59981V6.08997Z" fill="#F1F1F1"/>
+        </svg>
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <h4 class="display-4 mb8 fw-bold">Market Research and Analysis</h4>
+        <ul>
+          <li>Competitor Analysis</li>
+          <li>Customer Segmentation</li>
+          <li>Market Trend Analysis</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Analytics and Reporting</h4>
+        <ul>
+          <li>Website Analytics</li>
+          <li>Social Media Analytics</li>
+          <li>Campaign Performance Tracking</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/marketing_analytic_strategy.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

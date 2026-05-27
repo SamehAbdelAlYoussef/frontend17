@@ -1,0 +1,1123 @@
+<odoo>
+  <data>
+    <record id="trade_solutions" model="website.page">
+      <field name="name">packing soulation</field>
+      <field name="is_published">True</field>
+      <field name="url">/TradeSolutions</field>
+      <field name="track">False</field>
+      <field name="type">qweb</field>
+      <field name="key">theme_tawridat.trade_solutions</field>
+      <field name="is_homepage">False</field>
+      <field name="arch" type="xml">
+        <t
+          name="Meqyas Privacy Policy"
+          priority="23"
+          t-name="theme_tawridat.trade_solutions"
+        >
+          <t t-call="website.layout">
+            <div id="wrap" class="oe_structure">
+              <div class="oe_structure" />
+              <div class="oe_structure" />
+              <section
+                class="hiro_div_trade_top pt-5 pb-2 py-lg-5"
+                style="
+                  background-image: url('/theme_tawridat/static/src/img/about_us/background-abou-us.webp');
+                  background-position: center;
+                  background-size: cover;
+                "
+              >
+                <div class="container py-2 py-md-4">
+                  <div class="row">
+                    <div class="col-lg-7">
+                      <p
+                        class="widget text-center fs-3 m-auto m-md-0 text-md-start mb-2 mb-md-4"
+                      >
+                        Trade Solutions
+                      </p>
+                      <h3
+                        class="text-secondary text-center text-md-start mb-4 display-1 fw-bold"
+                      >
+                        Business solutions to meet all your needs
+                      </h3>
+                      <p
+                        class="text-secondary text-center text-md-start mb-2 mb-md-4 w-4"
+                      >
+                        Tawridat... We offer a comprehensive range of trade
+                        solutions covering various sectors, from raw materials
+                        to specialized products. Thanks to our extensive network
+                        of reliable suppliers, we guarantee quality, competitive
+                        prices, and fast delivery.
+                      </p>
+                      <div class="row flex-column flex-lg-row mx-auto m-lg-0">
+                        <a
+                          class="btn col btn-secondary mt-0 text-white mb-3 mb-lg-0 me-lg-4"
+                          href="#OurServices"
+                        >
+                          Discover our solutions
+                        </a>
+                        <a
+                          href="/contactus"
+                          class="btn col btn-primary mt-0 text-white mb-3 mb-lg-0 me-md-4"
+                        >
+                          Get a Free Consultation
+                        </a>
+                      </div>
+                    </div>
+                    <div class="col-lg-5">
+                      <img
+                        style="object-fit: contain"
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/mirror_world.webp"
+                        alt="mirror_world"
+                        loading="lazy"
+                        class="w-100 h-100"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="oe_structure" />
+              <section class="container pt-md-4 my-md-5">
+                <p class="widget fs-3 m-auto w-4 mb-4">Trade Solution</p>
+                <div class="row">
+                  <p
+                    class="text-secondary m-auto mb-2 mb-md-5 text-center fs-2"
+                    style="max-width: 920px; font-weight: 500"
+                  >
+                    Tawridat is your golden gateway to global markets. We offer
+                    a comprehensive suite of trade solutions to meet your unique
+                    needs and enable your business to grow and prosper. Our
+                    extensive network includes suppliers, manufacturers, and
+                    partners across continents, ensuring you have access to the
+                    finest products and services worldwide.
+                  </p>
+                  <img
+                    style="height: 271px; object-fit: cover"
+                    class="w-100 d-none rounded-5 d-lg-block mb-5 p-0 m-0"
+                    src="/theme_tawridat/static/src/img/Trade_Solutions/bac.png"
+                    alt="image_hero_div"
+                    loading="lazy"
+                  />
+                  <img
+                    style="height: 271px; object-fit: cover"
+                    class="w-100 d-block rounded-md-5 d-lg-none mb-5 p-0 m-0"
+                    src="/theme_tawridat/static/src/img/Trade_Solutions/mobile.webp"
+                    alt="image_hero_div"
+                    loading="lazy"
+                  />
+                </div>
+              </section>
+
+              <div class="oe_structure" />
+              <section class="container pt-lg-3">
+                <div class="row mb-4 pb-md-5">
+                  <div class="col-lg-5">
+                    <div class="boredr-rigth-responsef h-100">
+                      <div
+                        class="mb-2 w-100 responsImgae"
+                        style="
+                          background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/mobile_first.webp');
+                          width: 100%;
+                          background-position: center;
+                          background-size: cover;
+                          height: 100%;
+                          border-radius: 25px;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                  <div class="col-lg-7">
+                    <p class="widget fs-3 mb-2 mb-lg-5 mt-3 mt-lg-0 w-2">
+                      Renewable Energy
+                    </p>
+                    <p
+                      style="max-width: 620px"
+                      class="fs-2 mb-lg-2 fw-bold text-secondary"
+                    >
+                      We develop innovative solar energy solutions
+                    </p>
+                    <p class="text-secondary w-2 mb-2">
+                      Tawridat provides integrated solar energy solutions by
+                      applying the latest mechanisms to ensure maximum benefit
+                      and sustainability
+                    </p>
+                    <p class="text-secondary mt-3 mt-lg-2 w-2">
+                      Tawridat supports the transition to clean energy sources
+                      that achieve practical environmental sustainability in
+                      communities. Therefore, its investments focus on
+                      developing innovative solar energy solutions, including:
+                    </p>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Inverters developed using the latest technologies: to
+                        facilitate the conversion of electrical current from
+                        solar panels into usable current.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        High-efficiency photovoltaic solar panels: To boost
+                        energy production.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Charge controllers: Regulate the flow of electricity
+                        between the panels and batteries.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Sustainable batteries: Store excess energy for use when
+                        needed.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Additional components: Wires, connectors, and energy
+                        monitoring systems.
+                      </p>
+                    </div>
+                    <div class="d-flex mb-3 mt-2 align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                        alt="checkbox-circle-fill"
+                        loading="lazy"
+                      />
+                      <p
+                        style="font-weight: 500"
+                        class="text-secondary size-16 fs-3 ms-2 my-0"
+                      >
+                        Mounting systems: Secure and reliable mounting solutions
+                        for surfaces and floors.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="oe_structure" />
+              <section
+                class="healthcare"
+                style="background-color: #f6f6f6; overflow: hidden"
+              >
+                <div class=" ">
+                  <div class="row align-items-center">
+                    <div class="col-lg-4 p-0 m-0 mb-md-0">
+                      <div class="container-lg-0">
+                        <div
+                          class="responsImgae d-none d-md-block h-responsef"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/image.webp');
+                            width: 100%;
+                            height: 100vh;
+                            aspect-ratio: 1/1;
+                            width: 100% !important;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                        <div
+                          class="responsImgae d-block d-md-none h-responsef"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/hosptaie_mobile.png');
+                            width: 100%;
+                            height: 100vh;
+                            aspect-ratio: 1/1;
+                            width: 100% !important;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      class="col-lg-8 ps-lg-5 d-flex justify-content-center flex-column"
+                    >
+                      <div class="container container-e">
+                        <p class="widget mt-md-3 mb-2 mb-md-4 fs-3">
+                          Healthcare
+                        </p>
+                        <p
+                          style="max-width: 620px"
+                          class="fs-2 mb-2 fw-bold text-secondary"
+                        >
+                          Equipping your medical facilities with the latest
+                          equipment and technologies
+                        </p>
+                        <p class="text-secondary w-2 mb-2">
+                          Tawridat provides various advanced medical equipment
+                          to ensure the highest levels of healthcare.
+                        </p>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Advanced diagnostic equipment.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Precision surgical equipment for all types of
+                            operations.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Advanced laboratory equipment.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Pharmaceuticals.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            All medical supplies that ensure comprehensive
+                            medical care for patients.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="oe_structure" />
+              <section
+                class="education"
+                style="background-color: #f6f6f6; overflow: hidden"
+              >
+                <div class=" ">
+                  <div class="row align-items-center">
+                    <div class="col-lg-4 h-100 p-0 m-0 mb-md-0">
+                      <div class="container-lg-0">
+                        <div
+                          class="w-100 d-none d-md-block h-responsef responsImgae"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/image(1).webp');
+                            width: 100%;
+                            height: 100vh;
+                            aspect-ratio: 1/1;
+                            width: 100% !important;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                        <div
+                          class="w-100 d-block d-md-none h-responsef responsImgae"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/makt_mobile.png');
+                            width: 100%;
+                            height: 100vh;
+                            aspect-ratio: 1/1;
+                            width: 100% !important;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                      </div>
+                    </div>
+                    <div
+                      class="col-lg-8 d-flex ps-lg-5 justify-content-center flex-column"
+                    >
+                      <div class="container container-e">
+                        <p class="widget mt-2 mt-sm-3 mt-gl-0 mb-4 fs-3">
+                          Education
+                        </p>
+                        <p class="fs-2 mb-2 fw-bold text-secondary">
+                          Investing in Education to create a brighter future
+                        </p>
+                        <p class="text-secondary w-2 mb-3">
+                          Providing school supplies and integrated educational
+                          solutions for educational institutions.
+                        </p>
+                        <p class="text-secondary w-2 mb-2">
+                          We believe that education is the cornerstone for a
+                          sustainable and prosperous future. Therefore, we are
+                          committed to providing:
+                        </p>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Classroom furniture: To increase student comfort and
+                            enhance concentration.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Smart learning tools: To encourage student
+                            participation and develop their collaboration and
+                            creativity.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Books and educational materials: Suitable for all
+                            grade levels.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            School laboratory supplies: To support students'
+                            exploratory talents and enhance their innovation
+                            ability.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Educational programs and e-learning: To provide
+                            interactive educational materials.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Arts and crafts materials: To stimulate students'
+                            creativity and innovation.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- new div -->
+              <div class="oe_structure" />
+              <section class="food-and-beverage-industry">
+                <div class="container py-5">
+                  <p class="widget size-16 mb-3 fs-3 line-clamp-1">
+                    Food and Beverage Industry
+                  </p>
+                  <div class="row">
+                    <p class="fs-2 mb-3 fw-bold text-white">
+                      Luxury food products to <br class="d-block d-md-none" />
+                      meet your commercial <br class="d-block d-md-none" />
+                      needs
+                    </p>
+                    <p style="max-width: 925px" class="mb-4 text-white w-2">
+                      Our global network of suppliers provides you with food
+                      products and supplies to meet your commercial needs
+                      Tawridat helps various businesses and brands access:
+                    </p>
+                    <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                      <img
+                        style="width: 24px; height: 24px"
+                        src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                        alt="Vector"
+                      />
+                      <p class="text-white my-0 size-16 py-0 fw-bolder fs-3">
+                        Specialty food products: Rare ingredients for gourmet
+                        kitchens.
+                      </p>
+                    </div>
+                    <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                      <img
+                        style="width: 24px; height: 24px"
+                        src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                        alt="Vector"
+                      />
+                      <p class="text-white my-0 size-16 py-0 fw-bolder fs-3">
+                        Essential ingredients that restaurants and cafes may
+                        need in bulk.
+                      </p>
+                    </div>
+                    <div class="box-white d-flex mb-3 gap-3 align-items-center">
+                      <img
+                        style="width: 24px; height: 24px"
+                        src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                        alt="Vector"
+                      />
+                      <p class="text-white size-16 my-0 py-0 fw-bolder fs-3">
+                        Beverages: A wide range of international beverages.
+                      </p>
+                    </div>
+                    <div
+                      class="box-white d-flex mb-lg-3 gap-3 align-items-center"
+                    >
+                      <img
+                        style="width: 24px; height: 24px"
+                        src="/theme_tawridat/static/src/img/about_us/Vector.webp"
+                        alt="Vector"
+                      />
+                      <p class="text-white size-16 my-0 py-0 fw-bolder fs-3">
+                        Packaging solutions: Innovative methods that maintain
+                        quality.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- new div -->
+              <div class="oe_structure" />
+              <section class="fashion-and-accessories py-2 py-md-5">
+                <div class="container py-md-4">
+                  <div class="row">
+                    <div class="col-lg-5">
+                      <div class="boredr-rigth-responsef h-100">
+                        <div
+                          class="mb-2 w-100 responsImgae"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/Fashion-and-accessories.webp');
+                            width: 100%;
+                            background-position: center;
+                            background-size: cover;
+                            height: 100%;
+                            border-radius: 25px;
+                          "
+                        ></div>
+                      </div>
+                    </div>
+
+                    <div
+                      class="col-lg-7 d-flex flex-column justify-content-around"
+                    >
+                      <p
+                        class="widget size-16 mt-3 mt-lg-0 mb-3 d-block fs-3 w-4"
+                      >
+                        Fashion and accessories
+                      </p>
+                      <p class="text-secondary fs-2 fw-bold">
+                        Our motto is excellence in clothing and accessories
+                      </p>
+                      <p class="text-secondary w-2">
+                        Modern designs and high-quality materials to suit all
+                        tastesWe offer you a style and designs that reflect your
+                        personality... Our products cover a wide range of
+                        styles, preferences, and occasions:
+                      </p>
+                      <div class="d-flex mb-3 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 ps-2 position-relative fs-3 ms-2 my-0"
+                        >
+                          <span
+                            class="p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center"
+                            >•</span
+                          >
+                          Clothing that suits every occasion.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-2 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 ps-2 position-relative fs-3 ms-2 my-0"
+                        >
+                          <span
+                            class="p-0 d-none d-md-inline fs-2 m-0 fw-bolder d-inline text-center"
+                            >•</span
+                          >
+                          Shoes that suit every taste.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-2 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 ps-2 position-relative fs-3 ms-2 my-0"
+                        >
+                          <span
+                            class="p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center"
+                            >•</span
+                          >
+                          Accessories that add a unique touch to your look.
+                        </p>
+                      </div>
+                      <div class="d-flex mb-2 mt-2 align-items-center">
+                        <img
+                          src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                          alt="checkbox-circle-fill"
+                          loading="lazy"
+                          style=""
+                        />
+                        <p
+                          style="font-weight: 500"
+                          class="text-secondary size-16 ps-2 position-relative fs-3 ms-2 my-0"
+                        >
+                          <span
+                            class="p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center"
+                            >•</span
+                          >
+                          High-quality fabrics and textiles for manufacturers
+                          and lovers of handcrafted design.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- new div -->
+              <div class="oe_structure" />
+              <section
+                class="innovative-pure-Water-solutions my-3 my-lg-0"
+                style="background-color: #f6f6f6; overflow: hidden"
+              >
+                <div class=" ">
+                  <div class="row align-items-center">
+                    <div
+                      class="col-lg-8 my-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                    >
+                      <div class="container pe-lg-5 container-s">
+                        <p
+                          class="widget size-16 mb-3 mt-1 mt-md-3 mt-lg-0 fs-3 fw-bold"
+                        >
+                          Innovative Pure Water Solutions
+                        </p>
+                        <h3
+                          class="text-secondary min-titele fs-2 mb-3 fw-bold"
+                          style="line-height: 40px"
+                        >
+                          Innovative Pure <br class="d-block d-md-none" />
+                          Water Solutions
+                        </h3>
+                        <p class="text-secondary w-4 mb-md-4 mb-3">
+                          Guaranteed Purity and Quality with Water Solutions
+                          from Tawridat
+                        </p>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Filtration Systems: Remove contaminants and
+                            impurities from water.
+                          </p>
+                        </div>
+
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Purification Equipment: Modern purification and
+                            filtration systems to improve water quality.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Sanitation Solutions: Prevent the spread of diseases
+                            resulting from water pollution.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Water Treatment Technologies: These are the most
+                            efficient technologies for making water suitable for
+                            drinking, irrigation, and industrial use.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Water Quality Testing: Evaluate water quality and
+                            identify potential problems.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div
+                      class="col-lg-4 p-0 m-0 order-1 order-lg-2 mb-3 mb-md-0"
+                    >
+                      <div class="w-100 h-100">
+                        <div
+                          class="responsImgae d-none d-lg-block"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/Innovative-Pure-Water-Solutions.webp');
+
+                            height: 100vh;
+                            aspect-ratio: 1/1;
+                            width: 100% !important;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                        <div
+                          class="responsImgae d-block d-lg-none"
+                          style="
+                            background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/image_mobile.png');
+                            height: 100%;
+                            aspect-ratio: 1/1;
+                            background-size: cover;
+                            background-position: center;
+                          "
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- new div -->
+              <div class="oe_structure" />
+              <section
+                class="innovative-pure-Water-solutions"
+                style="background-color: #f6f6f6; overflow: hidden"
+              >
+                <div class=" ">
+                  <div class="row">
+                    <div
+                      class="col-lg-8 my-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center"
+                    >
+                      <div class="container-s container">
+                        <p
+                          class="widget mb-3 size-16 mt-lg-4 mt-md-3 mt-lg-0 mb-3 fs-3 fw-bold"
+                        >
+                          Home &amp; Lifestyle
+                        </p>
+                        <h3 class="text-secondary fs-2 mb-3 fw-bold">
+                          Premium products to enhance your lifestyle and home
+                        </h3>
+                        <p class="text-secondary w-4 mb-4">
+                          We offer a distinctive collection of home products and
+                          accessories that combine elegance and functionality:
+                        </p>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Unique handicrafts: Handcrafted products by the most
+                            skilled artisans worldwide.
+                          </p>
+                        </div>
+
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Home decor: Pottery, sculptures, paintings, and
+                            ceramic accessories.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Homeware: Kitchenware, furnishings, and household
+                            items.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Furniture: Indoor and outdoor, to suit all tastes.
+                          </p>
+                        </div>
+                        <div class="d-flex mb-3 mt-2 align-items-center">
+                          <img
+                            src="/theme_tawridat/static/src/img/Trade_Solutions/checkbox-circle-fill.png"
+                            alt="checkbox-circle-fill"
+                            loading="lazy"
+                            style=""
+                          />
+                          <p
+                            style="font-weight: 500"
+                            class="text-secondary size-16 fs-3 ms-2 my-0"
+                          >
+                            Gifts and souvenirs: Innovative gifts for all
+                            occasions.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="col-lg-4 p-0 m-0 order-1 order-lg-2 mb-3 mb-md-0"
+                    >
+                      <div
+                        class="responsImgae d-none d-lg-block"
+                        style="
+                          background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/Lifestyle.webp');
+                          height: 100vh;
+                          aspect-ratio: 1/1;
+                          width: 100% !important;
+                          background-size: cover;
+                          background-position: center;
+                        "
+                      ></div>
+                      <div
+                        class="responsImgae d-block d-lg-none"
+                        style="
+                          background-image: url('/theme_tawridat/static/src/img/Trade_Solutions/Lifestyle.webp');
+                          height: 100%;
+                          aspect-ratio: 1/1;
+                          background-size: cover;
+                          background-position: center;
+                        "
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- new div -->
+              <div class="oe_structure" />
+              <section class="Wherever-you pt-5">
+                <div class="container">
+                  <div class="row">
+                    <div class="min-title mb-2 text-center">
+                      <p class="widget size-16 m-auto fs-3 mb-3 fw-bolder">
+                        Wherever you go … you will find Tawridat
+                      </p>
+                      <p class="fs-1 mb-2 mb-md-3 fw-bold text-secondary">
+                        Your Ideal Partner in Global Trade
+                      </p>
+                      <p
+                        style="max-width: 1092px"
+                        class="text-secondary m-auto mb-3 w-4"
+                      >
+                        At Tawridat, we leverage our expertise and global
+                        network to offer diverse services and products in
+                        construction, technology, and sustainable solutions. We
+                        strive to provide the best for our customers and
+                        partners worldwide.
+                      </p>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                      <div
+                        class="box h-100 rounded-5"
+                        style="padding: 24px; background-color: #615f80"
+                      >
+                        <h3
+                          style="color: #8ef0e2"
+                          class="text-start fs-3 fw-bold mb-4"
+                        >
+                          Customs Clearance and Compliance
+                        </h3>
+                        <p
+                          class="text-white ms-3 m-0 w-4 position-relative beforeboxwite"
+                        >
+                          We facilitate shipping operations while complying with
+                          international laws.
+                        </p>
+                        <p
+                          class="text-white ms-3 w-4 position-relative beforeboxwite"
+                        >
+                          We ensure that shipments comply with all customs
+                          regulations, ensuring smooth import and export
+                          operations.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                      <div
+                        class="box h-100 rounded-5"
+                        style="padding: 24px; background-color: #615f80"
+                      >
+                        <h3
+                          style="color: #8ef0e2"
+                          class="text-start fs-3 fw-bold mb-4"
+                        >
+                          Procurement and sourcing
+                        </h3>
+                        <p
+                          class="text-white ms-3 m-0 w-4 position-relative beforeboxwite"
+                        >
+                          We provide you with the best products and services
+                          worldwide.
+                        </p>
+                        <p
+                          class="text-white ms-3 w-4 position-relative beforeboxwite"
+                        >
+                          We help you find the ideal products and services with
+                          guaranteed quality and competitive prices.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                      <div
+                        class="box h-100 rounded-5"
+                        style="padding: 24px; background-color: #615f80"
+                      >
+                        <h3
+                          style="color: #8ef0e2"
+                          class="text-start fs-3 fw-bold mb-4"
+                        >
+                          Market Research &amp; Analysis
+                        </h3>
+                        <p
+                          class="text-white ms-3 m-0 w-4 position-relative beforeboxwite"
+                        >
+                          We explore new opportunities and understand global
+                          market trends.
+                        </p>
+                        <p
+                          class="text-white ms-3 w-4 position-relative beforeboxwite"
+                        >
+                          We provide deep insights into emerging markets and
+                          trends to help you make strategic decisions.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-3 mb-lg-0">
+                      <div
+                        class="box h-100 rounded-5"
+                        style="padding: 24px; background-color: #615f80"
+                      >
+                        <h3
+                          style="color: #8ef0e2"
+                          class="text-start fs-3 fw-bold mb-4"
+                        >
+                          Logistics and Transport
+                        </h3>
+                        <p
+                          class="text-white ms-3 m-0 w-4 position-relative beforeboxwite"
+                        >
+                          We transport products safely and efficiently from the
+                          supplier to your door.
+                        </p>
+                        <p
+                          class="text-white ms-3 w-4 position-relative beforeboxwite"
+                        >
+                          We offer integrated logistics solutions to ensure
+                          efficient and timely delivery of goods.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <div class="oe_structure" />
+              <section
+                class="contact-us mx-3 py-5"
+                style="background-color: white"
+              >
+                <div class="container rounded-5 py-5">
+                  <div class="row">
+                    <div class="col-12 text-center">
+                      <p class="widget fs-3 m-auto mb-3">Contact Us</p>
+                      <h3 class="fs-1 text-white fw-bolder mb-3">
+                        Unleash Your Business Potential with Our Sustainable
+                        Solutions!
+                      </h3>
+                      <p class="m-auto text-white w-4 mb-1">
+                        Tawridat... A leading company innovates solutions that
+                        enhance the quality of life for individuals and
+                        contribute to the advancement of societies. We offer a
+                        broad and diverse range of services across various
+                        sectors, including trade, construction, technology, and
+                        sustainable solutions. Our goal is to make a positive
+                        impact by meeting the needs of our clients and partners
+                        with the highest levels of professionalism. Contact us
+                        and book a free consultation in your field of work.
+                      </p>
+                      <a
+                        href="/contactus"
+                        class="btn btn-primary rounded w-4 text-white mt-4"
+                      >
+                        Get a Free Consultation
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </t>
+        </t>
+      </field>
+    </record>
+  </data>
+</odoo>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="menu_home" model="theme.website.menu">
+            <field name="name">Home</field>
+            <field name="url">/</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <record id="menu_about" model="theme.website.menu">
+            <field name="name">About Us</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <record id="menu_companies" model="theme.website.menu">
+            <field name="name">Companies</field>
+            <field name="url">#</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <record id="menu_avrasya" model="theme.website.menu">
+            <field name="name">Avrasya</field>
+            <field name="url">/avrasya</field>
+            <field name="parent_id" ref="menu_companies"/>
+            <field name="sequence" type="int">31</field>
+        </record>
+
+        <record id="menu_tawridat" model="theme.website.menu">
+            <field name="name">Tawridat</field>
+            <field name="url">/tawridat</field>
+            <field name="parent_id" ref="menu_companies"/>
+            <field name="sequence" type="int">32</field>
+        </record>
+
+        <record id="menu_africat" model="theme.website.menu">
+            <field name="name">Africat</field>
+            <field name="url">/africat</field>
+            <field name="parent_id" ref="menu_companies"/>
+            <field name="sequence" type="int">33</field>
+        </record>
+
+        <record id="menu_programs" model="theme.website.menu">
+            <field name="name">Programs</field>
+            <field name="url">/programs</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+        <record id="menu_projects" model="theme.website.menu">
+            <field name="name">Projects</field>
+            <field name="url">/projects</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+
+        <record id="menu_contact" model="theme.website.menu">
+            <field name="name">Contact Us</field>
+            <field name="url">/contactus</field>
+            <field name="sequence" type="int">60</field>
+        </record>
+    </data>
+</odoo>

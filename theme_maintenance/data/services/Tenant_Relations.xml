@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_tenant" name="Tenant Relations Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">Why choose us?</h4>
+                            <h2>Why Choose Taqat’s Tenant Relationship Management Service?</h2>
+                            <h4>Our Extraordinary service maximizes tenants’ satisfaction, and creates a comfortable
+                                environment, free of conflicts and complications.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Swift Solutions</h3>
+                                        <h4>We provide a dedicated communication line to resolve complaints and
+                                            inquiries quickly and ensure tenants' comfort while minimizing disruptions.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Transparent Communication</h3>
+                                        <h4>We coordinate between owners and tenants with complete clarity, and provide
+                                            regular reports and timely updates to build trust between all parties every
+                                            step of the way.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Higher Retention</h3>
+                                        <h4>Through consistent follow-up and proactive support, we improve the tenants'
+                                            experience, boost their loyalty, and reduce the eviction rate.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Managing Diversity</h3>
+                                        <h4>Our teams are trained to handle multicultural relationships and diverse
+                                            needs within residential communities.
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+                    <div class="d-flex flex-column align-items-center mb-5">
+                        <h2 class="mb-2 mb-lg-4">How can you Benefit from This Service?</h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">Taqat’s Tenant Relations Service
+                            guarantees a sustainable living environment, improves the overall resident experience, and
+                            reduces administrative issues, which positively reflects on the property’s reputation and
+                            value.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Reducing Administrative Burdens</h3>
+                                <h4 class="line-clamp-5">We handle tenant inquiries and feedback to save time and
+                                    effort.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Fewer Complaints</h3>
+                                <h4 class="line-clamp-5">Thanks to our quick responses and professional handling of
+                                    daily situations, we reduce
+                                    the chances of escalation or disputes effectively.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Supporting Positive Property Reputation</h3>
+                                <h4 class="line-clamp-5">We provide a smooth experience that enhances the overall
+                                    reputation of the property and
+                                    increases both renewal rates and the ability to attract new tenants.
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency</h2>
+                            <h4>At Taqat for Facility Management, we cater to Tenant Relations Management needs of a
+                                wide range of sectors, with highly skilled teams and reliable services tailored to the
+                                unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Communities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial Facilities</h2>
+                                </div>
+                                <div class="col-12 pb-3">
+                                    <h2>Educational Institutions</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-light">
+                <div class="pb72 pt72 bottom_bg">
+                    <div class="container py-lg-4">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+                            <div>
+                                <h4 class="text-primary">How to Request This Service?</h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Tenant Relations Management
+                                            service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            dedicated coordinators with comprehensive community programs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee strong communities through ongoing
+                                            engagement and responsive management.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-md-none">
+                                <div class="position-relative ps-4">
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+                                    <ol class="list-unstyled m-0">
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service request form or contacting us directly, so we can
+                                                        fully understand your needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Tenant
+                                                        Relations Management service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and customized proposal that includes costs,
+                                                        timelines, and recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our dedicated coordinators with comprehensive community
+                                                        programs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee strong communities
+                                                        through ongoing engagement and responsive management.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_tenant" model="theme.website.service">
+            <field name="name">Tenant Relations that Support Comfort and Harmony</field>
+            <field name="sequence">130</field>
+            <field name="view_id" ref="theme_service_view_tenant"/>
+            <field name="description">
+                <![CDATA[We believe that the success of facility management begins with strong human connections… That’s why we provide a professional service to manage the relationship between property owners and tenants and ensure stability, resolving daily issues, and fostering a communication environment built on trust and respect.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M2 21.5V3C2 2.73478 2.10536 2.48043 2.29289 2.29289C2.48043 2.10536 2.73478 2 3 2C3.26522 2 3.51957 2.10536 3.70711 2.29289C3.89464 2.48043 4 2.73478 4 3V3.955H20.978C21.2437 3.96331 21.4956 4.07468 21.6806 4.26553C21.8656 4.45638 21.969 4.71172 21.969 4.9775C21.969 5.24328 21.8656 5.49862 21.6806 5.68947C21.4956 5.88032 21.2437 5.99169 20.978 6H4V21.5C4 21.6326 3.94732 21.7598 3.85355 21.8536C3.75979 21.9473 3.63261 22 3.5 22H2.5C2.36739 22 2.24021 21.9473 2.14645 21.8536C2.05268 21.7598 2 21.6326 2 21.5ZM5 7.5C5 7.36739 5.05268 7.24021 5.14645 7.14645C5.24021 7.05268 5.36739 7 5.5 7H19.5C19.6326 7 19.7598 7.05268 19.8536 7.14645C19.9473 7.24021 20 7.36739 20 7.5V15.25C20 16.2446 19.6049 17.1984 18.9017 17.9017C18.1984 18.6049 17.2446 19 16.25 19H8.75C7.75544 19 6.80161 18.6049 6.09835 17.9017C5.39509 17.1984 5 16.2446 5 15.25V7.5ZM9.35 11.7C9.24023 11.7939 9.15211 11.9104 9.09169 12.0416C9.03127 12.1728 8.99999 12.3156 9 12.46V15.5C9 15.6326 9.05268 15.7598 9.14645 15.8536C9.24021 15.9473 9.36739 16 9.5 16H11.25C11.3163 16 11.3799 15.9737 11.4268 15.9268C11.4737 15.8799 11.5 15.8163 11.5 15.75V14.5C11.5 14.3674 11.5527 14.2402 11.6464 14.1464C11.7402 14.0527 11.8674 14 12 14H13C13.1326 14 13.2598 14.0527 13.3536 14.1464C13.4473 14.2402 13.5 14.3674 13.5 14.5V15.75C13.5 15.888 13.612 16 13.75 16H15.5C15.6326 16 15.7598 15.9473 15.8536 15.8536C15.9473 15.7598 16 15.6326 16 15.5V12.46C16 12.3156 15.9687 12.1728 15.9083 12.0416C15.8479 11.9104 15.7598 11.7939 15.65 11.7L12.825 9.28C12.7344 9.20254 12.6192 9.15997 12.5 9.15997C12.3808 9.15997 12.2656 9.20254 12.175 9.28L9.35 11.7Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Tenant Relations Management]]></field>
+            <field name="image_1920" type="base64" file="theme_maintenance/static/src/imgs/y_home/soft6.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft6.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

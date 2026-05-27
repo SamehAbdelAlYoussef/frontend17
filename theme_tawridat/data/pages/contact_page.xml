@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <template
+      name="Edama Contact Us"
+      id="edama_contact_us_page"
+      inherit_id="website.contactus"
+      active="True"
+    >
+      <xpath expr="//div[@id='wrap']" position="replace">
+        <div id="wrap" class="oe_structure oe_empty">
+          <div class="oe_structure" />
+          <section class="hero_section_top py-3 py-lg-5">
+            <div class="container">
+              <div class="row py-2 py-md-4">
+                <div class="content text-center">
+                  <p class="widget m-auto mb-3 fw-bolder fs-3">Contact Us</p>
+                  <h3
+                    class="display-1 pt-2 m-auto fw-bold text-secondary"
+                    style="max-width: 522px"
+                  >
+                    We're Here to Support You!
+                  </h3>
+                  <p
+                    style="max-width: 606px"
+                    class="pt-4 text-secondary m-auto w-4"
+                  >
+                    Do you have a question or need support? Our Supply team is
+                    ready to answer all your questions and provide the
+                    assistance you need. Contact us via phone, email, or the
+                    contact form... We'll be happy to serve you.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- form crm -->
+          <div class="oe_structure" />
+          <section
+            class="s_website_form"
+            data-vcss="001"
+            data-snippet="s_website_form"
+          >
+            <div class="container">
+              <div class="mx-auto" style="max-width: 768px">
+                <form
+                  id="contactus_form"
+                  action="/website/form/"
+                  method="post"
+                  enctype="multipart/form-data"
+                  class="o_mark_required form_contact"
+                  data-mark="*"
+                  data-model_name="crm.lead"
+                  data-success-mode="message"
+                  data-success-page="/contactus-thank-you"
+                  data-pre-fill="true"
+                >
+                  <div class="s_website_form_rows row s_col_no_bgcolor">
+                    <div
+                      class="mb-0 py-2 s_website_form_field s_website_form_custom s_website_form_required"
+                      data-type="char"
+                      data-name="Field"
+                    >
+                      <div class="">
+                        <div class="col-sm p-0">
+                          <input
+                            id="contact1"
+                            type="text"
+                            class="form-control s_website_form_input"
+                            name="contact_name"
+                            required=""
+                            placeholder="full name"
+                            data-fill-with="name"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <!-- input email -->
+                    <div
+                      class="mb-0 py-2 s_website_form_field s_website_form_required s_website_form_model_required"
+                      data-type="email"
+                      data-name="Field"
+                    >
+                      <div class="">
+                        <div class="col-sm p-0">
+                          <input
+                            id="contact3"
+                            type="email"
+                            class="form-control s_website_form_input"
+                            name="email_from"
+                            required=""
+                            placeholder="Email"
+                            data-fill-with="email"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <!-- input company -->
+                    <div
+                      class="mb-0 py-2 s_website_form_field s_website_form_custom"
+                      data-type="char"
+                      data-name="Field"
+                    >
+                      <div class="">
+                        <div class="col-sm p-0">
+                          <input
+                            id="contact4"
+                            type="text"
+                            class="form-control s_website_form_input"
+                            name="partner_name"
+                            placeholder="Company name"
+                            data-fill-with="commercial_company_name"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div
+                      data-name="Field"
+                      class="s_website_form_field py-2 s_website_form_custom s_website_form_required"
+                      data-type="many2one"
+                      data-translated-name="Field"
+                    >
+                      <div class="row s_col_no_resize s_col_no_bgcolor">
+                        <div class="col-sm">
+                          <t
+                            t-set="blog_ids"
+                            t-value="request.env['blog.blog'].search([])"
+                          />
+                          <select
+                            class="text-secondary form-select s_website_form_input"
+                            name="name"
+                            style="margin-bottom: 19px"
+                            required="1"
+                            id="owjq74v10n68"
+                          >
+                            <option value="" selected="selected">
+                              Your question relates to
+                            </option>
+                            <t t-foreach="blog_ids" t-as="blog_id">
+                              <option
+                                t-att-value="blog_id.name"
+                                t-out="blog_id.name"
+                              />
+                            </t>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      style="border-radius: none !important"
+                      class="mb-0 py-2 s_website_form_field s_website_form_custom s_website_form_required"
+                      data-type="text"
+                      data-name="Field"
+                    >
+                      <div class="">
+                        <div class="col-sm p-0">
+                          <textarea
+                            id="contact6"
+                            placeholder="Enter your message here..."
+                            class="form-control s_website_form_input"
+                            name="description"
+                            required=""
+                            rows="6"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mb-0 s_website_form_field s_website_form_dnone">
+                      <div class="">
+                        <div class="col-sm p-0">
+                          <input
+                            type="hidden"
+                            class="form-control s_website_form_input"
+                            name="team_id"
+                            value="1"
+                          />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div
+                      class="my-4 s_website_form_submit"
+                      data-name="Submit Button"
+                    >
+                      <button
+                        role="button"
+                        class="btn d-block text-white fw-bolder fs-3 w-100 btn-primary s_website_form_send"
+                      >
+                        Send
+                      </button>
+                      <span id="s_website_form_result" />
+                    </div>
+                  </div>
+                </form>
+                <div
+                  style="background-color: none !important"
+                  class="s_website_form_end_message d-none"
+                >
+                  <div class="oe_structure">
+                    <section
+                      class="s_text_block pt64 pb64 o_colored_level o_cc"
+                      data-snippet="s_text_block"
+                    >
+                      <div class="container">
+                        <h2 class="text-center text-secondary">
+                          <span class="fa fa-check-circle" />
+                          Thank you for contacting us
+                        </h2>
+                        <p class="text-center text-secondary">
+                          Our team will get back to you as soon as possible.
+                          <br />
+                          In the meantime, we invite you to visit our website to
+                          <br />
+                          explore our services and learn more about what we do.
+                        </p>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- details contact us -->
+          <div class="oe_structure" />
+          <section class="my-3 mb-lg-5">
+            <div class="container">
+              <div
+                class="row bg-secondary mx-auto py-5"
+                style="max-width: 768px"
+              >
+                <div class="col-lg-6">
+                  <div class="etail-contact-us px-3">
+                    <p
+                      class="text-white w-4 pb-3"
+                      style="border-bottom: 1px solid #ffffff"
+                    >
+                      Opening hours
+                    </p>
+                    <h3 class="mt-4 fs-3 fw-bold text-white">
+                      Sunday to Thursday
+                    </h3>
+                    <h3 class="mt-3 fs-3 fw-bold text-white">
+                      00:00 am to 00:00 am
+                    </h3>
+                    <p class="w-4 pt-3 text-white">
+                      Our support team is available 24/7
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="detail-contact-us px-3">
+                    <p
+                      class="text-white w-4 pb-3"
+                      style="border-bottom: 1px solid #ffffff"
+                    >
+                      Get in touch with us
+                    </p>
+                    <h3
+                      class="mt-4 fs-3 fw-bold text-white"
+                      t-out="website.company_id.phone"
+                    />
+                    <a
+                      class="w-4 pt-1 text-white"
+                      t-out="website.company_id.email"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </xpath>
+    </template>
+  </data>
+</odoo>

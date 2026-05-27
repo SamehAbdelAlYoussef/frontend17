@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template
+                id="pearlpixels_custom_service_page"
+                inherit_id="website_service.service_detail_template"
+        >
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <div id="wrap" class="oe_structure">
+                    <div class="main__content__area single_service">
+                        <section class="text-secondary bg-white pt96 pb48 bg--normalized"
+                                 style="background-image: url(/theme_pearl_pixels/static/src/images/services/single_service_hero_bg.webp);">
+                            <div class="container">
+                                <div class="text-center mx-auto" style="max-width: 920px;">
+                                    <h1 class="m-0" t-field="service.tec_name" />
+                                    <div class="text-center mx-auto" style="max-width: 980px;">
+                                        <h1 class="m-0 h2" t-field="service.name" />
+                                        <p class="mb32 mt32" t-field="service.description" />
+                                        <a
+                                                href="/contactus"
+                                                class="btn mb32 btn btn-secondary is_white_bg global__animated_btn_hovered"
+                                        >
+                                            Get In Touch
+                                        </a>
+                                    </div>
+                                    <div style="height: 372px;">
+                                        <t t-call="website.record_cover">
+                                            <t t-set="_record" t-value="service" />
+                                            <t t-set="snippet_autofocus" t-value="True" />
+                                            <t t-set="use_filters" t-value="True" />
+                                            <t t-set="use_size" t-value="True" />
+                                            <t t-set="additionnal_classes"
+                                               t-value="'o_wblog_post_page_cover image_custom_blog'" />
+                                        </t>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <t t-if="service.view_id" t-call="#{service.view_id.key}" />
+
+                    <t t-else="" t-call="website_service.default_website_description" />
+
+                    <t t-call="theme_pearl_pixels.contact_us_snippets" />
+                </div>
+            </xpath>
+        </template>
+
+
+        <template
+                id="pearlpixels_custom_service_page_description"
+                inherit_id="website_service.default_website_description"
+                active="True"
+                priority="1"
+        >
+            <xpath expr="." position="inside">
+                <section class="bg-white text-seconfary pt64 pb96">
+                    <div class="container">
+                        <h3 class="h4 mb64">Our Digital Marketing Solutions</h3>
+
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <h3 class="h5 pe-5">
+                                    Creative Social Media Management and Planning
+                                </h3>
+                            </div>
+                            <div class="col-lg-7">
+                                <p class="m-0">
+                                    Maximize your Brand's reach with our creative social media management and planning
+                                    services, which will help you engage with your clients and boost your presence
+                                    effectively. 
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row mt64">
+                            <div class="col-lg-4">
+                                <h3 class="h5 pe-5">
+                                    Diverse Content Marketing services
+                                </h3>
+                            </div>
+                            <div class="col-lg-7">
+                                <p class="m-0">
+                                    Our Content Marketing services focus on creating valuable, consistent content that
+                                    helps
+                                    you attract and engage your audience, build brand loyalty, and generate leads
+                                    through
+                                    diverse content types. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section class="bg-secondary text-white pt80 pb80">
+                    <div class="container">
+                        <div class="row" style="row-gap: 32px;">
+                            <div class="col-lg-4">
+                                <div class="img__has_line_left-z-0 h-100">
+                                    <img decoding="async" loading="lazy"
+                                         class="object-fit-cover h-100 position-relative"
+                                         src="/theme_pearl_pixels/static/src/images/services/service__1-img.webp"
+                                         alt="Efficient Web Design and Development" style="z-index: 2;" />
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="mb64 text-lg-center px-lg-3">
+                                    <h4 class="mb16">
+                                        Efficient Web Design and Development
+                                    </h4>
+                                    <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                        We help you create responsive, user-friendly websites that provide seamless
+                                        experiences across all devices, ensuring fast load times, strong performance,
+                                        and a
+                                        responsive design that aligns with your Brand's vision and attracts your
+                                        audience
+                                        effectively.
+                                    </p>
+                                </div>
+                                <div class="text-lg-center px-lg-3">
+                                    <h4 class="mb16">
+                                        Effective Search Engine Optimization (SEO)
+                                    </h4>
+                                    <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                        Our "Out of the World" SEO services improve your search visibility and connect
+                                        with
+                                        the audience effectively by focusing on effective keyword research, on-page, and
+                                        off-page optimization, technical SEO, and local SEO services designed to
+                                        increase
+                                        your site's local rankings. 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section class="bg-white text-secondary pt80 pb80">
+                    <div class="container section_has_sm_line_top">
+                        <div class="row justify-content-between" style="row-gap: 32px;">
+                            <div class="col-lg-6">
+                                <div class="mb72">
+                                    <h5 class="mb16">
+                                        Innovative Pay-Per-Click (PPC) Advertising
+                                    </h5>
+                                    <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                        Want to boost your conversions and increase your visibility?
+                                        <br />
+                                        Our customized Google Ads, Social Media Advertising, and Remarketing campaigns
+                                        help
+                                        you create results-driven PPC advertising that precisely targets the right
+                                        audience
+                                        and maximizes your ROI. 
+                                    </p>
+                                </div>
+                                <div>
+                                    <h5 class="mb16">
+                                        Active Email Marketing
+                                    </h5>
+                                    <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                        Want to reach the right people at the right time?
+                                        <br />
+                                        Our Email Campaign Creation and Design, Email List Building and Segmentation,
+                                        and
+                                        Automated Email Marketing services ensure you send the right message to the
+                                        right
+                                        people at the right time. 
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                                     src="/theme_pearl_pixels/static/src/images/services/service__1-img2.webp" alt="" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section class="additional_single_service_section bg-secondary text-white pt80 pb80">
+                    <div class="container">
+                        <div class="row" style="row-gap: 32px;">
+                            <div class="col-lg-6">
+                                <h5 class="mb16 h4 text-white">
+                                    Dynamic Conversion Rate Optimization (CRO)
+                                </h5>
+                                <p class="leading-[30px] h6 fw-normal pe-1">
+                                    Want to maximize every click to convert more leads?
+                                    <br />
+                                    With our integrated A/B Testing, Landing Page Optimization, and UX/UI Design, we
+                                    improve
+                                    your site's user experience, refine your landing pages, and ensure a seamless
+                                    journey
+                                    that converts visitors into loyal customers.
+                                </p>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="ps-lg-5">
+                                    <h5 class="mb16 h4 text-white">
+                                        Persuasive Video Marketing.
+                                    </h5>
+                                    <p class="leading-[30px] h6 fw-normal">
+                                        We provide state-of-the-art video Production and Editing, Video Marketing
+                                        Strategy,
+                                        and Video SEO services to create visually striking, optimized content that
+                                        captures
+                                        attention and converts viewers into loyal customers. 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+            </xpath>
+        </template>
+    </data>
+</odoo>
+
+

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <template id="d_snippet_snippets" inherit_id="website.snippets" priority="15">
+    <xpath expr="//div[@id='snippet_effect']" position="before">
+      <div id="snippet_theme" class="o_panel">
+        <div class="o_panel_header">Theme Content</div>
+        <div class="o_panel_body">
+          <t
+            t-snippet="theme_tawridat.blog_posts_template_snippet"
+            string="Blogs"
+            t-thumbnail="/theme_tawridat/static/src/img/snippets/blogs.png"
+          />
+          <t
+            t-snippet="theme_tawridat.testimonials"
+            string="testimonials"
+            t-thumbnail="/theme_tawridat/static/src/img/snippets/testmon.png"
+          />
+          <t
+            t-snippet="theme_tawridat.faQs"
+            string="faqs"
+            t-thumbnail="/theme_tawridat/static/src/img/snippets/fqas.webp"
+          />
+          <t
+            t-snippet="theme_tawridat.partners"
+            string="partner"
+            t-thumbnail="/theme_tawridat/static/src/img/snippets/partners.webp"
+          />
+          <t
+            t-snippet="theme_tawridat.contact_us"
+            string="contact-us"
+            t-thumbnail="/theme_tawridat/static/src/img/snippets/contactus.png"
+          />
+        </div>
+      </div>
+    </xpath>
+  </template>
+</odoo>

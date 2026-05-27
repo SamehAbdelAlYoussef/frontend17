@@ -1,0 +1,1483 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* theme_indoqat
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250825\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-06 07:32+0000\n"
+"PO-Revision-Date: 2025-10-06 10:49+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && "
+"n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.7\n"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "+6281119745918"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "01"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "02"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "03"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "04"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "05"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"<i class=\"bi bi-search d-inline-flex rounded-5 text-primary\"/>\n"
+"                                            No jobs found."
+msgstr ""
+"<i class=\"bi bi-search d-inline-flex rounded-5 text-primary\"/>\n"
+"                                          لا يوجد وظائف متاحة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"<span class=\"fa fa-check-circle text-primary\"/>\n"
+"                                                    Thank You For Your\n"
+"                                                    Message"
+msgstr ""
+"<span class=\"fa fa-check-circle text-primary\"/>\n"
+"                                                 شكراً لك على رسالتك"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"<span class=\"s_website_form_label_content\">Full name</span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">الأسم</span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"<span class=\"s_website_form_label_content\">Phone Number\n"
+"                                                </span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">رقم الهاتف\n"
+"                                                </span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Email</span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">البريد الإلكتروني</span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Message\n"
+"                                                </span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">الرسالة\n"
+"                                                </span>\n"
+"                                                <span class=\"s_website_form_mark\"/>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"<span class=\"text-muted\">Over <span class=\"text-primary \">100</span> entities,\n"
+"                                </span>\n"
+"                                including startups, government agencies, and humanitarian\n"
+"                                organizations,\n"
+"                                <span class=\"text-muted\">rely on us to drive development and create sustainable\n"
+"                                    impact.\n"
+"                                </span>"
+msgstr ""
+"<span class=\"text-muted\">يثق بنا   أكثر من <span class=\"text-primary \">100</span> جهة\n"
+" </span>\n"
+"من المنظمات الإنسانية إلى الشركات الناشئة والمؤسسات الحكومية \n"
+" <span class=\"text-muted\">لتمكين التنمية وتحقيق الأثر المستدام. </span>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"<span class=\"text-muted\">We’re not just an investment company,</span>\n"
+"                                        but a partner on your journey of change."
+msgstr "<span class=\"text-muted\">نحن أكثر من مجرد شركة استثمار,</span>  ... نحن شركائك في التغيير"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "<span class=\"text-primary h1 custom-ol\">01</span>"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "<span class=\"text-primary h1 custom-ol\">02</span>"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "<span class=\"text-primary h1 custom-ol\">03</span>"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "<span class=\"text-primary h1 custom-ol\">04</span>"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "<span class=\"text-primary h1 custom-ol\">05</span>"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"<span class=\"text-primary\">Indoqat</span>\n"
+"                                            is a multi-sector investment and development company established in "
+"Jakarta,\n"
+"                                            Indonesia with the\n"
+"                                            objective of connecting promising opportunities in the Indonesian market\n"
+"                                            with investment trends."
+msgstr ""
+"تعد<span class=\"text-primary\"> إندوقات</span> شركة استثمار وتطوير متعددة الأنشطة تأسست في العاصمة الإندونيسية "
+"جاكرتا بهدف الربط بين الفرص الواعدة في السوق الإندونيسي والتوجهات الاستثمارية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"<span class=\"text-primary\">Our Basic</span>\n"
+"                                Services"
+msgstr "خدماتنا <span class=\"text-primary\">الأساسية</span>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"<span class=\"txt-dark fw-bold\">Indoqat</span>\n"
+"                                            adheres to the highest professional standards in real estate development "
+"and\n"
+"                                            is expanding its portfolio to include key sectors such as renewable "
+"energy,\n"
+"                                            agricultural investment, and import/export."
+msgstr ""
+"تعمل<span class=\"txt-dark fw-bold\"> إندوقات</span> وفق أعلى المعايير المهنية في مجال التطوير العقاري، مع توسيع "
+"محفظتها لتشمل مجالات حيوية مثل الطاقة البديلة، الاستثمار الزراعي، والاستيراد والتصدير،"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid ""
+"About\n"
+"                                            Indoqat"
+msgstr "عن إندوقات"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "About IndoQat"
+msgstr "عن إندوقات"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "About Indoqat"
+msgstr "من نحن"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "About Us"
+msgstr "عن الشركة"
+
+#. module: theme_indoqat
+#: model:theme.website.menu,name:theme_indoqat.aboutus_menu
+msgid "About us"
+msgstr "عن الشركة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "All"
+msgstr "الكل"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_blog_post
+msgid "All News"
+msgstr "كل الأخبار"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Alternative &amp; Sustainable Energy"
+msgstr "الطاقة البديلة والمستدامة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "An address must be specified for a map to be embedded"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.details_jobs_ids
+msgid "Apply Now"
+msgstr "تقدم الآن"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Apply now"
+msgstr "تقدم الآن"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"At IndoQat, we do not see our values as mere slogans… we consider them the core\n"
+"                                        of every decision we make, the spirit of every project we develop, and the\n"
+"                                        pillar upon which we innovate our creative solutions to effectively achieve "
+"the\n"
+"                                        goals we aspire to."
+msgstr ""
+"في إندوقات، لا نرى قيمنا مجرد شعارات، بل نعتبرها جوهر كل قرار نتخذه، روح كل مشروع نطوره والركيزة التي نبتكر عليها "
+"حلولنا المُبدعة، لتحقيق الأهداف التي نتطلع لها بشكل فعال."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"At Indoqat, every project is built to drive real change,\n"
+"                                                    as\n"
+"                                                    your\n"
+"                                                    work will directly contribute to meaningful community development."
+msgstr ""
+"في إندوقات، كل مشروع نطوره له هدف تنموي فعال، لهذا فإنه بانضمامك لنا ستساهم في مبادرات تُحدث فرقًا حقيقيًا في المجتمع."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"At Indoqat, we provide more than just exceptional services… we forge meaningful\n"
+"                                        partnerships built on a deep understanding of your needs."
+msgstr "في إندوقات، لا نكتفي بتقديم أكفأ الخدمات، بل نصنع شراكات فعالة مبنية على الفهم العميق لاحتياجاتك."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"At Indoqat, we’re not just looking for\n"
+"                                    employees… we’re\n"
+"                                    seeking\n"
+"                                    passionate, creative and effective future leaders."
+msgstr "في إندوقات، نحن لا نبحث فقط عن موظفين... نحن نبحث عن شغوفين، مبدعين وقادة للمستقبل."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Be part of the change… and build your future with us."
+msgstr "كن جزءًا من التغيير... وابن مستقبلك معنا."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.opt_blog_post_ta
+msgid "Blog &amp; News"
+msgstr "المدونة والأخبار"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Boosting Farm Output with Digital Innovation"
+msgstr "تعزيز التحول الرقمي لرفع إنتاجية المزارع"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Building Mosques"
+msgstr "بناء المساجد"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Building Solar Power Stations"
+msgstr "تطوير محطات الطاقة الشمسية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"By combining local and international expertise and capabilities and providing\n"
+"                                        high-quality real estate and development projects that deliver long-term\n"
+"                                        economic and social impact, we aim to enable Indoqat to effectively lead the\n"
+"                                        sustainable development process in Indonesian society."
+msgstr ""
+"تجمع بين الخبرة المحلية والخبرات الخليجية وتقدم مشاريع عقارية وتنموية نوعية تحقق أثرًا اقتصاديًا واجتماعيًا طويل "
+"المدى. \\v\\v"
+
+#. module: theme_indoqat
+#: model:theme.website.menu,name:theme_indoqat.jobs_menu
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Careers"
+msgstr "الوظائف"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"Collaborate with Indoqat and start your journey toward distinction and\n"
+"                                        sustainable success."
+msgstr "تعاون مع إندوقات وابدأ رحلتك نحو التميز والنمو المستدام."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Collaboration"
+msgstr "التعاون"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Comprehensive Feasibility Studies for Real Estate Projects"
+msgstr "إعداد دراسات جدوى دقيقة للمشاريع العقارية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Contact Us"
+msgstr "تواصل معنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Contact Us Now"
+msgstr "تواصل معنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Cookies"
+msgstr "الكوكيز"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Country"
+msgstr "البلد"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_footer_indoqat
+msgid "Custom Footer"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Delivering Humanitarian Infrastructure in Developing Regions"
+msgstr "تنفيذ مشاريع بنية تحتية إنسانية في المناطق النامية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Developing Residential, Commercial &amp; Tourism Complexes"
+msgstr "نطور مجمعات سكنية، تجارية وسياحية متكاملة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Developing advanced farming projects for commercial and export purposes."
+msgstr "تطوير مشاريع مزارع متقدمة لأغراض تجارية وتصديرية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"Developing residential, commercial, and tourism projects based on sustainable\n"
+"                                            design standards.Implementing Comprehensive management of the planning,\n"
+"                                            construction, and operation stages."
+msgstr ""
+"تنفيذ مشاريع سكنية، تجارية وسياحية وفق معايير التصميم المستدام.\n"
+"إدارة متكاملة لمراحل التخطيط والبناء والتشغيل العقاري بشكل متكامل."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Different Services"
+msgstr "خدمات مختلفة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Distinct Services"
+msgstr "خدمات متكاملة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "E-mail"
+msgstr "البريد الإلكتروني"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Efficient Construction &amp; Project Execution"
+msgstr "إدارة مراحل البناء والتشييد"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"Enhancing connections between Indonesia and the Gulf countries in the\n"
+"                                            construction, agricultural, and food sectors."
+msgstr "تسهيل الربط التجاري بين إندونيسيا ودول الخليج في القطاعات الإنشائية والزراعية والغذائية. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Excellence"
+msgstr "التميز"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.opt_blog_post_ta
+msgid ""
+"Explore the latest in sustainable development, technology, and social innovation.\n"
+"                                <br/>\n"
+"                                <br/>\n"
+"                                Discover inspiring success stories, Indoqat highlights, and expert-driven analysis "
+"on\n"
+"                                key global trends shaping today and tomorrow."
+msgstr ""
+"ابق على اطلاع على كل ما هو جديد في عالم التنمية المستدامة، التكنولوجيا والابتكار الاجتماعي.  \n"
+"نشارككم هنا قصص النجاح، أخر أخبار إندوقات، وتحليلات متكاملة من خبرائنا حول أبرز التوجهات العالمية الحالية والمستقبلية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Exporting Premium Indonesian Agricultural Goods"
+msgstr "تصدير منتجات زراعية بأعلى جودة "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Facebook"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"From development consulting and logistics services to digital transformation and\n"
+"                                        investment empowerment, we deliver smart, innovative solutions that drive "
+"your\n"
+"                                        business forward efficiently."
+msgstr ""
+"من الاستشارات التنموية والخدمات اللوجستية، وصولًا إلى التحول الرقمي وتمكين الاستثمار، نقدم حلولًا مُبدعة تساعد أعمالك "
+"على تحقيق النمو المرغوب بشكل فعال."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Full name"
+msgstr "الأسم"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"Have a question? Interested in collaborating with us? Let’s connect with you\n"
+"                                        ASAP!"
+msgstr ""
+"هل لديك استفسار؟\n"
+"هل ترغب في التعاون معنا؟\n"
+"دعنا نتواصل معك في أقرب وقت!"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Healthcare Centers Development"
+msgstr "بناء المراكز الصحية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Hero"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Humanitarian Project Development"
+msgstr "تطوير المشاريع الإغاثية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Import &amp; Export"
+msgstr "الاستيراد والتصدير"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Import and Export"
+msgstr "الاستيراد والتصدير"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Importing Reliable Construction &amp; Engineering Materials"
+msgstr "استيراد مواد بناء ومعدات هندسية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Indoqat Green Wall"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"Indoqat also focuses on environmental sustainability and social\n"
+"                                            responsibility by committing to an effective and integrated sustainable\n"
+"                                            growth model."
+msgstr ""
+"كما تولي الشركة اهتمامًا استراتيجيًا بالجوانب البيئية والمسؤولية الاجتماعية، في إطار التزامها بتعزيز التنمية المستدامة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"Indoqat is a leading company in sustainable investment, committed to\n"
+"                                        developing\n"
+"                                        innovative solutions that drive economic growth and support humanitarian\n"
+"                                        causes.\n"
+"                                        <br/>\n"
+"                                        <br/>\n"
+"                                        We believe that innovation is the catalyst for progress and change, and we\n"
+"                                        are\n"
+"                                        passionate about creating a tangible, positive impact on individuals and\n"
+"                                        communities."
+msgstr ""
+"إندوقات شركة رائدة في الاستثمار المستدام، تلتزم بتطوير حلول مبتكرة تعزز النمو الاقتصادي وتدعم القضايا الإنسانية. \n"
+"نؤمن بأن الابتكار هو بوابة التغيير، ونعمل بشغف لإحداث تأثير إيجابي ملموس في حياة الأفراد والمجتمعات."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid ""
+"Indoqat © All Copyrights Reserved\n"
+"                                2025"
+msgstr "حقوق النشر © 2025 - جميع الحقوق محفوظة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Innovation"
+msgstr "الابتكار"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Instagram"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Integrated Energy Solutions for Facilities"
+msgstr "تطوير حلول متكاملة لتعزيز استهلاك الطاقة في المرافق"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Integrity"
+msgstr "النزاهة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Investing in solar energy projects and innovative environmental solutions."
+msgstr "الاستثمار في مشاريع الطاقة الشمسية والحلول البيئية الذكية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.details_jobs_ids
+msgid "Job description"
+msgstr "الوصف الوظيفي"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Jobs"
+msgstr "وظيفة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Join Indoqat Team"
+msgstr "انضم إلى فريق عمل إندوقات"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Join Us"
+msgstr "انضم لنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_inherit_listing_layout_switcher
+msgid "Latest News"
+msgstr "آخر الأخبار"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Main building"
+msgstr "المبني الرئيسي"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Map"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid ""
+"Media\n"
+"                                            Center"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Monday - Friday: 8:00 AM - 5:00 PM"
+msgstr "الإثنين - الجمعة: 8:00 ص - 5:00 م"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_blog_post
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_inherit_listing_layout_switcher
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "More"
+msgstr "المزيد"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Newsletter"
+msgstr "النشرة البريدية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "No Similar News"
+msgstr "لا يوجد أخبار مشابهة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Organic Crop Production for Export Markets"
+msgstr "إنتاج محاصيل عضوية للأسواق التصديرية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Others"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid ""
+"Our\n"
+"                                            Services"
+msgstr "خدماتنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Our Misson"
+msgstr "مهمتنا"
+
+#. module: theme_indoqat
+#: model:theme.website.menu,name:theme_indoqat.services_menu
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Our Services"
+msgstr "خدماتنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Our Values"
+msgstr "قيمنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Our Vision"
+msgstr "رؤيتنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"Our team will message you back as\n"
+"                                                    soon as possible."
+msgstr "سيتواصل معك فريقنا في أقرب وقت ممكن."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"PT. IndoQat World Wide™\n"
+"                                                GRIYA UPAKARA, Jl. Cikini IV No.10, CIKINI, MENTENG, JAKARTA PUSAT, "
+"DKI\n"
+"                                                JAKARTA 10330"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Phone Number"
+msgstr "رقم الهاتف"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"Pioneers of <span class=\"text-primary\">Sustainable Investment</span> and\n"
+"                                        Humanitarian Support"
+msgstr "روّاد   <span class=\"text-primary\">الاستثمار المستدام</span>  ودعم الإنسانية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Professional Trade Brokerage Services"
+msgstr "تقديم خدمات الوساطة التجارية الفعالة "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Promoting Environmental Sustainability Across Operations"
+msgstr "الالتزام بالاستدامة والحفاظ على البيئة  "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"Ready to Start? Collaborate\n"
+"                                    with us now."
+msgstr "جاهز للانطلاق؟ تعاون معنا الآن"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Real Estate Development &amp; Investment"
+msgstr "التطوير والاستثمار العقاري"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Remote"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Renewable and Sustainable Energy"
+msgstr "الطاقة البديلة والمستدامة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Reset filters?"
+msgstr "إعادة تعيين الفلاتر؟"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Saturday/Sunday: Closed (Public Holiday)"
+msgstr "السبت/الأحد: مغلق (إجازة رسمية)"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "School Development"
+msgstr "إنشاء المدارس"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Search"
+msgstr "بحث"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Search among Available Jobs"
+msgstr "البحث عن الوظائف الحالية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Sector"
+msgstr "مجال العمل"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid ""
+"Send\n"
+"                                                <i class=\"bi bi-arrow-right ms-2\"/>"
+msgstr "إرسال  <i class=\"bi bi-arrow-right ms-2\"/>"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Share on Facebook"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Share on Instagram"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Share on Twitter"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Share on youtube"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Similar News"
+msgstr "أخبار مشابهة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Smart Agriculture"
+msgstr "الزراعة التجارية الذكية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Smart Commercial Agriculture"
+msgstr "الزراعة التجارية الذكية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Smart Energy-Saving System Design"
+msgstr "تصميم أنظمة ذكية لتقليل استهلاك الكهرباء"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Smart Irrigation System Deployment"
+msgstr "استخدام أنظمة ري ذكية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Social &amp; Environmental Responsibility"
+msgstr "المسؤولية المجتمعية والبيئية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Social Project Development"
+msgstr "تطوير المشاريع الاجتماعية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Social Responsibility"
+msgstr "المسؤولية الاجتماعية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Social and Environmental Responsibility"
+msgstr "المسؤولية المجتمعية والبيئية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Subscribe"
+msgstr "إشترك الآن"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Supporting Orphan Care &amp; Charitable Programs"
+msgstr "دعم برامج رعاية الأيتام والمبادرات الخيرية "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"Supporting orphan care programs and charitable initiatives.\n"
+"                                            Implementing infrastructure projects to support humanitarian efforts in\n"
+"                                            developing regions.\n"
+"                                            Maintaining a strong commitment to sustainability and environmental\n"
+"                                            protection standards in all corporate operations to ensure long-term\n"
+"                                            success."
+msgstr ""
+"دعم برامج رعاية الأيتام والمبادرات الخيرية. \n"
+"تنفيذ مشاريع بنية تحتية إنسانية في المناطق النامية. \n"
+"الالتزام بالاستدامة والحفاظ على البيئة ضمن جميع عمليات الشركات لضمان استدامتها ونجاحها."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Terms &amp; Conditions"
+msgstr "شروط وأحكام"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "Thanks"
+msgstr "شكرا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "The base of all our successes"
+msgstr "أساس كل نجاحاتنا"
+
+#. module: theme_indoqat
+#: model:ir.model,name:theme_indoqat.model_theme_utils
+msgid "Theme Utils"
+msgstr "أدوات السمة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"To lead the\n"
+"                                        development and management of comprehensive projects by covering planning,\n"
+"                                        execution, and operation processes in an integrated manner"
+msgstr "قيادة عملية تطوير وإدارة المشاريع العقارية والتنموية بشكل متكامل، من حيث التخطيط والتنفيذ والتشغيل."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"To transform <span class=\"text-primary\">Indoqat</span> into a trusted regional\n"
+"                                        investment platform."
+msgstr "أن تكون<span class=\"text-primary\"> إندوقات</span> منصة استثمار إقليمي موثوقة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "Towards a More Sustainable and Human Future"
+msgstr "نحو مستقبل أكثر استدامة وإنسانية"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "Twitter"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Unpublished"
+msgstr "غير منشور"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Vacancy"
+msgstr "الوظيفة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid "Vision Photo"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We Provide <span class=\"text-primary\">solutions</span> that drive meaningful\n"
+"                                    change\n"
+"                                    in\n"
+"                                    Indonesian society."
+msgstr "نقدم <span class=\"text-primary\">حلولًا</span> تساهم في إحداث التغيير الفعال داخل المجتمع الإندونيسيl"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We Provide <span class=\"text-primary\">solutions</span> that drive meaningful change in\n"
+"                                Indonesian society."
+msgstr "نقدم <span class=\"text-primary\">حلولًا</span> تساهم في إحداث التغيير الفعال داخل المجتمع الإندونيسيl"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We adhere to the highest standards of integrity and transparency in all\n"
+"                                                our services and projects."
+msgstr "نتبع أعلى معايير النزاهة والشفافية في جميع خدماتنا ومشاريعنا."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We apply advanced irrigation methods to conserve\n"
+"                                                    resources and ensure healthy crop growth."
+msgstr "نستعين بأكفأ نظم الري وأحدثها لضمان توفير ري فعال بأقل هدر للموارد.  "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We apply eco-conscious standards throughout all\n"
+"                                                    our business activities."
+msgstr "عبر دمج معايير الاستدامة في عمليات الشركة بشكل متكامل.  "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We are committed to executing humanitarian projects with the highest\n"
+"                                                efficiency to\n"
+"                                                support sustainable growth in communities most in need."
+msgstr "نلتزم بتنفيذ مشاريع الدعم الإنساني بأعلى كفاءة لدعم النمو المستدام في المجتمعات الأكثر احتياجًا."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We build partnerships locally and internationally to exchange\n"
+"                                                expertise and enhance our ability to achieve desired strategic\n"
+"                                                goals."
+msgstr "نبني الشراكات محليًا ودوليًا لتبادل الخبرات وتحقيق الأهداف الاستراتيجية المرغوبة للمؤسسات والمجتمعات."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We build schools with advanced technologies and modern teaching\n"
+"                                                    methods to provide high quality education to children."
+msgstr "نتولى بناء مدارس مجهزة بأحدث التقنيات والمنهجيات، لتوفير فرص التعليم الحديث للأطفال."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We build vital facilities that enhance the quality\n"
+"                                                    of life in needful areas."
+msgstr "عبر إنشاء مرافق خدمية تحسّن جودة الحياة في المجتمعات. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We champion humanitarian and\n"
+"                                    environmental\n"
+"                                    efforts and embed sustainability into every aspect of our operations."
+msgstr ""
+"ندعم المبادرات الإنسانية والبيئية وندمجها في جوهر أعمالنا ونكرس جهودنا لتطبيق الاستدامة في كافة عملياتنا التشغيلية. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We conduct in-depth financial and technical\n"
+"                                                    analysis to identify\n"
+"                                                    profitable real estate opportunities in Indonesia."
+msgstr "نطور تحليل مالي وفني شامل لتقييم فرص الاستثمار العقاري في إندونيسيا."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We connect companies through seamless trade\n"
+"                                                    facilitation and expert commercial mediation."
+msgstr "نسهل نجاح الصفقات التجارية بين الشركات في إندونيسيا وشركائها الدوليين بشكل فعال.  "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We construct high-performance solar systems to\n"
+"                                                    generate clean energy."
+msgstr "نتولى بناء أنظمة طاقة شمسية فعالة لنساعد على توليد الكهرباء بشكل مستدام."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We contribute to impactful social programs that\n"
+"                                                    uplift underserved communities."
+msgstr "لتقديم الدعم المستدام للفئات الأكثر احتياجًا في المجتمع.  "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"We create a culture that nurtures development and\n"
+"                                                    professional\n"
+"                                                    advancement."
+msgstr "نوفر بيئة تشجع على التعلم، التطور والانطلاق نحو مسارات مهنية متميزة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We create fully equipped healthcare centers to deliver\n"
+"                                                    comprehensive\n"
+"                                                    medical services to communities."
+msgstr "ننشئ مراكز صحية مجهزة بشكل فعال لتقديم الرعاية الصحية المتكاملة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We create fully equipped healthcare centers to deliver comprehensive\n"
+"                                                    medical services to communities."
+msgstr "ننشئ مراكز صحية مجهزة بشكل فعال لتقديم الرعاية الصحية المتكاملة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We design and build diverse real estate projects\n"
+"                                                    that match client\n"
+"                                                    needs and investment goals."
+msgstr "نصمم وننفذ مشاريع عقارية متنوعة لتتناسب مع احتياجات عملائنا وتطلعاتهم الاستثمارية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We design and implement inclusive social projects that enhance\n"
+"                                                    living standards and foster community solidarity."
+msgstr "نصمم وننفذ مشاريع اجتماعية شاملة تستهدف تحسين مستوى الحياة وتعزيز التضامن في المجتمعات."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We develop a wide range of integrated solutions designed to empower individuals\n"
+"                                    and\n"
+"                                    organizations to foster sustainable growth in their communities."
+msgstr "نطور مجموعة شاملة من الحلول المتكاملة التي تهدف لتمكين الأفراد والمؤسسات من تحقيق نمو مستدام في مجتمعاتهم."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We develop a wide range of integrated solutions designed to empower individuals and\n"
+"                                organizations to foster sustainable growth in their communities."
+msgstr "نطور مجموعة شاملة من الحلول المتكاملة التي تهدف لتمكين الأفراد والمؤسسات من تحقيق نمو مستدام في مجتمعاتهم."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We develop high-tech farms to\n"
+"                                    enhance\n"
+"                                    productivity and promote sustainable export-driven agriculture."
+msgstr "نطور مزارع تجارية ذكية تعتمد على أحدث التقنيات لرفع الإنتاج وتطوير إمكانات التصدير."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We develop intelligent solutions to reduce\n"
+"                                                    electricity consumption and optimize energy efficiency."
+msgstr "نبتكر أنظمة موفرة للطاقة تعزز الكفاءة والاستخدام الذكي للكهرباء."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We grow high-quality organic produce that complies\n"
+"                                                    with international export standards."
+msgstr "نتولى زراعة محاصيل طبيعية بأعلى معايير الجودة لتلبية متطلبات التصدير. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We handle every stage of real estate\n"
+"                                    development\n"
+"                                    to ensure its alignment with sustainability standards and the evolving demands "
+"of\n"
+"                                    the market."
+msgstr ""
+"نتولى تنفيذ وإدارة جميع مراحل تطوير المشاريع العقارية بما يتوافق مع معايير الاستدامة ويلبي الاحتياجات المتغيرة للسوق."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We handle the design and development of mosques to ensure they\n"
+"                                                    meet\n"
+"                                                    the highest standards of quality and sustainability."
+msgstr "نتولى تصميم وتطوير مشاريع بناء المساجد بما يتوافق مع أعلى معايير الجودة والاستدامة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We handle the design and development of mosques to ensure they meet\n"
+"                                                    the highest standards of quality and sustainability."
+msgstr "نتولى تصميم وتطوير مشاريع بناء المساجد بما يتوافق مع أعلى معايير الجودة والاستدامة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We implement smart energy strategies to boost\n"
+"                                                    efficiency across facilities."
+msgstr "وتحسين كفاءة استخدامها بشكل متوازن."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"We invest in our people through continuous training and\n"
+"                                                    skill-building to keep them ahead of the curve."
+msgstr "نمنح موظفينا الأدوات والفرص التدريبية اللازمة لتعزيز مهاراتهم ومواكبة أحدث الاتجاهات في مجالاتهم."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We invest in solar energy projects\n"
+"                                    and smart\n"
+"                                    environmental solutions to drive energy efficiency and sustainable growth."
+msgstr "نستثمر في مشاريع الطاقة الشمسية والحلول البيئية الذكية لتطوير كفاءة استخدام الطاقة وتعزيز التنمية المستدامة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We launch innovative relief projects to deliver immediate\n"
+"                                                    assistance\n"
+"                                                    to communities in crisis."
+msgstr "ننفذ مشاريع الإغاثة بشكل مُبتكر لتقديم الدعم العاجل للمجتمعات المتضررة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We launch innovative relief projects to deliver immediate assistance\n"
+"                                                    to communities in crisis."
+msgstr "ننفذ مشاريع الإغاثة بشكل مُبتكر لتقديم الدعم العاجل للمجتمعات المتضررة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We manage all construction phases to ensure timely\n"
+"                                                    delivery and\n"
+"                                                    top-quality results."
+msgstr "ننظم كافة عمليات ومراحل البناء بشكل فعال لنضمن التسليم عالي الجودة للمشاريع العقارية."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We produce and supply premium agricultural crops,\n"
+"                                                    ensuring excellent quality for international markets."
+msgstr "إنتاج محاصيل زراعية متميزة بجودة ممتازة. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"We promote trust and openness within our team, believing\n"
+"                                                    that\n"
+"                                                    true success comes through collaboration and knowledge-sharing."
+msgstr "نعزز الثقة والانفتاح داخل الفريق، ونؤمن أن النجاح الحقيقي يتحقق بالتعاون وتبادل المعرفة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We provide clean water to underserved areas through well\n"
+"                                                    drilling\n"
+"                                                    projects that we oversee and manage."
+msgstr "نوفر مياه الشرب في المناطق الأكثر احتياجًا من خلال مشاريع حفر الآبار المتميزة التي نتولى تطويرها وإدارتها."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We provide clean water to underserved areas through well drilling\n"
+"                                                    projects that we oversee and manage."
+msgstr "نوفر مياه الشرب في المناطق الأكثر احتياجًا من خلال مشاريع حفر الآبار المتميزة التي نتولى تطويرها وإدارتها."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We provide comprehensive and innovative solutions in sustainability,\n"
+"                                        logistics,\n"
+"                                        business development, and investment support to enable individuals and\n"
+"                                        organizations to achieve lasting and impactful results."
+msgstr ""
+"نقدم حلولًا شاملة ومبتكرة في مجالات الاستدامة، اللوجستيات، تطوير الأعمال ودعم الاستثمار لنُمكن الأفراد والمؤسسات من "
+"تحقيق أثر فعال ومستدام."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We provide digital tools and automation to\n"
+"                                                    maximize agricultural efficiency."
+msgstr "نطور أحدث التقنيات لتحسين كفاءة وإنتاجية الزراعة. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We provide trusted building supplies and equipment\n"
+"                                                    for development projects."
+msgstr "نستورد منتجات إنشائية وهندسية موثوقة تلبي احتياجات مشاريع الاستثمار العقاري. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We rely on creativity and the latest technologies to provide advanced\n"
+"                                                solutions."
+msgstr "نعتمد على الإبداع وأحدث التقنيات في تقديم حلول متطورة."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We shape the future with innovative services that create a sustainable\n"
+"                                        impact"
+msgstr "نصنع المستقبل بخدمات مُبتكرة تُحدث أثرًا ملموسًا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"We streamline trade between\n"
+"                                    Indonesia and global\n"
+"                                    markets with a focus on construction materials, agriculture, and food products."
+msgstr "نسهل الربط التجاري بين إندونيسيا والأسواق العالمية في القطاعات الإنشائية، الزراعة، والمنتجات الغذائية. "
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We strive to achieve the highest levels of quality to enhance customer\n"
+"                                                satisfaction."
+msgstr "نسعى لتحقيق أعلى مستويات الجودة لتعزيز رضا عملائنا."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+msgid ""
+"We strive to create innovative solutions that balance investment returns with\n"
+"                                        societal value and strengthen\n"
+"                                        Indoqat's reputation as a reliable partner in the Indonesian market"
+msgstr ""
+"نتطلع إلى تطوير حلول مُبتكرة تسهم في تحقيق التوازن بين العائد الاستثماري والقيمة المجتمعية، وتعزز مكانة إندوقات كشريك "
+"موثوق في السوق الإندونيسي."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid ""
+"We thrive in a flexible, empowering, and collaborative environment where ideas are\n"
+"                                    respected and ambitions are embraced."
+msgstr "نعمل في بيئة مرنة، ملهمة، قائمة على التعاون والتمكين، حيث تُحترم الأفكار وتُحتضن الطموحات."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "Well Drilling"
+msgstr "حفر الآبار"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid ""
+"We’re\n"
+"                                        striving to create a more balanced world, where development and humanity go "
+"hand\n"
+"                                        in hand, by empowering individuals, supporting organizations, providing\n"
+"                                        intelligent consulting and developing integrated projects that foster\n"
+"                                        sustainability and economic growth."
+msgstr ""
+"إندوقات شركة تسعى إلى بناء عالم أكثر توازنًا بين التنمية والإنسانية، من خلال تمكين الأفراد، دعم المؤسسات وتقديم "
+"استشارات ذكية ومشاريع متكاملة تعزز من الاستدامة والنمو الاقتصادي."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "We’re always excited to hear from you!"
+msgstr "يسعدنا دائمًا تواصلك معنا"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid ""
+"We’re striving to create a more balanced world, where development and\n"
+"                                        humanity\n"
+"                                        go hand in hand, by empowering individuals, supporting organizations,\n"
+"                                        providing\n"
+"                                        intelligent consulting and developing integrated projects that foster\n"
+"                                        sustainability and economic growth."
+msgstr ""
+"إندوقات شركة تسعى إلى بناء عالم أكثر توازنًا بين التنمية والإنسانية، من خلال تمكين الأفراد، دعم المؤسسات وتقديم "
+"استشارات ذكية ومشاريع متكاملة تعزز من الاستدامة والنمو الاقتصادي."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid ""
+"Whether you're looking for consultative or humanitarian\n"
+"                                    logistics solutions, we provide the capabilities and\n"
+"                                    expertise you need to succeed."
+msgstr ""
+"سواء كنت تبحث عن حلول لوجستية استشارية أو إنسانية، فإننا نقدم لك الإمكانيات والخبرة اللازمة لمساعدتك على النجاح."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "Why Be Part of Indoqat?"
+msgstr "لماذا تنضم إلى إندوقات؟"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "YouTube"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Your Email"
+msgstr "البريد الإلكتروني"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "Your Message"
+msgstr "الرسالة"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "basic1"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "basic2"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "basic3"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "basic4"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "basic5"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "found )"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.aboutus_template
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "globe"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.services_template
+msgid "indonesia"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "info@indoqat.com"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo01"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo02"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo03"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo04"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo05"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo06"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_home_page
+msgid "logo07"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "main_job_section_image"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.indoqat_contact_us_page
+msgid "phone number"
+msgstr "رقم الهاتف"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.custom_indoqat_footer
+msgid "your email..."
+msgstr "البريد الإلكتروني..."
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.cutome_blogs_details
+msgid "youtube"
+msgstr ""
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "✅ A Culture of Transparency and Teamwork"
+msgstr "✅  ثقافة قائمة على الشفافية والعمل الجماعي"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "✅ A Growth-Oriented, Supportive Workplace"
+msgstr "✅  بيئة عمل داعمة ومحفزة للنمو المهني"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "✅ Ongoing Learning &amp; Development Opportunities"
+msgstr "✅  فرص للتعلم المستمر والتطوير"
+
+#. module: theme_indoqat
+#: model_terms:theme.ir.ui.view,arch:theme_indoqat.inherit_page_jobs
+msgid "✅ Purpose-Driven Projects with Lasting Impact"
+msgstr "✅  مشاريع ذات أثر تنموي حقيقي"

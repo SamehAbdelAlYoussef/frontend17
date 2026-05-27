@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="procurement_details_template" name="Expert Procurement Details Page">
+            <!--Offering Section-->
+            <section class="container py-5 offerings-section">
+                <div class="text-md-center mb-4">
+                    <h2 class="fw-bold">Our Offerings</h2>
+                    <p class="text-muted mx-auto " style="max-width: 1152px;">
+                        Our Expert Export Procurement Services are meticulously designed to manage the intricate complexities involved in both international and national sourcing. We handle every aspect of logistics and customs with precision and expertise.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+
+                    <!-- Card 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offering-card p-4 text-center h-100">
+                            <div class="icon-circle mx-auto mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                    <g clip-path="url(#clip0_602_3539)">
+                                        <path d="M15 26.998V16.498C15 15.835 15.2634 15.1991 15.7322 14.7303C16.2011 14.2614 16.837 13.998 17.5 13.998C18.163 13.998 18.7989 14.2614 19.2678 14.7303C19.7366 15.1991 20 15.835 20 16.498V21.998H24C25.0609 21.998 26.0783 22.4195 26.8284 23.1696C27.5786 23.9198 28 24.9372 28 25.998V26.998"
+                                              fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                              d="M0.0615244 8.84793C0.0637777 7.57418 0.34108 6.31595 0.874469 5.15926C1.40786 4.00257 2.18475 2.97472 3.15203 2.14598C4.11931 1.31724 5.25415 0.707166 6.47895 0.357474C7.70376 0.00778279 8.98963 -0.0732778 10.2487 0.119835C11.5077 0.312949 12.7101 0.775681 13.7738 1.47639C14.8375 2.1771 15.7374 3.09926 16.4118 4.1798C17.0862 5.26035 17.5193 6.4738 17.6815 7.73718C17.8437 9.00056 17.7311 10.2841 17.3515 11.4999C16.0516 11.5384 14.8178 12.0819 13.912 13.015C13.0061 13.9481 12.4995 15.1974 12.4995 16.4979V16.9359C11.1524 17.5345 9.67705 17.7869 8.20755 17.6703C6.73805 17.5537 5.32099 17.0716 4.08517 16.268C2.84935 15.4644 1.83395 14.3647 1.13125 13.0688C0.428556 11.773 0.0608392 10.3221 0.0615244 8.84793ZM8.90752 2.37193C9.59952 2.37193 10.1575 2.93193 10.1575 3.62193V4.18793C10.649 4.3011 11.104 4.53636 11.4805 4.87195C11.857 5.20754 12.1428 5.63263 12.3115 6.10793C12.3663 6.26276 12.39 6.42686 12.3814 6.59086C12.3727 6.75485 12.3318 6.91554 12.2611 7.06375C12.1903 7.21195 12.0911 7.34476 11.969 7.4546C11.8469 7.56445 11.7044 7.64917 11.5495 7.70393C11.3947 7.75869 11.2306 7.78242 11.0666 7.77376C10.9026 7.7651 10.7419 7.72423 10.5937 7.65347C10.4455 7.58271 10.3127 7.48346 10.2028 7.36137C10.093 7.23928 10.0083 7.09676 9.95352 6.94193C9.91862 6.84662 9.85553 6.7642 9.77265 6.70561C9.68976 6.64702 9.59102 6.61505 9.48952 6.61393H8.13952C8.06488 6.61523 7.99328 6.64377 7.93821 6.69418C7.88315 6.74459 7.84841 6.8134 7.84054 6.88764C7.83268 6.96188 7.85222 7.03644 7.8955 7.09727C7.93878 7.15811 8.00281 7.20102 8.07552 7.21793L10.1295 7.66593C10.7936 7.81194 11.3881 8.17961 11.8154 8.70846C12.2427 9.2373 12.4773 9.89584 12.4805 10.5757C12.4838 11.2556 12.2555 11.9164 11.8333 12.4493C11.4111 12.9822 10.8201 13.3556 10.1575 13.5079V14.0759C10.1575 14.4075 10.0258 14.7254 9.79141 14.9598C9.55699 15.1942 9.23905 15.3259 8.90752 15.3259C8.576 15.3259 8.25806 15.1942 8.02364 14.9598C7.78922 14.7254 7.65752 14.4075 7.65752 14.0759V13.5099C7.1664 13.3965 6.71179 13.1611 6.33567 12.8255C5.95955 12.4899 5.67405 12.065 5.50552 11.5899C5.39493 11.2772 5.41308 10.9334 5.55598 10.6341C5.69888 10.3348 5.95483 10.1045 6.26752 9.99393C6.58021 9.88333 6.92403 9.90148 7.22334 10.0444C7.52265 10.1873 7.75293 10.4432 7.86352 10.7559C7.89843 10.8512 7.96152 10.9337 8.0444 10.9922C8.12728 11.0508 8.22603 11.0828 8.32752 11.0839H9.48952C9.60933 11.081 9.72398 11.0346 9.81211 10.9534C9.90024 10.8722 9.95585 10.7617 9.96858 10.6425C9.9813 10.5234 9.95027 10.4036 9.88127 10.3057C9.81227 10.2077 9.71 10.1381 9.59352 10.1099L7.54152 9.65993C6.90591 9.52139 6.33818 9.16631 5.93545 8.65542C5.53272 8.14453 5.32001 7.50959 5.33372 6.85919C5.34742 6.2088 5.58668 5.58338 6.01057 5.0899C6.43446 4.59643 7.01664 4.26557 7.65752 4.15393V3.62193C7.65752 2.92993 8.21752 2.37193 8.90752 2.37193ZM14.9995 16.4979V27.9979H27.9995V25.9979C27.9995 24.9371 27.5781 23.9196 26.828 23.1695C26.0778 22.4194 25.0604 21.9979 23.9995 21.9979H19.9995V16.4979C19.9995 15.8349 19.7361 15.199 19.2673 14.7302C18.7985 14.2613 18.1626 13.9979 17.4995 13.9979C16.8365 13.9979 16.2006 14.2613 15.7318 14.7302C15.2629 15.199 14.9995 15.8349 14.9995 16.4979Z"
+                                              fill="white" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_602_3539">
+                                            <rect width="28" height="28" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h5 class="fw-bold mx-auto" style="max-width: 320px;">Cost Optimization and Reinvestment</h5>
+                            <p class="text-muted mt-2">
+                                Securing optimal pricing to reduce procurement costs, directly enabling increased capital reinvestment into sustainable African development.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offering-card p-4 text-center h-100">
+                            <div class="icon-circle mx-auto mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                          d="M10.837 6.31566C10.8941 6.21969 10.9761 6.13999 11.075 6.08458C11.1738 6.02917 11.2859 6 11.4 6C11.5141 6 11.6262 6.02917 11.725 6.08458C11.8239 6.13999 11.9059 6.21969 11.963 6.31566L15.2266 11.8106C14.9008 12.6026 14.7641 13.4561 14.8269 14.3069C14.8897 15.1576 15.1503 15.9834 15.5891 16.7222C16.0279 17.4611 16.6334 18.0937 17.3602 18.5724C18.0871 19.0512 18.9162 19.3637 19.7853 19.4863L21.7129 22.7329C21.77 22.829 21.8 22.9379 21.8 23.0488C21.8 23.1597 21.7699 23.2686 21.7127 23.3646C21.6556 23.4606 21.5734 23.5403 21.4745 23.5956C21.3756 23.651 21.2634 23.6801 21.1492 23.68H1.65011C1.53599 23.68 1.42388 23.6508 1.32505 23.5954C1.22622 23.54 1.14415 23.4603 1.0871 23.3643C1.03004 23.2683 0.999999 23.1594 1 23.0486C1 22.9378 1.03004 22.8289 1.0871 22.7329L10.837 6.31566ZM10.5867 20.2377V18.6592H12.2133V20.2377H10.5867ZM11.4 12.3422C10.9514 12.3422 10.5873 12.6958 10.5873 13.1315V16.6041C10.5873 16.8136 10.673 17.0145 10.8256 17.1626C10.9781 17.3107 11.1849 17.3939 11.4006 17.3939C11.6164 17.3939 11.8232 17.3107 11.9757 17.1626C12.1283 17.0145 12.214 16.8136 12.214 16.6041V13.1315C12.214 12.6958 11.8492 12.3422 11.4 12.3422Z"
+                                          fill="white" />
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                          d="M16.5996 13.5328C16.6009 13.3576 16.6118 13.1856 16.6325 13.0168C16.7123 12.3535 16.936 11.7173 17.287 11.1555C17.6379 10.5938 18.1071 10.121 18.6595 9.77241C19.2119 9.4238 19.8334 9.20833 20.4776 9.14203C21.1219 9.07574 21.7723 9.16033 22.3805 9.38951C22.9887 9.61868 23.539 9.98655 23.9904 10.4657C24.4418 10.9449 24.7827 11.523 24.9878 12.157C25.1929 12.7911 25.2568 13.4647 25.1748 14.1278C25.0927 14.7909 24.8669 15.4263 24.5141 15.9868L26.9996 18.553L26.0635 19.5201L23.629 17.0065C22.8609 17.6575 21.8976 18.0125 20.9039 18.0108C20.3277 18.0118 19.7572 17.8928 19.2266 17.6609C18.6997 17.4298 18.2226 17.093 17.8229 16.67C17.4232 16.2469 17.1088 15.7461 16.8982 15.1966C16.7001 14.6778 16.5988 14.125 16.5996 13.5674V13.5328ZM20.9033 16.6437C21.2945 16.6437 21.682 16.5642 22.0435 16.4096C22.405 16.255 22.7335 16.0284 23.0101 15.7427C23.2868 15.457 23.5063 15.1179 23.656 14.7447C23.8058 14.3714 23.8828 13.9714 23.8828 13.5674C23.8828 13.1634 23.8058 12.7634 23.656 12.3901C23.5063 12.0169 23.2868 11.6777 23.0101 11.3921C22.7335 11.1064 22.405 10.8798 22.0435 10.7252C21.682 10.5706 21.2945 10.491 20.9033 10.491C20.113 10.491 19.3551 10.8152 18.7964 11.3921C18.2376 11.969 17.9237 12.7515 17.9237 13.5674C17.9237 14.3833 18.2376 15.1658 18.7964 15.7427C19.3551 16.3196 20.113 16.6437 20.9033 16.6437Z"
+                                          fill="white" />
+                                </svg>
+                            </div>
+                            <h5 class="fw-bold mx-auto" style="max-width: 320px;">Compliance and De-Risking</h5>
+                            <p class="text-muted mt-2">
+                                Ensuring de-risked execution that upholds ethical standards (ESG) and protects the organization's reputation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offering-card p-4 text-center h-100">
+                            <div class="icon-circle mx-auto mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                    <path d="M17.7921 15.1663C18.9203 15.1663 19.8338 16.0809 19.8338 17.2079V22.4626C19.8338 23.0041 19.6187 23.5234 19.2358 23.9063C18.8529 24.2892 18.3336 24.5043 17.7921 24.5043H4.37543C3.83395 24.5043 3.31465 24.2892 2.93176 23.9063C2.54887 23.5234 2.33377 23.0041 2.33377 22.4626V17.2079C2.33377 16.0809 3.24843 15.1663 4.37543 15.1663H17.7921ZM24.5016 17.3783V23.6246C24.5039 23.8479 24.4207 24.0636 24.2691 24.2275C24.1175 24.3915 23.909 24.4913 23.6862 24.5065C23.4635 24.5217 23.2433 24.4511 23.0709 24.3093C22.8984 24.1675 22.7867 23.9651 22.7586 23.7436L22.7504 23.6246V17.3911C23.3258 17.5353 23.9284 17.5309 24.5016 17.3783ZM23.6266 11.7736C24.217 11.7736 24.7832 12.0081 25.2006 12.4256C25.6181 12.843 25.8526 13.4092 25.8526 13.9996C25.8526 14.59 25.6181 15.1562 25.2006 15.5736C24.7832 15.9911 24.217 16.2256 23.6266 16.2256C23.0362 16.2256 22.47 15.9911 22.0526 15.5736C21.6351 15.1562 21.4006 14.59 21.4006 13.9996C21.4006 13.4092 21.6351 12.843 22.0526 12.4256C22.47 12.0081 23.0362 11.7736 23.6266 11.7736ZM17.7874 3.49609C18.9156 3.49609 19.8291 4.41076 19.8291 5.53776V10.7913C19.8291 11.3327 19.614 11.8521 19.2311 12.2349C18.8482 12.6178 18.3289 12.8329 17.7874 12.8329H4.37077C3.82928 12.8329 3.30998 12.6178 2.92709 12.2349C2.5442 11.8521 2.3291 11.3327 2.3291 10.7913V5.53776C2.32914 5.02519 2.52199 4.53138 2.86932 4.15443C3.21666 3.77749 3.69308 3.54498 4.20393 3.50309L4.37077 3.49609H17.7874ZM23.6266 3.49959C23.8382 3.49964 24.0427 3.57638 24.202 3.71559C24.3614 3.85481 24.4649 4.04707 24.4934 4.25676L24.5016 4.37459V10.6116C23.9287 10.4596 23.3265 10.4556 22.7516 10.5999V4.37459C22.7516 4.14253 22.8438 3.91997 23.0079 3.75588C23.172 3.59178 23.3945 3.49959 23.6266 3.49959Z"
+                                          fill="white" />
+                                </svg>
+                            </div>
+                            <h5 class="fw-bold mx-auto" style="max-width: 320px;">Enhanced Project Timelines</h5>
+                            <p class="text-muted mt-2">
+                                Managing all complex, multi-modal logistics, from sourcing and quality assurance to customs clearance and last-mile delivery.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!--execution Section-->
+            <section id="execution-section" class="container py-5 execution-section">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Execution</h2>
+                </div>
+
+                <div class="execution-grid">
+                    <!-- Card 1 -->
+                    <div class="exec-card exec-card-1 border border-secondary rounded d-flex flex-column gap-3 p-3">
+                        <div class="p-3 number-box">1</div>
+                        <div>
+                            <h5 class="fw-bold">Global Sourcing and Ethical Vetting</h5>
+                            <p class="text-muted mb-0">
+                                Identifying and qualifying global materials or equipment, aligning with quality and sustainability goals.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="exec-card exec-card-2 border border-secondary rounded d-flex flex-column gap-3 p-3">
+                        <div class="p-3 number-box">2</div>
+                        <div>
+                            <h5 class="fw-bold">Strategic Negotiation and Contract Finalization</h5>
+                            <p class="text-muted mb-0">
+                                Optimizing cost and securing favorable terms through consolidated purchasing power.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Image (appears between 2 and 3 on mobile) -->
+                    <div class="exec-image text-center">
+                        <div class="exec-image-frame p-2 mx-auto">
+                            <img src="/theme_afriqat/static/src/sources/img/services/proc.webp" class="img-fluid rounded" alt="Execution Process" />
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="exec-card exec-card-3 border border-secondary rounded d-flex flex-column gap-3 p-3">
+                        <div class="p-3 number-box">3</div>
+                        <div>
+                            <h5 class="fw-bold">Integrated Logistics and Customs Management</h5>
+                            <p class="text-muted mb-0">
+                                Managing the complex journey of goods from the international supplier to the project site.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="exec-card exec-card-4 border border-secondary rounded d-flex flex-column gap-3 p-3">
+                        <div class="p-3 number-box">4</div>
+                        <div>
+                            <h5 class="fw-bold">Project Delivery and Final Reconciliation</h5>
+                            <p class="text-muted mb-0">
+                                Submitting the final verified delivery and reconciliation of all procurement activities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--   success_stories-->
+            <section class="success-stories my-5">
+                <div class="container">
+                    <div class="mt-5">
+                        <h3 class="fw-bold mb-4">Success Stories</h3>
+
+                        <div id="successCarouselProcurement" class="carousel slide" data-bs-ride="false">
+                            <div class="carousel-inner">
+
+                                <!-- SLIDE 1 -->
+                                <div class="carousel-item active">
+                                    <div class="bg-100 rounded">
+                                        <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                            <!-- TEXT -->
+                                            <div class="story-text p-4">
+                                                <h5 class="fw-bold mb-2">
+                                                    Company Name One
+                                                </h5>
+                                                <p class="mb-3">
+                                                    This is the success story description. You can write the full summary of the project
+                                                    or impact here.
+                                                </p>
+                                                <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                    <i class="fa fa-arrow-right"></i>
+                                                    <span class="ms-2">Read More</span>
+                                                </a>
+                                            </div>
+
+                                            <!-- IMAGE -->
+                                            <div class="story-image order-first order-md-last">
+                                                <img src="/theme_afriqat/static/src/sources/img/sp3.webp"
+                                                     class="img-fluid rounded-3"
+                                                     alt="Story 1" />
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- SLIDE 2 -->
+                                <div class="carousel-item">
+                                    <div class="bg-100 rounded">
+                                        <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                            <div class="story-text p-4">
+                                                <h5 class="fw-bold mb-2">
+                                                    Company Name Two
+                                                </h5>
+                                                <p class="mb-3">
+                                                    Another success story description goes here showing how your services helped a client.
+                                                </p>
+                                                <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                    <i class="fa fa-arrow-right" />
+                                                    <span class="ms-2">Read More</span>
+                                                </a>
+                                            </div>
+
+                                            <div class="story-image order-first order-md-last">
+                                                <img src="/theme_afriqat/static/src/sources/img/sp3.webp"
+                                                     class="img-fluid rounded-3"
+                                                     alt="Story 2" />
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- SLIDE 3 -->
+                                <div class="carousel-item">
+                                    <div class="bg-100 rounded">
+                                        <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                            <div class="story-text p-4">
+                                                <h5 class="fw-bold mb-2">
+                                                    Company Name Three
+                                                </h5>
+                                                <p class="mb-3">
+                                                    Add more stories if needed. Each one is a carousel-item.
+                                                </p>
+                                                <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                    <i class="fa fa-arrow-right"></i>
+                                                    <span class="ms-2">Read More</span>
+                                                </a>
+                                            </div>
+
+                                            <div class="story-image order-first order-md-last">
+                                                <img src="/theme_afriqat/static/src/sources/img/sp3.webp"
+                                                     class="img-fluid rounded-3"
+                                                     alt="Story 3" />
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- DESKTOP arrows -->
+                            <button class="rounded carousel-control-prev d-none d-md-flex"
+                                    type="button"
+                                    data-bs-target="#successCarouselProcurement"
+                                    data-bs-slide="prev">
+                                <span class="rounded carousel-control-prev-icon" />
+                            </button>
+
+                            <button class="rounded carousel-control-next d-none d-md-flex"
+                                    type="button"
+                                    data-bs-target="#successCarouselProcurement"
+                                    data-bs-slide="next">
+                                <span class="rounded carousel-control-next-icon" />
+                            </button>
+
+                            <!-- MOBILE arrows (centered below card) -->
+                            <div class="arrow-wrapper d-flex d-md-none justify-content-center mt-3">
+                                <button class="rounded carousel-control-prev rounded"
+                                        type="button"
+                                        data-bs-target="#successCarouselProcurement"
+                                        data-bs-slide="prev">
+                                    <span class="rounded carousel-control-prev-icon" />
+                                </button>
+
+                                <button class="rounded carousel-control-next rounded ms-3"
+                                        type="button"
+                                        data-bs-target="#successCarouselProcurement"
+                                        data-bs-slide="next">
+                                    <span class="rounded carousel-control-next-icon" />
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_procurement" model="theme.website.service">
+            <field name="name">Expert Procurement for Africa</field>
+            <field name="sequence">30</field>
+            <field name="view_id" ref="procurement_details_template" />
+            <field name="image_1920" type="base64" file="theme_afriqat/static/src/sources/img/services/sp3.webp" />
+            <field name="teaser">Connect with the right suppliers for your specific business needs</field>
+            <field name="description">African projects demand robust, compliant, and locally informed . Our specialized services transform supply chain complexity across the continent into competitive advantage and sustainable value.
+            </field>
+            <field name="icon"><![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="currentColor">
+                                                <path d="M12.1768 11.6924C14.7535 11.6924 16.8423 9.6036 16.8423 7.02688C16.8423 4.45017 14.7535 2.36133 12.1768 2.36133C9.60007 2.36133 7.51123 4.45017 7.51123 7.02688C7.51123 9.6036 9.60007 11.6924 12.1768 11.6924Z"/>
+                                                <path d="M15.167 20.2227H20.2225V21.2338H15.167V20.2227Z" />
+                                                <path d="M10.8335 21.6667V23.8334C10.8335 24.0249 10.9096 24.2086 11.0451 24.3441C11.1805 24.4795 11.3642 24.5556 11.5557 24.5556H23.8335C24.0251 24.5556 24.2088 24.4795 24.3442 24.3441C24.4797 24.2086 24.5557 24.0249 24.5557 23.8334V16.6112C24.5557 16.4196 24.4797 16.2359 24.3442 16.1005C24.2088 15.965 24.0251 15.8889 23.8335 15.8889H18.778V14.8273C18.778 14.6357 18.7019 14.452 18.5664 14.3166C18.431 14.1811 18.2473 14.105 18.0557 14.105C17.8642 14.105 17.6805 14.1811 17.5451 14.3166C17.4096 14.452 17.3335 14.6357 17.3335 14.8273V15.8889H15.8891V13.3034C14.6618 13.1026 13.4204 13.0011 12.1769 13C9.43444 12.9884 6.72274 13.5776 4.23241 14.7262C3.82254 14.9196 3.47676 15.2265 3.23609 15.6106C2.99543 15.9946 2.86998 16.4396 2.87464 16.8928V21.6667H10.8335ZM23.1113 23.1112H12.278V17.3334H17.3335V17.6367C17.3335 17.8283 17.4096 18.012 17.5451 18.1474C17.6805 18.2828 17.8642 18.3589 18.0557 18.3589C18.2473 18.3589 18.431 18.2828 18.5664 18.1474C18.7019 18.012 18.778 17.8283 18.778 17.6367V17.3334H23.1113V23.1112Z"/>
+                                            </svg>]]></field>
+            <field name="is_featured">True</field>
+            <field name="is_published">True</field>
+        </record>
+    </data>
+</odoo>

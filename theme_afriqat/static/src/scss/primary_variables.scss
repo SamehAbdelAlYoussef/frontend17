@@ -1,0 +1,225 @@
+// ===================================================================
+// Typography Hierarchy
+// ===================================================================
+
+$o-theme-h1-font-size-multiplier: (38 / 16); // 4rem - Hero text
+$o-theme-h2-font-size-multiplier: (32 / 16); // 3rem - Section headers
+$o-theme-h3-font-size-multiplier: (28 / 16); // 2rem - Sub-section headers
+$o-theme-h4-font-size-multiplier: (24 / 16); // 1.75rem - Card headers
+$o-theme-h5-font-size-multiplier: (20 / 16); // 1.5rem - Small headers
+$o-theme-h6-font-size-multiplier: (18 / 16); // 1.125rem - Captions
+
+// Font weights
+$o-theme-headings-font-weight: 700; // Bold headings (fixed variable name)
+$o-theme-font-weight-normal: 400; // Regular body text
+$o-theme-font-weight-medium: 500; // Medium weight text
+$o-theme-font-weight-semibold: 600; // Semi-bold text
+$o-theme-font-weight-bold: 700; // Bold text
+
+// ===================================================================
+// Website Values Palette (Theme Configuration)
+// ===================================================================
+
+$o-website-values-palettes: (
+        (
+          // === CORE CONFIGURATION ===
+                'color-palettes-name': 'AfriQat_colors',
+          // === TYPOGRAPHY ===
+          // === HEADER & NAVIGATION ===
+                'header-template': 'default', // Standard header layout
+                'header-links-style': 'default', // Clean link styling
+          // === BUTTONS ===
+                'btn-padding-y': 1rem, // Button vertical padding
+                'btn-padding-x': 1.25rem, // Button horizontal padding (generous)
+                'btn-padding-y-sm': 0.5rem, // Small button vertical padding
+                'btn-padding-x-sm': .75rem, // Small button horizontal padding
+                'btn-padding-y-lg': 1rem, // Large button vertical padding
+                'btn-padding-x-lg': 1.25rem, // Large button horizontal padding
+                'btn-border-radius': 0.5rem, // Rounded corners
+                'btn-border-radius-sm': 0.5rem, // Small button rounding
+                'btn-border-radius-lg': .5rem, // Large button rounding
+                'btn-font-weight': 500, // Medium weight button text
+          // === INPUT FIELDS ===
+                'input-padding-y': 1.5rem, // Input vertical padding
+                'input-padding-x': 1.5rem, // Input horizontal padding
+                'input-padding-y-sm': 0.75rem, // Small input vertical padding
+                'input-padding-x-sm': 1rem, // Small input horizontal padding
+                'input-padding-y-lg': 0.75rem, // Large input vertical padding
+                'input-padding-x-lg': 1rem, // Large input horizontal padding
+                'input-border-radius': 0.5rem, // Pill-shaped inputs (42px)
+          // === DISPLAY SIZES ===
+                'display-1-font-size': 2.5rem, // Largest display text (40px)
+                'display-2-font-size': 2rem, // Second display text (32px)
+                'display-3-font-size': 1.75rem, // Third display text (28px)
+                'display-4-font-size': 1.5rem, // Fourth display text (24px)
+                'display-5-font-size': 1.25rem, // Fifth display text (20px)
+                'display-6-font-size': 1.125rem, // Smallest display text (18px)
+          // === FOOTER ===
+                'footer-template': 'default', // Standard footer layout
+                'footer-scrolltop': true, // Show scroll-to-top button
+          // === LINKS ===
+                'link-underline': 'never', // Never underline links
+        ),
+);
+
+// ===================================================================
+// Theme Color Palette Configuration
+// ===================================================================
+//
+// STANDARDIZED COLOR SYSTEM: o-color-1 through o-color-5
+// This follows Odoo's design system standards for consistent theming
+// ===================================================================
+
+$o-color-palettes: map-merge($o-color-palettes, (
+        'AfriQat_colors': (
+                'o-color-1': #2C5D4A, // Primary brand blue (AfriQat Center primary)
+                'o-color-2': #F5CA3E, // Secondary orange (action/accent color)
+                'o-color-3': #F6F4F0, // Light beige backgrounds (warm neutral)
+                'o-color-4': #ffffff, // Pure white (content cards, main background)
+                'o-color-5': #191A19, // Dark slate (body text, headings)
+                'menu': 1, // Use o-color-1 for menu
+                'footer': 1, // Use o-color-1 for footer
+                'copyright': 5, // Use o-color-5 for copyright text
+        ),
+));
+
+// ===================================================================
+// Extended Color System (For advanced styling)
+// ===================================================================
+
+$o-white: #FFFFFF !default;
+$o-black: #191A19 !default;
+
+// Gray scale palette
+$o-gray-100: #F9FAFB !default;
+$o-gray-200: #eeeeee !default;
+$o-gray-300: #d8dadd !default;
+$o-gray-400: #9a9ca5 !default;
+$o-gray-500: #7c7f89 !default;
+$o-gray-600: #5f636f !default;
+$o-gray-700: #374151 !default;
+$o-gray-800: #1F2937 !default;
+$o-gray-900: #393939 !default;
+
+// Status colors
+$o-success: #94E9B8 !default;
+$o-info: #6AB5FB !default;
+$o-warning: #FBB56A !default;
+$o-danger: #b83232 !default;
+$light: #eeeeee !default;
+$dark: #000000 !default;
+
+// ===================================================================
+// Font Configuration
+// ===================================================================
+//
+// IMPORTANT: Use Odoo's font system instead of @import statements!
+// - The 'url' field automatically loads the font from Google Fonts
+// - No need for @import url('https://fonts.googleapis.com/...')
+// - This integrates properly with Odoo's theme system
+// ===================================================================
+
+$o-theme-font-configs: map-merge((
+        'Inter': (
+                'family': ('Inter', sans-serif),
+                'url': 'Inter:100,200,300,400,500,600,700,800,900&display=swap',
+                'properties': (
+                        'base': (
+                                'font-size-base': 1rem,
+                                'line-height-base': 1.5,
+                        ),
+                ),
+        ),
+        'IBM Plex Sans Arabic': (
+                'family': ('IBM Plex Sans Arabic', sans-serif),
+                'url': 'IBM Plex Sans Arabic:100,200,300,400,500,600,700&display=swap',
+                'properties': (
+                        'base': (
+                                'font-size-base': 1rem,
+                                'line-height-base': 1.5,
+                        ),
+                ),
+        ),
+        'Almarai': (
+                'family': ('Almarai', sans-serif),
+                'url': 'Almarai:300,400,700,900&display=swap',
+                'properties': (
+                        'base': (
+                                'font-size-base': 1rem,
+                                'line-height-base': 1.5,
+                        ),
+                ),
+        ),
+        'Cairo': (
+                'family': ('Cairo', sans-serif),
+                'url': 'Cairo:200,300,400,500,600,700,800,900,1000&display=swap',
+                'properties': (
+                        'base': (
+                                'font-size-base': 1rem,
+                                'line-height-base': 1.5,
+                        ),
+                ),
+        ),
+), $o-theme-font-configs);
+
+// ===================================================================
+// Typography Hierarchy
+// ===================================================================
+
+// Define heading sizes for AfriQat Center theme
+$o-theme-h1-font-size-multiplier: (38 / 16); // ~4rem - Large hero text
+$o-theme-h2-font-size-multiplier: (32 / 16); // ~3rem - Section headers
+$o-theme-h3-font-size-multiplier: (28 / 16); // ~2rem - Sub-section headers
+$o-theme-h4-font-size-multiplier: (24 / 16); // ~1.75rem - Feature titles
+$o-theme-h5-font-size-multiplier: (20 / 16); // ~1.5rem - Small headers
+$o-theme-h6-font-size-multiplier: (18 / 16); // ~1.125rem - Captions
+
+// Font weights
+$o-theme-headings-font-weight: 700; // Bold headings
+$o-theme-font-weight-normal: 400; // Regular body text
+$o-theme-font-weight-medium: 500; // Medium weight text
+$o-theme-font-weight-semibold: 600; // Semi-bold text
+$o-theme-font-weight-bold: 700; // Bold text
+
+// ===================================================================
+// Custom Variables for AfriQat Center Sections
+// ===================================================================
+
+// Section spacing
+$AfriQat-section-padding-y: 5rem; // Generous vertical section padding
+$AfriQat-section-padding-y-sm: 3rem; // Mobile section padding
+
+// Hero section
+$AfriQat-hero-min-height: 600px; // Hero section minimum height
+$AfriQat-hero-padding-top: 6rem; // Top padding for hero content
+
+// Feature cards
+$AfriQat-feature-card-padding: 2rem; // Feature card internal padding
+$AfriQat-feature-icon-size: 3.5rem; // Feature icon size
+
+// CTA buttons specific styling
+$AfriQat-cta-btn-shadow: 0 4px 14px 0 rgba(32, 122, 183, 0.25); // Primary button shadow
+$AfriQat-cta-btn-hover-shadow: 0 8px 25px 0 rgba(32, 122, 183, 0.35); // Hover shadow
+// ===================================================================
+// Component-Specific Variables
+// ===================================================================
+
+// Cards
+$AfriQat-card-border-radius: 1rem; // Card border radius
+$AfriQat-card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+$AfriQat-card-hover-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15), 0 10px 20px -5px rgba(0, 0, 0, 0.08);
+
+// Gradients (for backgrounds and effects)
+$AfriQat-primary-gradient: linear-gradient(135deg, #207AB7 0%, #1A6594 100%);
+$AfriQat-hero-gradient: linear-gradient(135deg, #F6F4F0 0%, #e8e6e2 100%);
+
+// Animation timing
+$AfriQat-transition-base: all 0.3s ease-in-out;
+$AfriQat-transition-slow: all 0.5s ease-in-out;
+
+// ===================================================================
+// Background Shapes
+// ===================================================================
+
+$o-bg-shapes: change-shape-colors-mapping('web_editor', 'Wavy/21', (2: 1));
+$o-bg-shapes: change-shape-colors-mapping('web_editor', 'Bold/07_001', (2: 3));

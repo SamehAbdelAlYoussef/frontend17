@@ -1,0 +1,2452 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* theme_tawridat
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e-20250519\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-11 09:08+0000\n"
+"PO-Revision-Date: 2025-06-11 12:12+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.0.1\n"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "00:00 am to 00:00 am"
+msgstr "من 8:00 صباحاً إلى 9:00 مساءً"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid ""
+"<i class=\"fa fa-linkedin text-linkedin\" style=\"color: black !important; font-size: 32px\" aria-"
+"label=\"LinkedIn\" title=\"LinkedIn\"/>"
+msgstr ""
+"<i class=\"fa fa-linkedin text-linkedin\" style=\"color: black !important; font-size: 32px\" aria-"
+"label=\"لينكدإن\" title=\"لينكدإن\"/>"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid ""
+"<i class=\"fa fa-twitter text-twitter share_postes_links\" style=\"color: black !important; font-size: "
+"32px\" aria-label=\"Twitter\" title=\"Twitter\"/>"
+msgstr ""
+"<i class=\"fa fa-twitter text-twitter share_postes_links\" style=\"color: black !important; font-size: "
+"32px\" aria-label=\"تويتر\" title=\"تويتر\"/>"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid ""
+"<i class=\"fa fa-youtube text-youtube\" style=\"color: black !important; font-size: 32px\" aria-"
+"label=\"youtube\" title=\"youtube\"/>"
+msgstr ""
+"<i class=\"fa fa-youtube text-youtube\" style=\"color: black !important; font-size: 32px\" aria-"
+"label=\"يوتيوب\" title=\"يوتيوب\"/>"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_hide_pager_ul
+msgid ""
+"<i style=\"width: 5.5px; height: 11px\" class=\"bi pe-2 fs-5 bi-caret-left-fill\"/>\n"
+"            pref"
+msgstr ""
+"<i style=\"width: 5.5px; height: 11px\" class=\"bi pe-2 fs-5 bi-caret-left-fill\"/>\n"
+"            السابق"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid ""
+"<option value=\"\" selected=\"selected\">\n"
+"                              Your question relates to\n"
+"                            </option>"
+msgstr ""
+"<option value=\"\" selected=\"selected\">\n"
+"                              سؤالك يتعلق بـ\n"
+"                            </option>"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid ""
+"<span class=\"fa fa-check-circle\"/>\n"
+"                          Thank you for contacting us"
+msgstr ""
+"<span class=\"fa fa-check-circle\"/>\n"
+"                          شكراً لتواصلك معنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"<span class=\"p-0 d-none d-md-inline fs-2 m-0 fw-bolder d-inline text-center\">•</span>\n"
+"                          Shoes that suit every taste."
+msgstr "الأحذية التي تلائم كل الأذواق."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"<span class=\"p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center\">•</span>\n"
+"                          Accessories that add a unique touch to your look."
+msgstr "الإكسسوارات التي تضيف لمسة فريدة على مظهرك."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"<span class=\"p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center\">•</span>\n"
+"                          Clothing that suits every occasion."
+msgstr "الملابس التي تتوافق مع كل المناسبات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"<span class=\"p-0 fs-2 m-0 d-none d-md-inline fw-bolder d-inline text-center\">•</span>\n"
+"                          High-quality fabrics and textiles for manufacturers\n"
+"                          and lovers of handcrafted design."
+msgstr "الأقمشة والمنسوجات عالية الجودة للمصنعين ومحبي التصميم اليدوي."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_posts_template_snippet
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.faQs
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.partners
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.testimonials
+msgid "A Dynamic content can't be edited from here!"
+msgstr "محتوى ديناميكي لا يمكن تعديله من هنا!"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "A track record of success"
+msgstr "سجل حافل بالنجاحات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "About us"
+msgstr "من نحن"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Accurate planning, cost estimating, and<br class=\"d-block d-md-none\"/>\n"
+"                    value engineering services to ensure<br class=\"d-block d-md-none\"/>\n"
+"                    optimal design and reduce costs and risks<br class=\"d-block d-md-none\"/>\n"
+"                    prior to construction."
+msgstr ""
+"نقدم خدمات تخطيط دقيقة، وتقدير التكاليف، وهندسة القيمة لضمان تصميم مثالي وتقليل التكاليف والمخاطر قبل "
+"البناء."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Accurate supervision <br class=\"d-block d-md-none\"/>\n"
+"                        to ensure the optimal\n"
+"                        <br class=\"d-block d-md-none\"/>success of your<br class=\"d-block d-md-"
+"none\"/>\n"
+"                        project"
+msgstr "إشراف دقيق لضمان النجاح الأمثل لمشروعك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Additional components: Wires, connectors, and energy\n"
+"                        monitoring systems."
+msgstr "مكونات إضافية: أسلاك، موصلات، وأنظمة مراقبة الطاقة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Advanced diagnostic equipment."
+msgstr "أجهزة تشخيص متطورة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Advanced laboratory equipment."
+msgstr "معدات مختبرات متقدمة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Africa"
+msgstr "أفريقيا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.conntainer_blogs
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.navbar_nav
+msgid "All Blogs"
+msgstr "جميع المدونات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"All medical supplies that ensure comprehensive\n"
+"                            medical care for patients."
+msgstr "كافة المستلزمات الطبية التي تضمن تقديم خدمة رعاية طبية متكاملة للمرضى."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Arts and crafts materials: To stimulate students'\n"
+"                            creativity and innovation."
+msgstr "مواد الفنون والحرف اليدوية: لتحفيز إبداع الطلاب وابتكارهم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Asia"
+msgstr "آسيا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"At Tawridat, we leverage our expertise and global\n"
+"                        network to offer diverse services and products in\n"
+"                        construction, technology, and sustainable solutions. We\n"
+"                        strive to provide the best for our customers and\n"
+"                        partners worldwide."
+msgstr ""
+"في توريدات... نستفيد من خبراتنا وشبكتنا العالمية لتقديم مجموعة متنوعة من الخدمات والمنتجات في مجالات "
+"الإنشاءات والتكنولوجيا والحلول المستدامة. نسعى جاهدين لتقديم الأفضل لعملائنا وشركائنا في جميع أنحاء "
+"العالم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.testimonials
+msgid ""
+"At Tawridat, we pride ourselves on providing solutions that enable\n"
+"              businesses to achieve unparalleled success. But don't just take\n"
+"              our word for it—read what our valued customers say about their\n"
+"              experiences."
+msgstr ""
+"في توريدات، نفخر بتقديم حلول تمكّن الشركات من تحقيق نجاح لا مثيل له. ولكن لا تكتفِ بما نقوله عن شركتنا،"
+"اقرأ بنفسك ما يقوله مستخدمونا الكرام عن تجربتهم مع توريدات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"At Tawridat... we offer a comprehensive range of\n"
+"                      construction and contracting solutions. Experts in the\n"
+"                      construction field develop our solutions to suit your next\n"
+"                      project and meet all its needs."
+msgstr ""
+"في توريدات... نقدم لك مجموعة متكاملة من حلول البناء والمقاولات. تأتي حلولنا من قبل خبراء في مجال "
+"الإنشاءات والمقاولات لتناسب مشروعك القادم،وتلبي جميع احتياجاته."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Beverages: A wide range of international beverages."
+msgstr "المشروبات: تشكيلة واسعة من المشروبات العالمية."
+
+#. module: theme_tawridat
+#: model:ir.model,name:theme_tawridat.model_blog_blog
+msgid "Blog"
+msgstr "المدونة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.navbar_nav
+msgid "Blog categories"
+msgstr "تصنيف المدونات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_posts_template_snippet
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.conntainer_blogs
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Blogs"
+msgstr "المدونات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Books and educational materials: Suitable for all\n"
+"                            grade levels."
+msgstr "الكتب والمواد التعليمية: التي تتناسب مع كافة المستويات الدراسية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Build your vision with Tawridat"
+msgstr "ابن رؤيتك مع توريدات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Building &amp; Contracting"
+msgstr "البناء والمقاولات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Building an <br class=\"d-block d-lg-none\"/>\n"
+"                      Environmentally <br class=\"d-block d-lg-none\"/>Friendly\n"
+"                      Future"
+msgstr "بناء مستقبل صديق للبيئة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Building and Contracting Solutions"
+msgstr "حلول البناء والمقاولات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Business solutions to meet all your needs"
+msgstr "حلول تجارية تلبي جميع احتياجاتك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Charge controllers: Regulate the flow of electricity\n"
+"                        between the panels and batteries."
+msgstr "أجهزة التحكم بالشحن: تنظم تدفق الكهرباء بين الألواح والبطاريات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Choosing the right solutions"
+msgstr "اختيار الحلول المناسبة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Classroom furniture: To increase student comfort and\n"
+"                            enhance concentration."
+msgstr "أثاث الفصول الدراسية: لزيادة راحة الطلاب وتعزيز تركيزهم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Clean water is essential to health. Therefore, Tawridat is\n"
+"                      committed to providing innovative solutions that meet the\n"
+"                      needs of communities and industries by offering a range of\n"
+"                      filtration systems, purification equipment, and\n"
+"                      sanitation..."
+msgstr ""
+"المياه النظيفة ضرورية للصحة. لذلك، تلتزم توريدات بتوفير حلول مبتكرة تلبي احتياجات المجتمعات والصناعات "
+"من خلال تقديم مجموعة من أنظمة الترشيح، معدات التنقية، وحلول الصرف الصحي..."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Collaborative approach: We work with you to ensure your\n"
+"                        vision and goals are achieved."
+msgstr "نهج تعاوني: نعمل معاك لضمان تحقيق رؤيتك وهدفك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Committed to supporting sustainable development in Africa\n"
+"                      by sourcing ethical resources, promoting fair trade\n"
+"                      practices, and empowering local communities."
+msgstr ""
+"ملتزمون بدعم التنمية المستدامة في أفريقيا من خلال توفير موارد أخلاقية، تعزيز ممارسات التجارة العادلة، "
+"وتمكين المجتمعات المحلية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Company name"
+msgstr "اسم الشركة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Complete project management: permits, scheduling,\n"
+"                        budgeting, and quality control."
+msgstr "الإدارة الكاملة للمشاريع: التصاريح، الجدولة، الميزانية، وضبط الجودة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Comprehensive and integrated management of your project\n"
+"                      from start to finish"
+msgstr "إدارة شاملة ومتكاملة لمشروعك من البداية للنهاية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Concrete: Pouring concrete to form structural elements\n"
+"                          such as foundations, columns, beams, slabs, and\n"
+"                          ceilings."
+msgstr "الخرسانة: صب الخرسانة لتشكيل العناصر الإنشائية مثل الأساسات، الأعمدة، الجسور، البلاطات، والأسقف."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Construction Management"
+msgstr "لأننا نتواصل معك بمنتهى الشفافية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Construction and Building Solutions"
+msgstr "حلول البناء والتشييد"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Construction management"
+msgstr "إدارة الإنشاءات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Construction management."
+msgstr "إدارة البناء."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.contact_us
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Contact Us"
+msgstr "تواصل معنا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Continuous progress is the key to success in today's\n"
+"                    fast-paced digital world. Tawridat empowers your digital\n"
+"                    transformation with innovative solutions that streamline\n"
+"                    operations, enhance customer experiences, and drive growth.\n"
+"                    No matter your industry or the challenges you face, our team\n"
+"                    of experienced developers and designers is dedicated to\n"
+"                    providing customized digital solutions that meet your unique\n"
+"                    needs. Join us to achieve leadership in the global digital\n"
+"                    market through the following services:"
+msgstr ""
+"التقدم المستمر هو مفتاح النجاح في العالم الرقمي السريع اليوم. تمكّنك توريدات من التحول الرقمي من خلال "
+"حلول مبتكرة تبسط العمليات، تعزز تجارب العملاء، وتدفع النمو. بغض النظر عن مجالك أو التحديات التي "
+"تواجهها، فريقنا من المطورين والمصممين ذوي الخبرة مكرس لتقديم حلول رقمية مخصصة تلبي احتياجاتك الفريدة. "
+"انضم إلينا لتحقيق الريادة في السوق الرقمية العالمية من خلال الخدمات التالية:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Contracting and Building Solutions"
+msgstr "حلول البناء والمقاولات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_footer
+msgid "Custom Footer"
+msgstr "تذييل مخصص"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Custom Software Development"
+msgstr "تطوير البرمجيات المخصصة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Customer satisfaction is our primary goal, so we adopt a\n"
+"                        collaborative approach based on a deep understanding of\n"
+"                        your needs while providing solutions that meet all your\n"
+"                        requirements."
+msgstr ""
+"يمثل هدفنا الأساسي في رضاء العميل، لذلك نتبنى نهجاً تعاونيا يستند للفهم العميق لاحتياجاتك، مع تقديم "
+"حلول تلبي كل متطلباتك."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Customer-centered approach"
+msgstr "نهج يركز على العميل"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.testimonials
+msgid ""
+"Customer<br class=\"d-md-none\"/>\n"
+"              Testimonials - See <br class=\"d-md-none\"/>\n"
+"              How Our Clients <br class=\"d-md-none\"/>Perceive Us!"
+msgstr "تعرف على ما يقوله الناس عن توريدات!"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Customers First: We put our customers' needs first."
+msgstr "العملاء أولاً: نضع احتياجات عملائنا على قمة أولويتنا."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Customized solutions: tailored to meet and meet the\n"
+"                      diverse needs of our clients."
+msgstr "حلول متخصصة: تلائم احتياجات العملاء المتنوعة وتلبيها."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Customs Clearance and Compliance"
+msgstr "التخليص الجمركي والامتثال"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Design and Build"
+msgstr "التصميم والبناء"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Design and construction"
+msgstr "التصميم والبناء"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Design and construction."
+msgstr "لأننا نمتلك سجلاً حافلاً بالإنجازات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Designing custom software solutions to improve\n"
+"                          processes, automate workflows, and increase business\n"
+"                          efficiency."
+msgstr "تصميم حلول برمجية مخصصة لتحسين العمليات، أتمتة سير العمل، وزيادة كفاءة الأعمال."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Detailed Cost Estimate: A clear understanding of budget\n"
+"                      requirements."
+msgstr "تقدير تفصيلي للتكاليف: فهم واضح لمتطلبات الميزانية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Digital Marketing Services"
+msgstr "خدمات التسويق الرقمي"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Digital Marketing Services:"
+msgstr "خدمات التسويق الرقمي:"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Digital Solutions"
+msgstr "الحلول الرقمية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Discover our solutions"
+msgstr "اكتشف خدماتنا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_post_short_customize
+msgid "Discover the Latest Insights and Key Perspectives with Us!"
+msgstr "اكتشف معنا أحدث الرؤى وأبرز الأراء!"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid ""
+"Do you have a question or need support? Our Supply team is\n"
+"                    ready to answer all your questions and provide the\n"
+"                    assistance you need. Contact us via phone, email, or the\n"
+"                    contact form... We'll be happy to serve you."
+msgstr ""
+"لديك استفسار أو بحاجة إلى دعم؟ فريق توريدات على أتم الاستعداد للإجابة عن كل استفساراتك وتقديم المساعدة "
+"التي تحتاج إليها. \n"
+"تواصل معنا عبر الهاتف أو البريد الإلكتروني أو نموذج الاتصال... سنكون سعداء بخدمتك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.faQs
+msgid ""
+"Do you have questions about our services, supply chain, or\n"
+"              ordering process? We've collected the most frequently asked\n"
+"              questions with clear answers to help you easily find the\n"
+"              information you need. If you don't find your answer here, don't\n"
+"              hesitate to get in touch!"
+msgstr ""
+"هل لديك استفسارات حول خدماتنا، طرق التوريد، أو آلية الطلب؟ لقد جمعنا لك أكثر الأسئلة شيوعًا مع إجابات "
+"واضحة لمساعدتك في العثور على المعلومات التي تحتاجها بسهولة. إذا لم تجد إجابتك هنا، لا تتردد في التواصل "
+"معنا!"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "ERP implementation &amp; integration"
+msgstr "تنفيذ ودمج أنظمة تخطيط موارد المؤسسات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Early cost estimates: To reduce financial surprises\n"
+"                          during implementation."
+msgstr "تقديرات مبكرة للتكاليف: لتقليل المفاجآت المالية خلال التنفيذ."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Education"
+msgstr "تجهيز المؤسسات التعليمية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Education is the cornerstone of a prosperous future. We're\n"
+"                      committed to providing educational institutions with the\n"
+"                      best equipment and supplies. We offer comprehensive\n"
+"                      solutions that help create inspiring learning\n"
+"                      environments..."
+msgstr ""
+"التعليم هو حجر الأساس لمستقبل مزدهر. نحن ملتزمون بتوفير أفضل المعدات والمستلزمات للمؤسسات التعليمية. "
+"نقدم حلولاً شاملة تساعد في خلق بيئات تعليمية ملهمة..."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Educational programs and e-learning: To provide\n"
+"                            interactive educational materials."
+msgstr "البرامج التعليمية والتعلم الإلكتروني: توفير مواد تعليمية تفاعلية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Effective, cost-effective solutions: An extensive\n"
+"                        network of suppliers to ensure the best prices."
+msgstr "حلول اقتصادية فعّالة: شبكة واسعة من الموردين لضمان أفضل الأسعار."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Energy-efficient design techniques: To reduce energy\n"
+"                        consumption and carbon emissions."
+msgstr "تقنيات تصميم موفرة للطاقة: لتقليل استهلاك الطاقة والانبعاثات الكربونية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Enter your email address"
+msgstr "أدخل عنوان بريدك الإلكتروني"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Enter your message here..."
+msgstr "أدخل رسالتك هنا..."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Equipping educational institutions"
+msgstr "تجهيز المؤسسات التعليمية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Equipping your medical facilities with the latest\n"
+"                          equipment and technologies"
+msgstr "تجهيز منشآتك الطبية بأحدث المعدات والتقنيات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Essential ingredients that restaurants and cafes may\n"
+"                        need in bulk."
+msgstr "المكونات الأساسية التي قد تحتاجها المطاعم والمقاهي بالجملة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.faQs
+msgid "Everything You Need to Know About Our Services"
+msgstr "كل ما تحتاج إلى معرفته عن خدماتنا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.faQs
+msgid "FAQs"
+msgstr "الأسئلة الشائعة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Facebook"
+msgstr "فيسبوك"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Fashion and Accessories"
+msgstr "الأزياء والإكسسوارات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Fashion and accessories"
+msgstr "الأزياء والإكسسوارات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Faster delivery: Overlapping the design and\n"
+"                          construction phases to accelerate completion without\n"
+"                          compromising quality."
+msgstr "تسليم أسرع: تداخل مراحل التصميم والبناء لتسريع الإنجاز دون التأثير على الجودة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Feasibility Study: Evaluating the project's challenges and\n"
+"                      opportunities."
+msgstr "دراسة الجدوى: تقييم تحديات وفرص المشروع."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Filtration Systems: Remove contaminants and\n"
+"                            impurities from water."
+msgstr "أنظمة الترشيح: إزالة الملوثات والشوائب من المياه."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on Facebook"
+msgstr "تابعنا على فيسبوك"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on GitHub"
+msgstr "تابعنا على جيت هب"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on Instagram"
+msgstr "تابعنا على إنستغرام"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on Linkedin"
+msgstr "تابعنا على لينكدإن"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on TikTok"
+msgstr "تابعنا على تيك توك"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on X"
+msgstr "تابعنا على إكس"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_social_links
+msgid "Follow us on Youtube"
+msgstr "تابعنا على يوتيوب"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Food and Beverage Industry"
+msgstr "صناعة الأغذية والمشروبات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Furniture: Indoor and outdoor, to suit all tastes."
+msgstr "الأثاث: داخلي وخارجي ويناسب كل الأذواق."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "General Contracting"
+msgstr "المقاولات العامة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "General contracting"
+msgstr "المقاولات العامة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "General contracting."
+msgstr "لأننا نتبع نهجاً يركز على العميل."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.contact_us
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Get a Free Consultation"
+msgstr "استشرنا مجاناً"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.customize_header_call_to_action
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Get a free Consultation"
+msgstr "احصل على استشارة مجانية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Get in touch with us"
+msgstr "تواصل معنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Gifts and souvenirs: Innovative gifts for all\n"
+"                            occasions."
+msgstr "الهدايا والتذكارات: هدايا مبتكرة تلائم كل المناسبات."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Global Trade <br class=\"d-md-none\"/>\n"
+"                    and Digital<br class=\"d-md-none\"/>\n"
+"                    Expertise Under<br class=\"d-md-none\"/>\n"
+"                    One Roof"
+msgstr ""
+"التجارة العالمية<br class=\"d-md-none\"/>\n"
+"                    والخبرة الرقمية<br class=\"d-md-none\"/>\n"
+"                    تحت سقف واحد"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Guaranteed Purity and Quality with Water Solutions\n"
+"                          from Tawridat"
+msgstr "نقدم مجموعة من الحلول لضمان الوصول إلى مياه نظيفة وآمنة للاستخدامات المختلفة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Healthcare"
+msgstr "الرعاية الصحية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"High-efficiency photovoltaic solar panels: To boost\n"
+"                        energy production."
+msgstr "ألواح شمسية كهروضوئية عالية الكفاءة: لتعزيز إنتاج الطاقة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Home"
+msgstr "الرئيسية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Home &amp; Lifestyle"
+msgstr "المنزل ونمط الحياة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Home decor: Pottery, sculptures, paintings, and\n"
+"                            ceramic accessories."
+msgstr "الديكور المنزلي: أواني، منحوتات، لوحات، وإكسسوارات خزفية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Homeware: Kitchenware, furnishings, and household\n"
+"                            items."
+msgstr "الأدوات المنزلية: أدوات المطبخ، مفروشات، ومستلزمات منزلية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"If you're struggling to keep up\n"
+"                      <br class=\"d-block d-md-none\"/>\n"
+"                      with the rapid pace of<br class=\"d-block d-md-none\"/>\n"
+"                      technological change, if you need to streamline operations\n"
+"                      and <br class=\"d-block d-md-none\"/>improve customer\n"
+"                      experiences, or<br class=\"d-block d-md-none\"/>\n"
+"                      if you need to increase revenue,<br class=\"d-block d-md-none\"/>\n"
+"                      then you need Tawridat's digital<br class=\"d-block d-md-none\"/>\n"
+"                      chain solutions."
+msgstr ""
+"إذا كنت تكافح لمواكبة الوتيرة السريعة للتغير التكنولوجي... إذا كنت تحتاج إلى تبسيط العمليات وتحسين "
+"تجارب العملاء... إذا كنت تحتاج إلى زيادة الإيرادات... فأنت بحاجة إلى حلول توريدات الرقمية...\n"
+"تعمل حلولنا الرقمية على تمكين أعمالك من خلال تكنولوجيا مصممة خصيصا تدفعك للابتكار،وتحقق لك نتائج مبهرة."
+
+#. module: theme_tawridat
+#: model:ir.model.fields,field_description:theme_tawridat.field_blog_blog__image
+msgid "Image"
+msgstr "صورة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Implementing modern technology solutions can be\n"
+"                            complex, so we provide the expertise and support to\n"
+"                            ensure they operate smoothly and efficiently."
+msgstr ""
+"تطبيق الحلول التقنية الحديثة قد يكون أمراً معقداً، لذلك نوفر لك الخبرة والدعم لضمان تشغيلها بسلاسة "
+"وكفاءة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Innovation: We believe continuous development and\n"
+"                        creativity are the keys to success in any business."
+msgstr "الابتكار: نؤمن بأن التطوير المستمر والإبداع هما مفتاحا النجاح في أي عمل."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Innovative Clean Water Solutions"
+msgstr "حلول مبتكرة للمياه النقية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Innovative Pure <br class=\"d-block d-md-none\"/>\n"
+"                          Water Solutions"
+msgstr "نقاء وجودة مضمونة مع حلول المياه من توريدات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Innovative Pure Water Solutions"
+msgstr "حلول المياه النقية المبتكرة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Innovative digital solutions to boost your business"
+msgstr "حلول رقمية مبتكرة لتحسين أعمالك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Innovative-Pure-Water"
+msgstr "حلول المياه النقية المبتكرة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Integrated Digital Solutions"
+msgstr "حلول رقمية متكاملة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Integrated solutions <br class=\"d-block d-md-none\"/>\n"
+"                        to accelerate your<br class=\"d-block d-md-none\"/>\n"
+"                        project<br class=\"d-block d-md-none\"/>\n"
+"                        implementation<br class=\"d-block d-md-none\"/>\n"
+"                        efficiently and\n"
+"                        <br class=\"d-block d-md-none\"/>effectively"
+msgstr "حلول متكاملة لتسريع تنفيذ مشروعك بكفاءة وفعالية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Integrating disparate systems"
+msgstr "تكامل الأنظمة المتفرقة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Inverters developed using the latest technologies: to\n"
+"                        facilitate the conversion of electrical current from\n"
+"                        solar panels into usable current."
+msgstr ""
+"محولات طورت باستخدام أحدث التقنيات: لتسهيل تحويل التيار الكهربائي من الألواح الشمسية إلى تيار قابل "
+"للاستخدام."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Investing in Education to create a brighter future"
+msgstr "الاستثمار في التعليم... أساس المستقبل المشرق"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Keeping up with innovations is a significant\n"
+"                            challenge with the constant advancement of\n"
+"                            technology. At Tawridat, we help you adopt new\n"
+"                            technologies before your competitors."
+msgstr ""
+"تعتبر مواكبة الابتكارات تحدياً كبيراً مع التطور التكنولوجي المستمر، ولذلك نساعدك في توريدات على تبني "
+"التقنيات الجديدة قبل منافسيك."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Keeping up with the trends"
+msgstr "مواكبة أحدث الاتجاهات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Leading the shift Toward a Sustainable Future"
+msgstr "قيادة التغيير نحو مستقبل مستدام"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Leveraging Turkey's unique location as a bridge between\n"
+"                      East and West to source high-quality textiles, apparel,\n"
+"                      and handicrafts, enriching our offerings and providing\n"
+"                      diverse options for our customers."
+msgstr ""
+"الاستفادة من الموقع الفريد لتركيا كجسر بين الشرق والغرب لتوفير منسوجات، ملابس، ومنتجات حرفية عالية "
+"الجودة، مما يثري عروضنا ويوفر خيارات متنوعة لعملائنا."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "LinkedIn"
+msgstr "لينكدإن"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Logistics and Transport"
+msgstr "الخدمات اللوجستية والنقل"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.conntainer_blogs
+msgid ""
+"Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod\n"
+"            tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim\n"
+"            veniam, quis nostrum exercitationem ullam corporis suscipit\n"
+"            laboriosLorem ipsum dolor sit amet, consectetur adipisci elit."
+msgstr ""
+"لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسكي إليت، سيد إيوسمود تيمبور إنسيدونت أوت لابوري إت "
+"دولوري ماجنا أليكوا. أوت إنيم أد مينيم فينيام، كويس نوسترام إكسيرسيتاشيونيم يولام كوربوريس سوسكيبيت "
+"لابوريوس. لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسكي إليت."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Luxury food products to <br class=\"d-block d-md-none\"/>\n"
+"                      meet your commercial <br class=\"d-block d-md-none\"/>\n"
+"                      needs"
+msgstr ""
+"منتجات غذائية فاخرة<br class=\"d-block d-md-none\"/>\n"
+"                      تلبي احتياجاتك التجارية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Main Content Area"
+msgstr "منطقة المحتوى الرئيسية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Managing implementation and maintenance"
+msgstr "إدارة التنفيذ والصيانة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Many companies struggle with legacy systems that\n"
+"                            lead to inefficiency. At Tawridat, we offer\n"
+"                            solutions that help you seamlessly integrate your\n"
+"                            systems."
+msgstr ""
+"تعاني عديداً من الشركات من الأنظمة القديمة التي تؤدي إلى ضعف الكفاءة، لذلك نقدم لك في توريدات حلول "
+"تساعدك على ربط أنظمتك بسلاسة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Market Research &amp; Analysis"
+msgstr "أبحاث وتحليل السوق"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Middle East"
+msgstr "الشرق الأوسط"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Modern designs and high-quality materials to suit all\n"
+"                        tastesWe offer you a style and designs that reflect your\n"
+"                        personality... Our products cover a wide range of\n"
+"                        styles, preferences, and occasions:"
+msgstr ""
+"تصاميم عصرية ومواد عالية الجودة تناسب جميع الأذواق. نقدم لك أسلوبًا وتصاميم تعكس شخصيتك... تغطي "
+"منتجاتنا مجموعة واسعة من الأنماط، التفضيلات، والمناسبات:"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Mounting systems: Secure and reliable mounting solutions\n"
+"                        for surfaces and floors."
+msgstr "أنظمة التثبيت: حلول تثبيت آمنة وموثوقة للأسطح والأرضيات."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Opening hours"
+msgstr "ساعات العمل"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_post_short_customize
+msgid "Our Blogs"
+msgstr "مدوناتنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Our Constructionand Building Solutions"
+msgstr "حلولنا في البناء والمقاولات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Our Digital Solutions"
+msgstr "حلولنا الرقمية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Our Mission: <br class=\"d-md-none\"/>\n"
+"                      Achieving Your<br class=\"d-md-none\"/>\n"
+"                      Architectural Vision"
+msgstr ""
+"حلول البناء والمقاولات...\n"
+"مهمتنا تحقيق رؤيتك المعمارية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Our core values"
+msgstr "قيمنا الأساسية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Our deep-rooted relationships in the region provide us\n"
+"                      with valuable insights into local markets and cultural\n"
+"                      nuances, enabling us to deliver customized solutions that\n"
+"                      drive regional growth."
+msgstr ""
+"علاقاتنا المتجذرة في المنطقة توفر لنا رؤى قيمة حول الأسواق المحلية والفروق الثقافية، مما يمكننا من "
+"تقديم حلول مخصصة تدفع النمو الإقليمي."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Our digital solutions empower your business with\n"
+"                          tailor-made technology that drives innovation and\n"
+"                          delivers impressive results."
+msgstr "حلولنا الرقمية تمكّن أعمالك بتكنولوجيا مصممة خصيصًا لدفع الابتكار وتحقيق نتائج مبهرة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Our diverse supplies: renewable energy solutions, medical\n"
+"                      and food equipment, pure water solutions, and construction\n"
+"                      services."
+msgstr ""
+"توريداتنا متنوعة: حلول الطاقة المتجددة، المعدات الطبية والغذائية، حلول المياه النقية، وتوريد خدمات "
+"البناء."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Our expertise spans numerous sectors such as construction,\n"
+"                    trade, commercial and sustainable solutions."
+msgstr "تمتد خبراتنا إلى العديد من القطاعات مثل البناء، التجارة، والحلول التجارية والمستدامة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Our global network of suppliers provides you with food\n"
+"                      products and supplies to meet your commercial needs\n"
+"                      Tawridat helps various businesses and brands access:"
+msgstr "شبكتنا العالمية من الموردين توفر لك منتجات ومواد غذائية تلبي احتياجاتك التجارية:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Our message"
+msgstr "رسالتنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Our motto is excellence in clothing and accessories"
+msgstr "شعارنا هو التميز في الملابس والإكسسوارات"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.partners
+msgid "Our partners and clients"
+msgstr "شركاؤنا وعملاؤنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Our relationship with our clients is based on\n"
+"                        transparency, as we provide continuous updates to ensure\n"
+"                        that work runs smoothly."
+msgstr "تعتمد علاقتنا بعملائنا على الشفافية، حيث نقدم تحديثات مستمرة لضمان سير العمل بسلاسة ودون مفاجآت."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Our services in <br class=\"d-md-none\"/>\n"
+"                    various sectors"
+msgstr ""
+"خدماتنا في<br class=\"d-md-none\"/>\n"
+"                    قطاعات متعددة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Our support team is available 24/7"
+msgstr "فريق الدعم لدينا متاح 24/7"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid ""
+"Our team will get back to you as soon as possible.\n"
+"                          <br/>\n"
+"                          In the meantime, we invite you to visit our website to\n"
+"                          <br/>\n"
+"                          explore our services and learn more about what we do."
+msgstr ""
+"سيتواصل فريقنا معك في أقرب وقت ممكن.\n"
+"                          <br/>\n"
+"                          في هذه الأثناء، ندعوك لزيارة موقعنا الإلكتروني لاستكشاف\n"
+"                          <br/>\n"
+"                          خدماتنا والتعرف على المزيد حول ما نقوم به."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Our vision"
+msgstr "رؤيتنا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Our-message-image"
+msgstr "صورة رسالتنا"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Packaging solutions: Innovative methods that maintain\n"
+"                        quality."
+msgstr "حلول التعبئة والتغليف: بطرق مبتكرة تحافظ على الجودة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Partnering with innovative manufacturers and suppliers in\n"
+"                      Asia to access the latest technologies and production\n"
+"                      capabilities."
+msgstr "الشراكة مع مصنعين وموردين مبتكرين في آسيا للوصول إلى أحدث التقنيات وقدرات الإنتاج."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Pharmaceuticals."
+msgstr "المستحضرات الصيدلانية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Pioneers in Innovative Solutions to Enhance Lives and\n"
+"                    Communities"
+msgstr "رواد في تقديم حلول مبتكرة لتحسين حياة الأفراد والمجتمعات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Pre-Construction Services"
+msgstr "خدمات ما قبل الإنشاء"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Pre-construction services."
+msgstr "لأننا نمتلك حرفية عالية الجودة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Precision surgical equipment for all types of\n"
+"                            operations."
+msgstr "معدات جراحية دقيقة لجميع أنواع العمليات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Premium products to enhance your lifestyle and home"
+msgstr "منتجات متميزة لتحسين أسلوب حياتك ومنزلك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Procurement and sourcing"
+msgstr "المشتريات والتوريدات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Providing school supplies and integrated educational\n"
+"                          solutions for educational institutions."
+msgstr "توفر توريدات مستلزمات المدارس وحلول تعليمية متكاملة للمؤسسات التعليمية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Purification Equipment: Modern purification and\n"
+"                            filtration systems to improve water quality."
+msgstr "معدات التنقية: أنظمة تنقية وترشيح حديثة لتحسين جودة المياه."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Quality Assurance: Implementing strict quality control\n"
+"                          procedures."
+msgstr "ضمان الجودة: تطبيق إجراءات صارمة للرقابة على الجودة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Quality and Excellence: We strive to provide the highest\n"
+"                        levels of quality in everything we do."
+msgstr "الجودة والتميز: نسعى لتقديم أعلى مستويات الجودة في كل ما نقوم به."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Quality is the foundation of building successful\n"
+"                        projects, so we use the finest materials and the best\n"
+"                        technologies."
+msgstr "نؤمن بأن الجودة هي أساس بناء مشاريع ناجحة، لذلك نحرص على استخدام أجود المواد وأفضل التقنيات."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Read More &gt;&gt;"
+msgstr "لمعرفة المزيد &gt;&gt;"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Recent Blogs"
+msgstr "أحدث المقالات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Recycling: Using resources from recycled materials to\n"
+"                        reduce environmental pollution."
+msgstr "إعادة التدوير: استخدام موارد من مواد معاد تدويرها لتقليل معدلات تلوث البيئة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.display_footer_view
+msgid "Related Blogs"
+msgstr "مدونات ذات صلة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Renewable Energy"
+msgstr "الطاقة المتجددة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Risk Mitigation: Detecting and monitoring potential\n"
+"                          problems and working to prevent and resolve them\n"
+"                          proactively."
+msgstr "التخفيف من المخاطر: اكتشاف ورصد المشكلات المحتملة والعمل على تفاديها وحلها مسبقاً."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Sanitation Solutions: Prevent the spread of diseases\n"
+"                            resulting from water pollution."
+msgstr "حلول الصرف الصحي: منع انتشار الأمراض الناتجة عن تلوث المياه."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"School laboratory supplies: To support students'\n"
+"                            exploratory talents and enhance their innovation\n"
+"                            ability."
+msgstr "مستلزمات المختبرات المدرسية: لدعم المواهب الاستكشافية للطلاب وتعزيز قدراتهم الابتكارية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Send"
+msgstr "إرسال"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Services <i class=\"fa fa-chevron-down ms-2\"/>"
+msgstr "خدماتنا <i class=\"fa fa-chevron-down ms-2\"/>"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Share on Facebook"
+msgstr "مشاركة على فيسبوك"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Share on LinkedIn"
+msgstr "مشاركة على لينكدإن"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Share on Twitter"
+msgstr "مشاركة على تويتر"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Share on youtube"
+msgstr "مشارك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Site preparation and demolition: These include\n"
+"                          excavation and levelling, removing existing\n"
+"                          structures, and preparing for the commencement of new\n"
+"                          projects."
+msgstr ""
+"تحضير الموقع والهدم: مثل الحفر والتسوية بالإضافة لإزالة الهياكل القائمة والتجهيز لبدء مشاريع جديدة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Smart learning tools: To encourage student\n"
+"                            participation and develop their collaboration and\n"
+"                            creativity."
+msgstr "أدوات التعليم الذكية: لتحفيز الطلاب على المشاركة وتطوير تعاونهم وإبداعهم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Specialised skills to ensure accurate execution of\n"
+"                        <br class=\"\"/>\n"
+"                        every detail"
+msgstr "مهارات متخصصة لتنفيذ دقيق لكافة تفاصيل مشروعك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Specialized services"
+msgstr "الخدمات المتخصصة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Specialized services."
+msgstr "خدمات متخصصة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Specialized skills to accurately implement all the\n"
+"                        details of your project. <br class=\"\"/>\n"
+"                        The professional technicians team provides specialized\n"
+"                        services covering all aspects of the construction\n"
+"                        process."
+msgstr "فريق من الفنيين المحترفين يوفر لك خدمات متخصصة تغطي جميع جوانب عملية البناء."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Specialty food products: Rare ingredients for gourmet\n"
+"                        kitchens."
+msgstr "المنتجات الغذائية المتخصصة: مكونات نادرة للمطابخ الفاخرة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Steel erection: Preparing and installing metal\n"
+"                          structures or steel reinforcement within a\n"
+"                          construction project."
+msgstr "تركيب الفولاذ: تجهيز وتثبيت الهياكل المعدنية أو التسليح الفولاذي داخل المشروع الإنشائي."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid ""
+"Subscribe to our newsletter and get a selection of great articles\n"
+"              every week."
+msgstr "اشترك في النشرة الإخبارية لدينا واحصل على مجموعة مختارة من المقالات الرائعة كل أسبوع."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "Sunday to Thursday"
+msgstr "من الأحد الي الخميس"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Supply of medical equipment"
+msgstr "توريد الأدوات الطبية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Sustainability: We integrate environmentally friendly\n"
+"                        solutions into all our work."
+msgstr "الاستدامة: ندمج الحلول الصديقة للبيئة في جميع أعمالنا."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Sustainable Construction"
+msgstr "البناء المستدا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Sustainable Solutions"
+msgstr "الحلول المستدامة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Sustainable batteries: Store excess energy for use when\n"
+"                        needed."
+msgstr "بطاريات مستدامة: تخزن الفائض من الطاقة لاستخدامها عند الحاجة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Sustainable building materials: Using green building\n"
+"                        materials to protect the environment."
+msgstr "مواد بناء مستدامة: استخدام مواد بناء خضراء للحفاظ على البيئة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Sustainable construction"
+msgstr "البناء المستدام"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Sustainable construction."
+msgstr "البناء المستدام."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "Systems Design and Integration:"
+msgstr "تصميم وتكامل الأنظمة:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Tawridat - Your Leading Partner in Supply and\n"
+"                      Sustainability"
+msgstr "توريدات- شريكك الرائد في التوريد والاستدامة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Tawridat Everywhere"
+msgstr "توريدات في كل مكان"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat is a leading company helping its clients establish\n"
+"                    and simplify their supply chains, improving their businesses\n"
+"                    while reducing costs. We leverage our procurement,\n"
+"                    logistics, customs clearance, and digital technology\n"
+"                    expertise."
+msgstr "نقدم مجموعة واسعة من الخدمات التي تغطي قطاعات متعددة بما في ذلك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Tawridat is a leading provider of innovative trade,\n"
+"                      construction, digital transformation, and renewable energy\n"
+"                      solutions. We strive to create a positive impact by\n"
+"                      providing companies with integrated, sustainable, and\n"
+"                      high-quality solutions, contributing to enhancing economic\n"
+"                      growth and achieving sustainability."
+msgstr ""
+"توريدات هي شركة رائدة في تقديم حلول مبتكرة في مجالات التجارة، البناء، التحول الرقمي، والطاقة المتجددة. "
+"نسعى لخلق تأثير إيجابي من خلال تزويد الشركات بحلول متكاملة ومستدامة وذات جودة عالية، مما يسهم في تعزيز "
+"النمو الاقتصادي وتحقيق الاستدامة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat is committed to realizing its clients\n"
+"                      construction visions by providing comprehensive services,\n"
+"                      from design and planning to project implementation. The\n"
+"                      company ensures the delivery of high-quality projects that\n"
+"                      meet clients' needs and achieve their satisfaction."
+msgstr ""
+"تلتزم \"توريدات\" بتحقيق رؤى عملائها في مجال البناء من خلال تقديم خدمات شاملة، بدءًا من التصميم "
+"والتخطيط وصولاً إلى تنفيذ المشاريع. تضمن الشركة تنفيذ مشاريع عالية الجودة تلبي احتياجات العملاء وتحقق "
+"رضاهم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat is committed to realizing its clients'\n"
+"                      contracting and building visions by providing\n"
+"                      comprehensive services, from design and planning to\n"
+"                      project implementation. The company ensures the delivery\n"
+"                      of high-quality projects that meet client needs and\n"
+"                      achieve their satisfaction."
+msgstr ""
+"تلتزم \"توريدات\" بتحقيق رؤى عملائها في مجال البناء والمقاولات من خلال تقديم خدمات شاملة، بدءًا من "
+"التصميم والتخطيط وصولاً إلى تنفيذ المشاريع. تضمن الشركة تنفيذ مشاريع عالية الجودة تلبي احتياجات العملاء "
+"وتحقق رضاهم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat is your golden gateway to global markets. We offer\n"
+"                    a comprehensive suite of trade solutions to meet your unique\n"
+"                    needs and enable your business to grow and prosper. Our\n"
+"                    extensive network includes suppliers, manufacturers, and\n"
+"                    partners across continents, ensuring you have access to the\n"
+"                    finest products and services worldwide."
+msgstr ""
+"توريدات هي بوابتك الذهبية إلى الأسواق العالمية، نقدم لك مجموعة شاملة من الحلول التجارية المصممة لتلبية "
+"احتياجاتك الفريدة وتمكين أعمالك، ودفعها نحو النمو والازدهار. تشمل شبكتنا الواسعة موردين ومصنعين وشركاء "
+"عبر القارات، مما يضمن لك الوصول إلى أجود المنتجات والخدمات من جميع أنحاء العالم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat is your trusted partner in solar energy adoption\n"
+"                      as the world shifts toward sustainable energy sources. We\n"
+"                      offer a comprehensive range of solar energy solutions,\n"
+"                      including photovoltaic panels, inverters, batteries,\n"
+"                      battery..."
+msgstr ""
+"مع تحوُّل العالم نحو مصادر الطاقة المستدامة، فإن توريدات هي شريكك الموثوق به في استخدام الطاقة الشمسية. "
+"نقدم مجموعة شاملة من حلول الطاقة الشمسية، بما في ذلك الألواح الكهروضوئية والعاكسات والبطاريات وأجهزة "
+"التحكم في شحن البطاريات وأنظمة التركيب والمكونات الأساسية..."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat offers a comprehensive suite of digital solutions\n"
+"                      aimed at enhancing business efficiency and streamlining\n"
+"                      operations, including renewable energy, medical equipment,\n"
+"                      and educational supplies."
+msgstr ""
+"تقدم \"توريدات\" مجموعة شاملة من الحلول الرقمية التي تهدف إلى تعزيز كفاءة الأعمال وتبسيط العمليات. "
+"تشمل هذه الحلول: الطاقة المتجددة، المعدات الطبية، والمستلزمات التعليمية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat offers comprehensive commercial solutions to meet\n"
+"                      your unique needs and empower your business. Our extensive\n"
+"                      network of suppliers, manufacturers, and partners spans\n"
+"                      continents, ensuring you have access to the finest\n"
+"                      products and services worldwide."
+msgstr ""
+"تقدم توريدات مجموعة شاملة من الحلول التجارية المصممة لتلبية احتياجاتك الفريدة وتمكين أعمالك. وتمتد "
+"شبكتنا الواسعة من الموردين والمصنعين والشركاء عبر القارات، مما يضمن لك الوصول إلى أجود المنتجات "
+"والخدمات من جميع أنحاء العالم."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat offers comprehensive commercial solutions to meet\n"
+"                  your unique needs and empower your business. Our extensive\n"
+"                  network of suppliers, manufacturers, and partners spans\n"
+"                  continents, ensuring you have access to the finest products\n"
+"                  and services worldwide."
+msgstr ""
+"تقدم توريدات مجموعة شاملة من الحلول التجارية المصممة لتلبية احتياجاتك الفريدة وتمكين أعمالك. وتمتد "
+"شبكتنا الواسعة من الموردين والمصنعين والشركاء عبر القارات، مما يضمن لك الوصول إلى أجود المنتجات "
+"والخدمات من جميع أنحاء العالم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Tawridat planning = <br class=\"d-block d-md-none\"/>\n"
+"                    the key to success <br class=\"d-block d-md-none\"/>for your\n"
+"                    project"
+msgstr "التخطيط المسبق مع توريدات = مفتاح النجاح لمشروعك"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat provides integrated solar energy solutions by\n"
+"                      applying the latest mechanisms to ensure maximum benefit\n"
+"                      and sustainability"
+msgstr "تقدم توريدات حلول طاقة شمسية متكاملة عبر تطبيق أحدث الآليات لضمان أقصى استفادة وتحقيق الاستدامة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat provides various advanced medical equipment\n"
+"                          to ensure the highest levels of healthcare."
+msgstr "توفر لك توريدات مجموعة متنوعة من المعدات الطبية المتطورة لضمان أعلى مستويات الرعاية الصحية."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat recognizes the critical importance of technology\n"
+"                      in enhancing modern healthcare, so we offer a\n"
+"                      comprehensive range of the latest medical tools and\n"
+"                      equipment, and essential, life-saving medications. Through\n"
+"                      our unwavering..."
+msgstr ""
+"تدرك شركة توريدات الأهمية الحاسمة للتكنولوجيا في تعزيز الرعاية الصحية الحديثة، لذلك نوفر مجموعة شاملة "
+"من أحدث الأدوات والمعدات الطبية، بالإضافة إلى الأدوية الأساسية المنقذة للحياة. ومن خلال التزامنا "
+"الثابت بالجودة..."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat supports the transition to clean energy sources\n"
+"                      that achieve practical environmental sustainability in\n"
+"                      communities. Therefore, its investments focus on\n"
+"                      developing innovative solar energy solutions, including:"
+msgstr ""
+"تدعم توريدات الانتقال إلى مصادر طاقة نظيفة تحقق الاستدامة البيئية الفعالة في المجتمعات، لهذا تركز في "
+"استثماراتها على تطوير حلول مُبدعة للطاقة الشمسية والتي تشمل:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat's extensive network spans continents, enabling us\n"
+"                    to connect with trusted partners and suppliers in strategic\n"
+"                    regions worldwide. Leveraging these established\n"
+"                    relationships, we can source the best products and services,\n"
+"                    ensuring our customers receive high-quality solutions\n"
+"                    tailored to their needs."
+msgstr ""
+"تمتد شبكة \"توريدات\" الواسعة عبر القارات، مما يتيح لنا التواصل مع شركاء وموردين موثوقين في مناطق "
+"استراتيجية في جميع أنحاء العالم. وبالاستفادة من هذه العلاقات الراسخة، يمكننا الحصول على أفضل المنتجات "
+"والخدمات، مما يضمن حصول عملائنا على حلول عالية الجودة مصممة خصيصاً لتلبية احتياجاتهم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Tawridat, your trusted advisor for handling\n"
+"                        construction, ensuring smooth execution that meets\n"
+"                        schedule, quality, and cost standards aspects."
+msgstr ""
+"توريدات... مستشارك الموثوق لتولي كافة جوانب البناء وضمان تنفيذ سلس يتماشى مع الجدول الزمني ومعايير "
+"الجودة والتكلفة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat... A leading company innovates solutions that\n"
+"                        enhance the quality of life for individuals and\n"
+"                        contribute to the advancement of societies. We offer a\n"
+"                        broad and diverse range of services across various\n"
+"                        sectors, including trade, construction, technology, and\n"
+"                        sustainable solutions. Our goal is to make a positive\n"
+"                        impact by meeting the needs of our clients and partners\n"
+"                        with the highest levels of professionalism. Contact us\n"
+"                        and book a free consultation in your field of work."
+msgstr ""
+"توريدات... الشركة الرائدة في ابتكار حلول تعزز من جودة حياة الأفراد، وتساهم في تقدم المجتمعات، نقدم لك "
+"مجموعة واسعة ومتنوعة من الخدمات في عديد من القطاعات كالتجارة، البناء، التكنولوجيا والحلول المستدامة، "
+"يتمثل هدفنا في تحقيق تأثير إيجابي من خلال تلبية احتياجات عملائنا وشركائنا بأعلى مستويات الاحترافية. \n"
+"تواصل معنا واحجز استشارة مجانية في مجال عملك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.contact_us
+msgid ""
+"Tawridat... A leading company innovates solutions that enhance the\n"
+"              quality of life for individuals and contribute to the advancement\n"
+"              of societies. We offer a broad and diverse range of services\n"
+"              across various sectors, including trade, construction, technology,\n"
+"              and sustainable solutions. Our goal is to make a positive impact\n"
+"              by meeting the needs of our clients and partners with the highest\n"
+"              levels of professionalism. Contact us and book a free consultation\n"
+"              in your field of work."
+msgstr ""
+"توريدات... الشركة الرائدة في ابتكار حلول تعزز من جودة حياة الأفراد، وتساهم في تقدم المجتمعات، نقدم لك "
+"مجموعة واسعة ومتنوعة من الخدمات في عديد من القطاعات كالتجارة، البناء، التكنولوجيا والحلول المستدامة، "
+"يتمثل هدفنا في تحقيق تأثير إيجابي من خلال تلبية احتياجات عملائنا وشركائنا بأعلى مستويات الاحترافية. \n"
+"تواصل معنا واحجز استشارة مجانية في مجال عملك."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Tawridat... A leading provider of exceptional Construction\n"
+"                    and Building Solutions. We have years of experience, a\n"
+"                    commitment to quality, and a customer-centric approach to\n"
+"                    every project. Whether you're developing commercial\n"
+"                    properties, industrial facilities, or institutional spaces,\n"
+"                    we have the resources and skills to turn your vision into\n"
+"                    reality."
+msgstr ""
+"توريدات... الشركة الرائدة في تقديم حلول البناء والمقاولات الاستثنائية. نتمتع بسنوات من الخبرة "
+"والالتزام بالجودة والنهج الذي يركز على العميل في كل مشروع. سواء كنت تقوم بتطوير عقارات تجارية أو منشآت "
+"صناعية أو مساحات مؤسسية، فلدينا الموارد والمهارات اللازمة لتحويل رؤيتك إلى واقع."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Tawridat... Our primary mission is to\n"
+"                      <br class=\"d-md-none\"/>\n"
+"                      build your architectual vision.<br class=\"d-md-none\"/>\n"
+"                      We do this through the following<br class=\"d-md-none\"/>\n"
+"                      services:"
+msgstr "لماذا توريدات هي شريكك المثالي في الإنشاءات والمقاولات:"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Tawridat... We offer a comprehensive range of trade\n"
+"                        solutions covering various sectors, from raw materials\n"
+"                        to specialized products. Thanks to our extensive network\n"
+"                        of reliable suppliers, we guarantee quality, competitive\n"
+"                        prices, and fast delivery."
+msgstr ""
+"توريدات... نقدم مجموعة متكاملة من حلول التجارة التي تغطي مختلف القطاعات من المواد الخام إلى المنتجات "
+"المتخصصة، وبفضل شبكتنا الواسعة من الموردين الموثوقين، نضمن لك الجودة والأسعار التنافسية وسرعة التوريد."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Tawridat... Your <br class=\"d-block d-lg-none\"/>\n"
+"                        digital partner"
+msgstr "توريدات... شريكك الرقمي"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.testimonials
+msgid "Testmonials"
+msgstr "شهادات العملاء"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Thanks"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"The World at Your Fingertips: Connecting Continents,\n"
+"                    Empowering Communities"
+msgstr "العالم في متناول يدك: ربط القارات وتمكين المجتمعات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid "The digital challenges we solve"
+msgstr "التحديات الرقمية التي نتغلب عليها"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"The golden key to <br class=\"d-block d-lg-none\"/>\n"
+"                      our success"
+msgstr "المبادئ التي تمثل المفتاح الذهبي لنجاحنا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "The world at your fingertips"
+msgstr "الحلول الرقمية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+msgid "Theme Content"
+msgstr ""
+
+#. module: theme_tawridat
+#: model:ir.model,name:theme_tawridat.model_theme_utils
+msgid "Theme Utils"
+msgstr "أدوات السمة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"To become the world's premier partner in sourcing,\n"
+"                        construction, and digital transformation solutions while\n"
+"                        positively impacting the environment and communities."
+msgstr ""
+"أن نصبح الشريك الأول عالمياً في حلول التوريد، البناء، والتحول الرقمي، مع تحقيق تأثير إيجابي في البيئة "
+"والمجتمعات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"Today, companies face numerous challenges in adopting\n"
+"                          technology. At Tawridat, we offer digital solutions\n"
+"                          that help you overcome these obstacles and achieve a\n"
+"                          seamless digital transformation."
+msgstr ""
+"تواجه الشركات اليوم تحديات عديدة في تبني التكنولوجيا لصالحها، في توريدات نقدم لك حلول رقمية تساعدك على "
+"التغلب على هذه العقبات، وتحقيق التحول الرقمي بسلاسة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Trade Solution"
+msgstr "حلولنا التجارية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Trade Solutions"
+msgstr "حلول تجارية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "Trading Solutions"
+msgstr "الحلول التجارية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Trading solutions"
+msgstr "حلول التجارة"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Transparency: Regular updates and financial reports to\n"
+"                          ensure clarity and transparency at every stage."
+msgstr "الشفافية: تحديثات دورية وتقارير مالية لضمان الوضوح والشفافية في كل مرحلة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"Transparency: We build relationships based on trust and\n"
+"                        credibility."
+msgstr "الشفافية: نبني علاقات قائمة على الثقة والمصداقية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Transparent and clear communication"
+msgstr "تواصل يتسم بالشفافية والوضوح"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Turkey"
+msgstr "تركيا"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "Twitter"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Unique handicrafts: Handcrafted products by the most\n"
+"                            skilled artisans worldwide."
+msgstr "الحرف اليدوية الفريدة: منتجات مصنوعة يدوياً من قبل أمهر الحرفيين حول العالم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Unleash Your Business Potential with Our Sustainable\n"
+"                        Solutions!"
+msgstr "أطلق العنان لشركتك مع حلولنا المستدامة!"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.contact_us
+msgid "Unleash Your Business Potential with Our Sustainable Solutions!"
+msgstr "أطلق العنان لشركتك مع حلولنا المستدامة!"
+
+#. module: theme_tawridat
+#. odoo-javascript
+#: code:addons/theme_tawridat/static/src/component/Blogs/blogs.xml:0
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custome_blog_posts
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.display_footer_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+#, python-format
+msgid "Unpublished"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Unrivalled quality"
+msgstr "جودة لا مثيل لها"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custome_blog_posts
+msgid "Untitled Post"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Using environmentally friendly building techniques and\n"
+"                      materials to reduce harmful environmental impacts and<br class=\" \"/>\n"
+"                      create a healthier environment."
+msgstr "نستخدم تقنيات ومواد بناء صديقة للبيئة لتقليل الآثار البيئية الضارة وخلق بيئة أكثر صحة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Value Engineering: Exploring alternative design and\n"
+"                      construction solutions to maximize budget utilization."
+msgstr "هندسة القيمة: استكشاف حلول تصميم وبناء بديلة لتحقيق أقصى استفادة من الميزانية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "Vector"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_posts_template_snippet
+msgid "View All Blogs"
+msgstr "عرض كل المدونات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Water Quality Testing: Evaluate water quality and\n"
+"                            identify potential problems."
+msgstr "اختبارات جودة المياه: تقييم جودة المياه وتحديد المشكلات المحتملة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"Water Treatment Technologies: These are the most\n"
+"                            efficient technologies for making water suitable for\n"
+"                            drinking, irrigation, and industrial use."
+msgstr "تقنيات معالجة المياه: أكفأ التقنيات بهدف جعل المياه صالحة للشرب والري والاستخدام الصناعي."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"We adopt a set of principles that drive our success and\n"
+"                      make us the leader in our ,<br class=\"d-block d-lg-none\"/>\n"
+"                      field including:"
+msgstr "نتبنى مجموعة من المبادئ التي تقود نجاحنا، وتجعلنا الشركة الرائدة في مجالنا، وتشمل:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"We are committed to providing the best solutions and\n"
+"                        services to support companies on their journey to\n"
+"                        success, with a focus on innovation, quality, and\n"
+"                        sustainability."
+msgstr ""
+"نلتزم بتوفير أفضل الحلول والخدمات لدعم الشركات في رحلتها نحو النجاح، مع التركيز على الابتكار، الجودة، "
+"والاستدامة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We are committed to providing the highest quality food\n"
+"                      sourcing and distribution standards. Through our extensive\n"
+"                      global network and deep industry expertise, we offer a\n"
+"                      diverse range of ingredients and products specifically\n"
+"                      designed..."
+msgstr ""
+"نحن ملتزمون بتقديم أعلى معايير الجودة في توريد الأغذية وتوزيعها. من خلال شبكتنا العالمية الواسعة "
+"وخبرتنا العميقة في هذا المجال، نقدم مجموعة متنوعة من المكونات والمنتجات المصممة خصيصاً لتلبية "
+"الاحتياجات الفريدة للمطاعم والمصنعين وتجار التجزئة ومقدمي الخدمات الغذائية..."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We believe that education is the cornerstone for a\n"
+"                          sustainable and prosperous future. Therefore, we are\n"
+"                          committed to providing:"
+msgstr "نؤمن بأن التعليم هو الحجر الذي يتم عليه بناء مستقبل مستدام وناجح، ولذلك نحرص على توفير:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"We bring the world to your fingertips: We connect\n"
+"                      continents and enable organizations to deliver their\n"
+"                      products and access their resources from anywhere in the\n"
+"                      world through our strategic partnerships in the Middle\n"
+"                      East, Turkey, Asia, and Africa."
+msgstr ""
+"نجعل العالم بين يديك: نربط بين القارات، ونمكن المؤسسات من توصيل منتجاتها والحصول على مواردها من أي "
+"مكان في العالم، عبر شراكاتنا الاستراتيجية في الشرق الأوسط، تركيا، آسيا وأفريقيا."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"We create attractive, user-friendly websites that\n"
+"                          reflect your brand identity and ensure a smooth and\n"
+"                          seamless user experience."
+msgstr ""
+"ننشئ مواقع إلكترونية جذابة وسهلة الاستخدام، تعكس هوية علامتك التجارية، وتضمن تجربة مستخدم سهلة وسلسة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We create custom software applications that automate\n"
+"                        processes, streamline workflows, and improve efficiency."
+msgstr "ننشئ تطبيقات برمجية مخصصة تعمل على أتمتة العمليات وتبسيط سير العمل وتحسين الكفاءة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We create innovative solutions that improve individual quality\n"
+"                  of life and advance societies, offering a range of services\n"
+"                  across sectors to promote sustainable development and uphold\n"
+"                  high standards."
+msgstr ""
+"نبتكر الحلول التي تعزز من جودة حياة الأفراد، وتساهم في تقدم المجتمعات. يُمّكِننا التزامنا بأحدث معايير "
+"الجودة والإبداع من تقديم مجموعة واسعة من الخدمات بأعلى مستويات الاحترافية في العديد من القطاعات، "
+"لنساعد على تعزيز التطور المستدام وتحقيق الرؤية المستقبلية للمجتمعات."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We develop and implement comprehensive digital\n"
+"                          marketing strategies that increase your website\n"
+"                          traffic, generate leads, and boost conversions."
+msgstr ""
+"نطور وننفذ استراتيجيات تسويق رقمية شاملة تزيد عدد زيارات موقعك الإلكتروني، وتولِّد عملاء محتملين وتعزز "
+"التحويلات."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "We develop innovative solar energy solutions"
+msgstr "نعمل على تطوير حلول إبداعية للطاقة الشمسية"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"We develop integrated digital marketing strategies to\n"
+"                          boost traffic and increase customer conversion and\n"
+"                          conversion rates."
+msgstr ""
+"نضع لك استراتيجيات تسويق رقمي متكاملة، لتعزيز الزيارات وزيادة معدل تحويل العملاء وتحقيق معدلات تحويل "
+"أعلى."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We ensure that shipments comply with all customs\n"
+"                          regulations, ensuring smooth import and export\n"
+"                          operations."
+msgstr "نتأكد من أن الشحنات تمتثل لجميع اللوائح الجمركية، مما يضمن عمليات استيراد وتصدير سلسة."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We explore new opportunities and understand global\n"
+"                          market trends."
+msgstr "نستكشف الفرص الجديدة وفهم اتجاهات الأسواق العالمية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We facilitate shipping operations while complying with\n"
+"                          international laws."
+msgstr "نقوم بتسهيل عمليات الشحن مع الامتثال للقوانين الدولية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"We have a long and distinguished history of successfully\n"
+"                        and efficiently executing projects, adhering to quality,\n"
+"                        budget, and schedule. Our projects speak volumes about\n"
+"                        our success."
+msgstr ""
+"نملك تاريخاً طويلاً وحافلاً في تنفيذ المشروعات بنجاح وكفاءة مع الالتزام بالجودة والميزانية والجدول الزمني "
+"المحدد. مشاريعنا تتحدث عن نجاحاتنا."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"We have years of experience and\n"
+"                      <br class=\"d-block d-md-none\"/>commitment to quality, we\n"
+"                      bring years of <br class=\"d-block d-md-none\"/>experience,\n"
+"                      a commitment to quality, and a\n"
+"                      <br class=\"d-block d-md-none\"/>client-centric approach to\n"
+"                      every project.<br class=\"d-block d-md-none\"/>\n"
+"                      Whether you're developing commercial<br class=\"d-block d-md-none\"/>\n"
+"                      properties, industrial facilities, or institutional<br class=\"d-block d-md-"
+"none\"/>\n"
+"                      spaces, we have the resources and skills to<br class=\"d-block d-md-none\"/>\n"
+"                      turn your vision into reality."
+msgstr ""
+"نتمتع بسنوات من الخبرة والالتزام بالجودة والنهج الذي يركز على العميل في كل مشروع. سواء كنت تقوم بتطوير "
+"عقارات تجارية أو منشآت صناعية أو مساحات مؤسسية، فلدينا الموارد والمهارات اللازمة لتحويل رؤيتك إلى واقع."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We help you find the ideal products and services with\n"
+"                          guaranteed quality and competitive prices."
+msgstr "نساعدك على العثور على المنتجات والخدمات المثالية، مع ضمان الجودة والأسعار التنافسية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"We help you select and implement Enterprise Resource\n"
+"                          Planning (ERP) systems to integrate your data and\n"
+"                          improve your operations."
+msgstr "نساعدك على اختيار وتنفيذ أنظمة تخطيط موارد المؤسسات (ERP) لدمج بياناتك وتحسين عملياتك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We help you select, implement and integrate ERP systems\n"
+"                        to centralize your data and improve your operations."
+msgstr ""
+"نحن نساعدك على اختيار أنظمة تخطيط موارد المؤسسات (ERP) وتنفيذها ودمجها لتركيز بياناتك وتحسين عملياتك."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We offer a distinctive collection of home products and\n"
+"                          accessories that combine elegance and functionality:"
+msgstr "نقدم لك مجموعة مختارة من المنتجات المنزلية والإكسسوارات التي تجمع بين الأناقة والعملية:"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"We offer a wide range of clothing and accessories to meet\n"
+"                      the needs of individuals and businesses alike. We work\n"
+"                      with trusted manufacturers and suppliers worldwide to\n"
+"                      provide high-quality apparel, footwear, and accessories..."
+msgstr ""
+"نقدم مجموعة واسعة من الملابس والإكسسوارات لتلبية احتياجات الأفراد والشركات على حد سواء. ونعمل مع "
+"مصنعين وموردين موثوقين حول العالم لتوفير ملابس وأحذية وإكسسوارات عالية الجودة. تغطي مجموعتنا مجموعة "
+"واسعة من الأنماط والتفضيلات والمناسبات..."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"We offer advanced digital solutions to enable companies\n"
+"                        to streamline their operations, enhance supply chain\n"
+"                        efficiency, and reduce operational costs. With our\n"
+"                        digital expertise, we help you transform smartly and\n"
+"                        make more accurate and effective decisions."
+msgstr ""
+"نقدم حلولاً رقمية متقدمة لتمكين الشركات من تبسيط عملياتها، وتعزيز كفاءة سلاسل التوريد، وخفض التكاليف "
+"التشغيلية. بفضل خبرتنا في التكنولوجيا الرقمية، نساعدك على التحول الذكي واتخاذ قرارات أكثر دقة وفعالية."
+"اكتشف كيف يمكن لحلولنا أن ترتقي بأعمالك اليوم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"We offer comprehensive implementation and project\n"
+"                      management solutions... from planning to final delivery."
+msgstr "نقدم لك حلولاً شاملة للتنفيذ وإدارة المشاريع... بدءا من التخطيط وحتى مرحلة التسليم النهائي."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"We offer integrated digital solutions that help your\n"
+"                        business grow and excel in the digital market, from\n"
+"                        website design to software development... At Tawridat,\n"
+"                        we provide everything you need to boost efficiency and\n"
+"                        consolidate your digital presence."
+msgstr ""
+"نقدم حلول رقمية متكاملة تساعد عملك على النمو والتميز في السوق الرقمي، من تصميم المواقع إلى تطوير "
+"البرمجيات... في توريدات نقدم لك كل ما تحتاجه لتعزيز كفاءتك وترسيخ تواجدك الرقمي."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We offer integrated logistics solutions to ensure\n"
+"                          efficient and timely delivery of goods."
+msgstr "نقدم حلولاً لوجيستية متكاملة لضمان تسليم البضائع بكفاءة، وفي الوقت المحدد."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_posts_template_snippet
+msgid ""
+"We offer rich and diverse content aimed at educating and informing\n"
+"              readers about the latest developments and trends in the fields of\n"
+"              procurement, logistics, customs clearance, and digital technology.\n"
+"              Through in-depth articles and specialized analyses, Tawridat seeks\n"
+"              to share its expertise and knowledge to enhance readers'\n"
+"              understanding and provide them with best practices and strategies\n"
+"              for improving supply chains and reducing costs."
+msgstr ""
+"نقدم لك محتوى غنيًا ومتنوعًا يهدف إلى تثقيف وإعلام القراء حول أحدث المستجدات والاتجاهات في مجالات "
+"المشتريات، اللوجيستيات، التخليص الجمركي، والتكنولوجيا الرقمية. من خلال مقالات متعمقة وتحليلات متخصصة، "
+"تسعى \"توريدات\" إلى مشاركة خبراتها ومعرفتها لتعزيز فهم القراء وتزويدهم بأفضل الممارسات والاستراتيجيات "
+"لتحسين سلاسل التوريد وتقليل التكاليف."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We provide deep insights into emerging markets and\n"
+"                          trends to help you make strategic decisions."
+msgstr "نوفر لك رؤى عميقة حول الأسواق والاتجاهات الناشئة لمساعدتك على اتخاذ قراراتك الاستراتيجية."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We provide you with the best products and services\n"
+"                          worldwide."
+msgstr "نوفر لك أفضل المنتجات والخدمات من جميع أنحاء العالم."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid ""
+"We transport products safely and efficiently from the\n"
+"                          supplier to your door."
+msgstr "نقوم بنقل آمن وفعّال للمنتجات من المورد إلى بابك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"We utilize modern technology in all our services,\n"
+"                      providing the latest solutions."
+msgstr "نستخدم التكنولوجيا الحديثة: في كافة خدماتنا، لنوفر أحدث حلول متاحة."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "We're Here to Support You!"
+msgstr "نحن هنا من أجل دعمك!"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid ""
+"We're more than just a supplier. We're pioneers in\n"
+"                      providing innovative and sustainable solutions that meet\n"
+"                      the needs of various sectors, from trade and construction\n"
+"                      to digital transformation and renewable energy. Thanks to\n"
+"                      our extensive network of trusted suppliers, we help\n"
+"                      companies achieve their goals. Discover with us how we're\n"
+"                      driving change towards a sustainable future."
+msgstr ""
+"نحن أكثر من مجرد شركة توريد، نحن رواد في تقديم حلول مبتكرة ومستدامة تلبي احتياجات مختلف القطاعات، من "
+"التجارة والبناء إلى التحول الرقمي والطاقة المتجددة، بفضل شبكتنا الواسعة من الموردين الموثوقين، نساعد "
+"الشركات على تحقيق أهدافها، اكتشف معنا كيف نقود التغيير نحو مستقبل مستدام."
+
+#. module: theme_tawridat
+#. odoo-javascript
+#: code:addons/theme_tawridat/static/src/component/testimonials/testimonials.xml:0
+#, python-format
+msgid ""
+"We're sorry, there are no testimonials to display right now. Please\n"
+"        check back soon!"
+msgstr "نأسف، لا توجد شهادات لعرضها حاليًا. يُرجى معاودة الزيارة قريبًا!"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Website Design and Development"
+msgstr "تصميم وتطوير المواقع"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid ""
+"Website Design and Development, We create easy-to-use\n"
+"                          websites and We create user-friendly and visually\n"
+"                          appealing websites to showcase your brand and engage\n"
+"                          your audience effectively."
+msgstr "ننشئ مواقع إلكترونية سهلة الاستخدام وجذابة بصرياً لعرض علامتك التجارية بطريقة فعّالة تجذب جمهورك."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.blog_post_short_customize
+msgid ""
+"Welcome to the Tawridat blog... Here, you'll find the latest\n"
+"                  articles, in-depth analysis, and news on the latest\n"
+"                  developments and trends in business, technology, trade, and\n"
+"                  renewable <br class=\"d-md-none\"/>\n"
+"                  energy.<br class=\"d-md-none\"/>\n"
+"                  Follow along with expert and professional insights and stay\n"
+"                  ahead in your industry with expert insights and professional\n"
+"                  opinions!"
+msgstr ""
+"مرحباً بك معنا في مدونة توريدات... هنا ستجد أحدث المقالات والتحليلات المتعمقة والأخبار حول أحدث "
+"التطورات والاتجاهات في مجال الأعمال، التكنولوجيا، التجارة والطاقة المتجددة. \n"
+"تابع معنا آراء الخبراء والمحترفين التي تساعدك على البقاء في الطليعة بمجال عملك!"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Wherever you go … you will find Tawridat"
+msgstr "توريدات في كل مكان"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "Why choose Tawridat?"
+msgstr "لماذا تختار توريدات؟"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+msgid ""
+"With the vast number of technologies available, it's\n"
+"                            challenging to determine which best suits your\n"
+"                            needs. We're here to help you make the right choice."
+msgstr ""
+"مع الكم الهائل من التقنيات المتاحة، أصبح من الصعب أن تحدد الأنسب لاحتياجاتك، نحن هنا لنساعدك على "
+"الاختيار الصحيح."
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"Your Ideal Partner <br class=\"d-block d-md-none\"/>\n"
+"                      for Building and<br class=\"d-block d-md-none\"/>\n"
+"                      Contracting"
+msgstr "شريكك المثالي للبناء والمقاولات"
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "Your Ideal Partner in Global Trade"
+msgstr "شريكك المثالي في التجارة العالمية"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "Your trusted source for specialized business solutions"
+msgstr "مصدرك الموثوق للحلول التجارية المتخصصة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.tawridat_aboutus_page
+msgid "checkbox"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "checkbox-circle-fill"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+msgid "contact-us"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+msgid "faqs"
+msgstr "الاسئلة الشائعة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_contact_us_page
+msgid "full name"
+msgstr "الاسم بالكامل"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "homepage"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "icon image"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+msgid "image_hero_div"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "image_hero_section"
+msgstr ""
+
+#. module: theme_tawridat
+#. odoo-javascript
+#: code:addons/theme_tawridat/static/src/component/Blogs/blogs.xml:0
+#, python-format
+msgid "loading..."
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.digital_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.trade_solutions_ir_ui_view
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid "mirror_world"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.custom_hide_pager_ul
+msgid ""
+"next\n"
+"          <i class=\"bi fs-5 ps-2 bi-caret-right-fill\"/>"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"one communication point: A dedicated project manager\n"
+"                          manages all details."
+msgstr "نقطة اتصال واحدة: عن طريق مدير مشروع متخصص لإدارة كافة التفاصيل."
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+msgid "partner"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "share blog"
+msgstr "مشاركة المدونة"
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.d_snippet_snippets
+msgid "testimonials"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "theme_tawridat"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.edama_home_page
+msgid "world"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.recored_cover
+msgid "youtube"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:theme.ir.ui.view,arch:theme_tawridat.footer_custom
+msgid "© 2025 All Rights Reserved"
+msgstr ""
+
+#. module: theme_tawridat
+#: model_terms:ir.ui.view,arch_db:theme_tawridat.website_page_ir_ui_view
+msgid ""
+"“design-build under one roof approach”,<br class=\"d-block d-md-none\"/>\n"
+"                        which reduces communication gaps, speeds<br class=\"d-block d-md-none\"/>\n"
+"                        up the project implementation, and ensures a\n"
+"                        <br class=\"d-block d-md-none\"/>distinguished and\n"
+"                        professional result."
+msgstr ""
+"نعتمد نهج التصميم والبناء تحت سقف واحد، مما يقلل فجوات التواصل، ويسرع عملية تنفيذ المشروع، ويضمن نتيجة "
+"متميزة واحترافية."

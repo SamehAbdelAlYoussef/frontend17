@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="pearlpixels_custom_header" inherit_id="website.template_header_default" name="Customized Navbar">
+            <xpath expr="//t[@t-set='_nav_class']" position="attributes">
+                <t t-set="_nav_class" t-valuef="bg-[#030303]" />
+                <attribute name="t-valuef" remove="me-auto" add="gap-4"
+                           separator=" " />
+            </xpath>
+            <xpath expr="//t[@t-call='website.placeholder_header_language_selector']" position="replace">
+                <t t-call="website.placeholder_header_language_selector">
+                    <t t-set="flags" t-value="True" />
+                    <t t-set="_btn_class" t-valuef="border-0 ms-3" />
+                    <t t-set="_txt_class" t-valuef="small" />
+                    <t t-set="_dropdown_menu_class" t-valuef="dropdown-menu-end" />
+                </t>
+            </xpath>
+            <xpath expr="//t[@t-call='website.placeholder_header_search_box']" position="replace">
+                <t t-call="website.placeholder_header_search_box"
+                   t-nocache="The searchbox should not cache previous searches.">
+                    <t t-set="_layout" t-valuef="modal" />
+                    <t t-set="_input_classes" t-valuef="border border-end-0 p-3" />
+                    <t t-set="_submit_classes"
+                       t-valuef="border border-start-0 px-4 bg-transparent text-secondary" />
+                    <t t-set="_button_classes" t-valuef="o_navlink_background text-reset" />
+                </t>
+            </xpath>
+
+            <xpath expr="//t[@t-call='portal.user_dropdown']" position="replace">
+                <t t-call="portal.user_dropdown">
+                    <t t-set="_avatar" t-value="True" />
+                    <t t-set="_item_class" t-valuef="dropdown" />
+                    <t t-set="_link_class" t-valuef="border-0 fw-bold" />
+                    <t t-set="_user_name_class" t-valuef="small" />
+                    <t t-set="_dropdown_menu_class" t-valuef="dropdown-menu-end" />
+                </t>
+            </xpath>
+            <xpath expr="//t[@t-call='portal.placeholder_user_sign_in']" position="replace">
+                <t t-call="portal.placeholder_user_sign_in">
+                    <t t-set="_link_class" t-valuef="btn btn-outline-secondary text-white" />
+                </t>
+            </xpath>
+        </template>
+
+        <template id="language_selector_width_flag"
+                  inherit_id="website.lang_flag"
+                  name="Language Selector Width Flag">
+            <xpath expr="//img[contains(@t-attf-class,'o_lang_flag')]" position="replace">
+                <img t-if="lang and lang[0] == 'ar'"
+                     t-attf-class="width_flag #{_flag_class}"
+                     t-att-alt="lang_name"
+                     src="/theme_pearl_pixels/static/src/images/flags/ar.svg"/>
+                <img t-elif="lang and lang[0] == 'en'"
+                     t-attf-class="width_flag #{_flag_class}"
+                     t-att-alt="lang_name"
+                     src="/theme_pearl_pixels/static/src/images/flags/en.svg"/>
+                <img t-else=""
+                     t-attf-class="width_flag #{_flag_class}"
+                     t-attf-src="#{flag_image_src}?height=25"
+                     t-att-alt="lang_name"/>
+            </xpath>
+        </template>
+
+        <template id="custom_cta_button" inherit_id="website.header_call_to_action">
+            <xpath expr="//a[hasclass('oe_unremovable')]" position="replace">
+                <a href="/contactus"
+                   class="oe_unremovable btn btn-outline-primary bg-transparent text-primary global__animated_btn_hovered">
+                    Contact Us
+                </a>
+            </xpath>
+        </template>
+
+    </data>
+</odoo>
+
+
+

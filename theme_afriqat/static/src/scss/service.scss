@@ -1,0 +1,36 @@
+// ============================================
+// Service Page Styles
+// ============================================
+
+// Execution Section Grid Layout
+.execution-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+// Desktop: 3-column layout with specific positioning
+@media (min-width: 992px) {
+  .execution-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .exec-card-1 {
+    grid-area: 1 / 1;
+  }
+  .exec-card-2 {
+    grid-area: 1 / 3;
+  }
+  .exec-card-3 {
+    grid-area: 2 / 1;
+  }
+  .exec-card-4 {
+    grid-area: 2 / 3;
+  }
+  .exec-image {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+}

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    Theme Service Data
+    Following pattern from portfolios structure
+    -->
+
+    <!-- ============================================================ -->
+    <!-- Template -->
+    <!-- ============================================================ -->
+
+    <!-- Creative Services Template -->
+
+    <template
+            id="theme_service_view_creative_services"
+            name="Digital Marketing Template"
+    >
+        <section class="bg-white text-seconfary pt64 pb96">
+            <div class="container">
+                <h2 class="h4 mb64 text-center">Explore our creative services</h2>
+                <h3 class="h4 mb64">1/Design Services</h3>
+
+                <div class="row">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Innovative Logo Design
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Want a logo that speaks to your audience?
+                            <br />
+                            Our Innovative Logo Design services craft custom and visually stunning logos that not only
+                            wonder your clients but also represent your brand identity and connect with your target
+                            market effectively.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row mt64">
+                    <div class="col-lg-4">
+                        <h3 class="h5 pe-5">
+                            Interactive Branding and Identity development
+                        </h3>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="m-0">
+                            Our Branding and Identity Development services help you build a distinctive and interactive
+                            brand presence that fosters emotional connections and encourages customer interaction, in
+                            addition to building a lasting connection that keeps your brand top of mind.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <div class="img__has_line_left-z-0 h-100">
+                            <img decoding="async" loading="lazy" class="object-fit-cover h-100 position-relative"
+                                 src="/theme_pearl_pixels/static/src/images/services/creative_services/txt-img-1.webp"
+                                 alt="Creative Graphic Design" style="z-index: 2;" />
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="mb64 text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Creative Graphic Design
+                            </h4>
+                            <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                Need designs that wow?
+                                <br />
+                                Our Creative Graphic Design services provide out-of-the-world design solutions that
+                                combine creativity, innovation, and quality to help your business stand out with
+                                attention-grabbing visuals that engage and inspire.
+                            </p>
+                        </div>
+                        <div class="text-lg-center px-lg-3">
+                            <h4 class="mb16">
+                                Integrated Web Design
+                            </h4>
+                            <p class="m-0 px-lg-4 h6 fw-normal leading-[30px]">
+                                Want a website that seamlessly connects all your business needs?
+                                <br />
+                                Our Integrated Web Design services deliver user-friendly, mobile-responsive websites
+                                that seamlessly integrate with your business processes to create a smooth experience for
+                                your visitors while giving your business a competitive edge that enhances its growth
+                                abilities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-secondary text-white pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <h4 class="mb64 pt16">2/Content Creation</h4>
+                <div class="row justify-content-between" style="row-gap: 32px;">
+                    <div class="col-lg-6">
+                        <div class="mb72">
+                            <h5 class="mb16">
+                                Blog Writing
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                We're providing Blog Writing services that deliver original, high-quality blog posts
+                                that not only capture attention but also increase brand awareness and establish your
+                                business as a thought leader in your field while improving SEO performance.
+                            </p>
+                        </div>
+                        <div>
+                            <h5 class="mb16">
+                                Article and Press Release Writing:
+                            </h5>
+                            <p class="has_line_left m-0 h6 fw-normal pe-4 leading-[30px]">
+                                Through this service, we ensure that we deliver clear, impactful content that
+                                communicates your message effectively, boosts your Brand's visibility, and engages your
+                                target audience with newsworthy stories.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img decoding="async" loading="lazy" class="h-100 object-fit-cover"
+                             src="/theme_pearl_pixels/static/src/images/services/service__1-img2.webp"
+                             alt="Active Email Marketing" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-secondary bg-white pt80 pb80">
+            <div class="container section_has_sm_line_top">
+                <div class="row" style="row-gap: 32px;">
+                    <div class="col-lg-4">
+                        <h3 class="h5 mb16">
+                            E-book and Whitepaper Writing
+                        </h3>
+                        <p class="has_line_left m-0 h6 fw-normal leading-[30px]">
+                            Struggling to position your Brand as an industry leader?
+                            Our e-book and whitepaper writing services lead you to create well-researched and engaging
+                            materials designed to educate your audience, drive conversions, and enhance your Brand's
+                            credibility.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <h3 class="h5 mb16">
+                            Social Media
+                            <br />
+                            Content
+                        </h3>
+                        <p class="has_line_left m-0 h6 fw-normal leading-[30px]">
+                            Looking for social media content that drives results?
+                            <br />
+                            Our creative team creates eye-catching and customized content that speaks directly to your
+                            audience, builds brand loyalty, and sparks conversations to help you gain a stronger online
+                            presence and achieve your marketing goals.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <h3 class="h5 mb16">
+                            Video
+                            <br />
+                            Scripts
+                        </h3>
+                        <p class="has_line_left m-0 h6 fw-normal leading-[30px]">
+                            Want your videos to truly connect with your audience?
+                            <br />
+                            We create persuasive, story-driven scripts that engage viewers from start to finish and
+                            deliver your message effectively to boost conversions across all platforms.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ============================================================ -->
+    <!-- Service Record -->
+    <!-- ============================================================ -->
+
+    <!-- Creative Services Record -->
+
+    <record
+            id="theme_service_creative_services"
+            model="theme.website.service"
+    >
+        <field name="name">Creative Services</field>
+        <field name="sequence">33</field>
+        <field name="view_id" ref="theme_service_view_creative_services" />
+        <field name="description">
+            <![CDATA[Bring your brand vision to life with our innovative, integrated, and diverse creative solutions, which are customized to boost your brand's impact and tell your brand story effectively.]]>
+        </field>
+        <field name="icon"
+        ><![CDATA[
+        <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_218_5428)">
+            <path d="M32.5 12.1899H30.98V19.8099H32.5V12.1899Z" fill="#F1F1F1"/>
+            <path d="M30.98 19.8101H29.46V22.8601H30.98V19.8101Z" fill="#F1F1F1"/>
+            <path d="M30.98 9.15002H29.46V12.19H30.98V9.15002Z" fill="#F1F1F1"/>
+            <path d="M29.4602 22.86H27.9302V25.91H29.4602V22.86Z" fill="#F1F1F1"/>
+            <path d="M29.4602 6.09998H27.9302V9.14998H29.4602V6.09998Z" fill="#F1F1F1"/>
+            <path d="M27.9302 25.91H26.4102V27.43H27.9302V25.91Z" fill="#F1F1F1"/>
+            <path d="M27.9301 15.24H26.4101V16.77H24.8901V18.29H26.4101V19.81H27.9301V18.29H29.4601V16.77H27.9301V15.24Z" fill="#F1F1F1"/>
+            <path d="M27.9302 4.57996H26.4102V6.09996H27.9302V4.57996Z" fill="#F1F1F1"/>
+            <path d="M26.4101 10.67H24.8901V12.19H26.4101V10.67Z" fill="#F1F1F1"/>
+            <path d="M26.4099 27.4301H23.3599V28.9601H26.4099V27.4301Z" fill="#F1F1F1"/>
+            <path d="M24.8899 21.34H23.3599V22.86H24.8899V21.34Z" fill="#F1F1F1"/>
+            <path d="M26.4099 3.05005H23.3599V4.58005H26.4099V3.05005Z" fill="#F1F1F1"/>
+            <path d="M23.3598 6.09998H21.8398V7.61998H23.3598V6.09998Z" fill="#F1F1F1"/>
+            <path d="M23.3601 28.96H20.3101V30.48H23.3601V28.96Z" fill="#F1F1F1"/>
+            <path d="M23.3601 1.53003H20.3101V3.05003H23.3601V1.53003Z" fill="#F1F1F1"/>
+            <path d="M20.31 19.8101H18.79V21.3401H17.27V22.8601H18.79V24.3801H20.31V22.8601H21.84V21.3401H20.31V19.8101Z" fill="#F1F1F1"/>
+            <path d="M20.3102 30.48H12.7002V32H20.3102V30.48Z" fill="#F1F1F1"/>
+            <path d="M15.7402 19.8101H14.2202V21.3401H15.7402V19.8101Z" fill="#F1F1F1"/>
+            <path d="M14.2202 18.29H15.7402V19.81H17.2702V18.29H18.7902V16.77H20.3102V15.24H21.8402V13.72H23.3602V12.19H21.8402V10.67H20.3102V9.15002H18.7902V10.67H17.2702V12.19H15.7402V13.72H14.2202V15.24H12.7002V16.77H14.2202V18.29Z" fill="#F1F1F1"/>
+            <path d="M15.7402 3.05005H14.2202V4.58005H12.7002V6.10005H14.2202V7.62005H15.7402V6.10005H17.2702V4.58005H15.7402V3.05005Z" fill="#F1F1F1"/>
+            <path d="M20.3102 0H12.7002V1.53H20.3102V0Z" fill="#F1F1F1"/>
+            <path d="M14.2202 21.34H12.7002V22.86H14.2202V21.34Z" fill="#F1F1F1"/>
+            <path d="M12.6999 28.96H9.6499V30.48H12.6999V28.96Z" fill="#F1F1F1"/>
+            <path d="M12.6999 22.86H11.1699V24.38H12.6999V22.86Z" fill="#F1F1F1"/>
+            <path d="M12.6999 16.77H11.1699V18.29H12.6999V16.77Z" fill="#F1F1F1"/>
+            <path d="M12.6999 9.15002H11.1699V10.67H12.6999V9.15002Z" fill="#F1F1F1"/>
+            <path d="M12.6999 1.53003H9.6499V3.05003H12.6999V1.53003Z" fill="#F1F1F1"/>
+            <path d="M11.1699 24.38H9.6499V25.91H11.1699V24.38Z" fill="#F1F1F1"/>
+            <path d="M11.1699 18.29H9.6499V19.81H11.1699V18.29Z" fill="#F1F1F1"/>
+            <path d="M8.1201 25.91V27.43H6.6001V28.96H9.6501V25.91H8.1201Z" fill="#F1F1F1"/>
+            <path d="M9.65012 19.8101H8.12012V21.3401H9.65012V19.8101Z" fill="#F1F1F1"/>
+            <path d="M9.6501 3.05005H6.6001V4.58005H9.6501V3.05005Z" fill="#F1F1F1"/>
+            <path d="M8.1201 21.34H6.6001V22.86H8.1201V21.34Z" fill="#F1F1F1"/>
+            <path d="M8.12008 9.15002H6.60008V10.67H5.08008V12.19H6.60008V13.72H8.12008V12.19H9.65008V10.67H8.12008V9.15002Z" fill="#F1F1F1"/>
+            <path d="M6.60008 25.91H5.08008V27.43H6.60008V25.91Z" fill="#F1F1F1"/>
+            <path d="M6.59981 24.38V22.86H3.5498V25.91H5.0798V24.38H6.59981Z" fill="#F1F1F1"/>
+            <path d="M6.60008 4.57996H5.08008V6.09996H6.60008V4.57996Z" fill="#F1F1F1"/>
+            <path d="M5.0798 6.09998H3.5498V9.14998H5.0798V6.09998Z" fill="#F1F1F1"/>
+            <path d="M3.54979 19.8101H2.02979V22.8601H3.54979V19.8101Z" fill="#F1F1F1"/>
+            <path d="M3.54979 9.15002H2.02979V12.19H3.54979V9.15002Z" fill="#F1F1F1"/>
+            <path d="M2.03 12.1899H0.5V19.8099H2.03V12.1899Z" fill="#F1F1F1"/>
+          </g>
+          <defs>
+            <clipPath id="clip0_218_5428">
+            <rect width="32" height="32" fill="white" transform="translate(0.5)"/>
+            </clipPath>
+          </defs>
+        </svg>
+
+      ]]></field
+        >
+        <field name="we_provide_items"
+        ><![CDATA[
+      <div class="service__main-we-provide-list">
+        <h4 class="display-4 mb8 fw-bold">Design Services</h4>
+        <ul>
+          <li>Logo Design</li>
+          <li>Branding and Identity</li>
+          <li>Graphic Design</li>
+          <li>Web Design</li>
+        </ul>
+        <h4 class="display-4 mb8 fw-bold mt16">Content Creation</h4>
+        <ul>
+          <li>Blog Writing</li>
+          <li>Article and Press Release Writing</li>
+          <li>E-book and Whitepaper Writing</li>
+          <li>Social Media Content</li>
+          <li>Video Scripts</li>
+        </ul>
+      </div>
+      ]]></field
+        >
+        <field name="image_1920"
+               type="base64"
+               file="theme_pearl_pixels/static/src/images/services/creative_services.webp" />
+        <field name="is_published">True</field>
+    </record>
+
+</odoo>

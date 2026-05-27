@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="theme_tawridat.Testimonials">
+    <t t-if="loading">
+      <div class="text-center text-secondary my-4">
+        <div
+          class="spinner-border"
+          style="width: 5rem; height: 5rem"
+          role="status"
+        ></div>
+      </div>
+    </t>
+
+    <t t-if="state.testimonialsList.length === 0">
+      <h3
+        class="text-secondary fs-2 fw-bold text-center mx-auto mt-3"
+        style="max-width: 750px"
+      >
+        We're sorry, there are no testimonials to display right now. Please
+        check back soon!
+      </h3>
+    </t>
+    <section
+      t-ref="carousel"
+      class="owl-carousel o_not_editable mt-lg-5 mt-2 owl-theme"
+    >
+      <t t-foreach="state.testimonialsList" t-as="Test" t-key="Test.id">
+        <div class="item">
+          <div class="box position-relative">
+            <p
+              t-out="Test.description"
+              class="text-start p-0 line-clamp-5 text-secondary"
+              style="max-width: 362px"
+            />
+            <div class="details mt-3 d-flex gap-2">
+              <img
+                class="rounded-pill"
+                t-attf-src="/web/image/testimonials.model/{{ Test.id }}/img_url"
+              />
+              <div class="ms-2 text-start">
+                <h4 class="fs-3 fw-bolder" t-out="Test.name" />
+                <p class="text-dark-50 w-4" t-out="Test.job_title" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </t>
+    </section>
+  </t>
+</templates>

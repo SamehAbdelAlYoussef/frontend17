@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template name="Taqat Maintenance Home" id="maintenance_home_page" inherit_id="website.homepage" active="True">
+
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <t t-set="additional_title" t-valuef="Maintenance Home"/>
+                <t t-set="service_type_ids"
+                   t-value="request.env['website.service.type'].search([])"/>
+                <t t-set="latest_posts"
+                   t-value="request.env['blog.post'].search([], order='create_date desc', limit=7)"/>
+                <div id="wrap" class="oe_structure oe_empty">
+                    <section class="pb72 hero_section text-white">
+                        <div class="hero_section-inner">
+                            <div class="container">
+                                <div class="row">
+                                    <!-- Text Column -->
+                                    <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column text-center text-md-start gap-lg-4 hero-txt o_animate o_anim_fade_in o_anim_from_left py-lg-5 py-3">
+                                        <h1 class="display-1 fw-bold pe-lg-4">Facility Management at Global Standards
+                                        </h1>
+                                        <h4 class="fw-normal pe-lg-4" style="line-height: 28px;">
+                                            We deliver interactive facility management services, from preventive
+                                            facility management services, repairs, and renovations to operations, safety
+                                            and security management, cleaning services, and complaint handling by
+                                            experts and powered by advanced technologies. We ensure exceptional
+                                            performance, operational efficiency, and user comfort through strict
+                                            adherence to the international standards. Taqat for Facility Management…
+                                            Where Quality, Safety, and Sustainability are integrated Together.
+                                        </h4>
+                                        <div class="d-flex justify-content-center justify-content-lg-start gap-2 gap-lg-3 my-3 ">
+                                            <a t-attf-href="/services"
+                                               class="btn btn-primary text-dark d-flex align-items-center justify-content-center px-md-4 px-2 ">
+                                                Explore our services
+                                                <i class="bi bi-arrow-right ms-lg-3 ms-1"/>
+
+
+                                            </a>
+                                            <a t-attf-href="/contactus" class="btn btn-primary text-dark px-md-4 px-2">
+                                                Get in Touch
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Image Column -->
+                                    <div class="col-lg-6 order-1 order-lg-2 d-flex gap-1 gap-lg-4 o_animate o_anim_fade_in">
+                                        <img src="/theme_maintenance/static/src/imgs/y_home/hero.webp" alt="Hero1"
+                                             class="w-100"/>
+                                    </div>
+                                </div>
+
+                                <!-- Second Row -->
+                                <div class="row pt32">
+                                    <div class="col-lg-6 second-hero-row o_animate o_anim_fade_in">
+                                        <img src="/theme_maintenance/static/src/imgs/y_home/bulider.webp"
+                                             alt="service_bulider" class="w-100 h-100"/>
+                                    </div>
+                                    <div class="col-lg-6 second-hero-row o_animate o_anim_fade_in o_anim_from_bottom">
+                                        <h4 class="mb-lg-3">Why Choose Taqat for Facilities Management?</h4>
+                                        <h2 class="trusted-heading fw-semibold">Trusted Expertise… Customized Solutions…
+                                            24/7 Support
+                                        </h2>
+                                        <ul class="list-unstyled d-flex flex-column gap-2 gap-lg-4">
+                                            <li>
+                                                <h3 class="fw-semibold mb16">Proven experience in facility management
+                                                    services
+                                                </h3>
+                                                <h4 class="fw-normal">An exceptional track record in operating and
+                                                    maintaining facilities to the global standards.
+                                                </h4>
+                                            </li>
+                                            <li>
+                                                <h3 class="fw-semibold mb16">Flexible plans customized to both
+                                                    commercial and
+                                                    residential needs
+                                                </h3>
+                                                <h4 class="fw-normal">Bespoke facility management services designed for
+                                                    efficiency, reliability, and cost-effectiveness.
+                                                </h4>
+                                            </li>
+                                            <li>
+                                                <h3 class="fw-semibold mb16">24/7 Support</h3>
+                                                <h4 class="fw-normal">Highly trained professionals ready to respond
+                                                    promptly and deliver with precision at any time.
+                                                </h4>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="pt72 pb72 technical_services">
+                        <div class="container">
+                            <t t-foreach="service_type_ids" t-as="service_type">
+                                <div class="my-lg-5 my-3 pb-3">
+                                    <h1 class="display-1 mb-lg-3 fw-bold" t-field="service_type.name"/>
+                                    <h4 class="fw-normal" t-field="service_type.description"/>
+                                </div>
+                                <div class="row cards-container">
+                                    <t t-foreach="service_type.service_ids" t-as="service">
+                                        <div class="col-lg-6 col-xl-3 cards-container-item mb-5">
+                                            <a t-attf-href="/service/{{slug(service)}}" class="d-block w-100">
+                                                <div class="position-relative span-div w-100"
+                                                     t-attf-style="background-image:url(/web/image/website.service/{{service.id}}/image_512)">
+                                                    <img src="/theme_maintenance/static/src/imgs/y_home/Frame.svg"
+                                                         class="position-absolute span_div-img"/>
+                                                    <span class="flip-badge text-white fw-bold pe-4 ps-4 py-2 position-relative"
+                                                          style="top:5px;">
+                                                        <span class="front bg-primary rounded-pill d-flex align-items-center justify-content-center position-absolute"
+                                                              t-out="'%02d.' % (service_index + 1)"/>
+                                                        <span t-raw="service.icon"/>
+
+                                                        <span class="back bg-primary rounded-pill d-flex align-items-center justify-content-center position-absolute">
+                                                            <span t-raw="service.icon"/>
+                                                        </span>
+                                                    </span>
+                                                </div>
+                                                <div class="bg-light d-flex text-dark p-2 mt-2 rounded-5 justify-content-center">
+                                                    <h5 class="fw-semibold" t-field="service.tec_name"/>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </t>
+                                    <!-- Contact Card -->
+                                    <div class="col-lg-6 col-xl-3 d-flex flex-column align-items-center justify-content-start cards-container-item mb-5">
+                                        <a href="/contactus" class="w-100" style="aspect-ratio:3/2;">
+                                            <div class="bg-dark position-relative contact-bg p-4 h-100 d-flex justify-content-center align-items-center text-center">
+                                                <h3 class="text-white fw-semibold">Contact us now and get the best
+                                                    quote
+                                                </h3>
+                                            </div>
+                                            <div class="bg-light d-flex text-dark p-2 mt-2 rounded-5 justify-content-center w-100">
+                                                <h5 class="fw-semibold">Contact us</h5>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </t>
+                        </div>
+                    </section>
+
+                    <section class="pb72 pt72 bg-light bottom_bg eng-sec">
+                        <div class="container ">
+                            <div class="engineer_section-inner">
+
+
+                                <div class="row py-lg-5">
+                                    <div class="col-lg-5 position-relative engineer_container p-5 ">
+
+                                        <img src="/theme_maintenance/static/src/imgs/y_home/engineers.webp"
+                                             class="img-fluid rounded-4 position-relative  engineer_img w-100 h-100 w-cover"
+                                             style="z-index:3;"/>
+                                    </div>
+                                    <div class="col-lg-7 d-flex flex-column gap-lg-4 justify-content-center txt-eng">
+                                        <div>
+
+                                            <h4 class="text-primary py-3">About Us</h4>
+                                            <h4 class="text-primary py-1">Pioneers of Facility Management in Qatar</h4>
+                                            <h2>Trusted Expertise… Customized Solutions… 24/7 Support</h2>
+                                        </div>
+                                        <h4 class="text-muted" style="line-height: 28px;">Drawing on proven expertise
+                                            and
+                                            innovative vision, we provide extraordinary
+                                            facility management solutions founded on quality, sustainability, and
+                                            creative transformation.
+                                            <br/>
+                                            As leaders in Qatar’s facility management industry, we harmonize human
+                                            expertise and advanced technology to shape secure, high-performing, and
+                                            future-focused environments that foster success for organizations and
+                                            individuals.
+                                        </h4>
+
+                                        <a t-attf-href="/aboutus" class="text-dark fw-semibold">
+                                            Read more
+                                            <i class="bi bi-arrow-right ms-lg-3 ms-1"/>
+
+                                        </a>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="pb72 pt72 our_clients">
+                        <div class="container">
+
+                            <div class="d-flex flex-column align-items-center py-lg-5">
+                                <h4 class="text-primary">Our Clients</h4>
+                            </div>
+
+
+                            <div id="clientCarousel" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <div class="row p-4 text-white justify-content-evenly ">
+
+                                            <div class="col-lg-6 card-bg-light p-4 d-flex flex-column gap-2 mb-4">
+                                                <h2 class="h2">Lusail Towers</h2>
+                                                <h4 class="h4">We are privileged to provide a suite of high-quality
+                                                    facility
+                                                    management services to this iconic Qatari landmark, including:
+                                                </h4>
+                                                <h4 class="h4">HVAC System Maintenance</h4>
+                                                <h4 class="h4">Electrical maintenance</h4>
+                                                <h4 class="h4">Fire &amp; Safety Systems Maintenance</h4>
+                                                <h4 class="h4">Elevator &amp; Escalator Maintenance</h4>
+                                                <h4 class="h4">External infrastructure</h4>
+                                            </div>
+                                            <div class="col-lg-5 ">
+                                                <div class="row h-100">
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="row p-4 text-white justify-content-evenly ">
+
+                                            <div class="col-lg-6 card-bg-light p-4 d-flex flex-column gap-2 mb-4">
+                                                <h2 class="h2">Al Khair Tower</h2>
+                                                <h4 class="h4">Our partnership with Al Khair Tower in Doha includes
+                                                    delivering comprehensive facility management solutions, such as:
+                                                </h4>
+                                                <h4 class="h4">Maintenance of HVAC and electrical systems</h4>
+                                                <h4 class="h4">Maintenance of plumbing, elevators, and fire systems</h4>
+                                                <h4 class="h4">Contract and supplier management</h4>
+                                                <h4 class="h4">Cleaning services management</h4>
+                                                <h4 class="h4">Oversight of regulatory and health compliance</h4>
+                                            </div>
+                                            <div class="col-lg-5 ">
+                                                <div class="row h-100">
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="row p-4 text-white justify-content-evenly ">
+
+                                            <div class="col-lg-6 card-bg-light p-4 d-flex flex-column gap-2 mb-4">
+                                                <h2 class="h2">300 Housing Units</h2>
+                                                <h4 class="h4">Beyond commercial properties, we have also managed
+                                                    facilities
+                                                    for 300 housing units in Qatar, providing:
+                                                </h4>
+                                                <h4 class="h4">Cleaning services management</h4>
+                                                <h4 class="h4">Handling complaints and feedback to enhance resident
+                                                    satisfaction
+                                                </h4>
+                                                <h4 class="h4">Security and safety management</h4>
+                                                <h4 class="h4">Implementation of environmental principles and resource
+                                                    conservation
+                                                </h4>
+                                                <h4 class="h4">Maintenance of HVAC, electrical, plumbing, elevator, and
+                                                    fire
+                                                    safety systems
+                                                </h4>
+                                            </div>
+                                            <div class="col-lg-5 ">
+                                                <div class="row h-100">
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+                                                    <div class="col-lg-4 mb-4 px-0 px-lg-3">
+
+                                                        <img src="/theme_maintenance/static/src/imgs/y_home/blanck_img.webp"
+                                                             alt="lussail" class="w-100 h-100"
+                                                             style="border-radius:24px;"/>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                                <div class="d-flex justify-content-center gap-lg-4 gap-2 buttons-div">
+
+                                    <a class="scroll-btn scroll-left btn btn-light  start-50  z-3 px-2"
+                                       href="#clientCarousel" role="button" data-bs-slide="prev">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                                             viewBox="0 0 28 28"
+                                             fill="none">
+                                            <path d="M22.6958 14.4379H5.48568M5.48568 14.4379C5.48568 14.4379 10.364 11.2297 11.3552 8.56836M5.48568 14.4379C5.48568 14.4379 9.79826 17.4525 11.3552 20.3075"
+                                                  stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                        </svg>
+                                    </a>
+                                    <a class="scroll-btn scroll-right btn btn-light start-50 z-3 px-2"
+                                       href="#clientCarousel" role="button" data-bs-slide="next">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                                             viewBox="0 0 28 28"
+                                             fill="none">
+                                            <path d="M5.3042 14.4379H22.5143M22.5143 14.4379C22.5143 14.4379 17.636 11.2297 16.6448 8.56836M22.5143 14.4379C22.5143 14.4379 18.2017 17.4525 16.6448 20.3075"
+                                                  stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <section class="pt72 pb72 facility_managment">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-7 d-flex flex-column gap-lg-4 order-2 pt-5 pt-lg-3 order-lg-1">
+                                    <h2 class="pb-2 ">Taqat for Facility Management Vision</h2>
+                                    <h3>To be among the leading facility management providers in the Qatari market by
+                                        delivering professional services founded on:
+                                    </h3>
+                                    <ul class="list-unstyled d-flex flex-column gap-2 gap-lg-4">
+                                        <li class="d-flex gap-3">
+                                            <span class="icon-wrapper d-flex align-items-center p-2 justify-content-center bg-primary rounded-2 ">
+                                                <i class="fa fa-check-circle text-white fs-5"/>
+                                            </span>
+                                            <div class="d-flex flex-column gap-lg-2">
+                                                <h3 class="mb-1 fw-semibold">Operational quality and rapid response</h3>
+                                                <h6 class="mb-0 text-muted small">
+                                                    We are committed to providing efficient and accurate services that
+                                                    meet client needs effectively, supported by expert teams available
+                                                    24/7.
+                                                </h6>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex gap-3">
+                                            <span class="icon-wrapper d-flex align-items-center p-2 justify-content-center bg-primary rounded-2 ">
+                                                <i class="fa fa-check-circle text-white fs-5"></i>
+                                            </span>
+                                            <div class="d-flex flex-column gap-lg-2">
+                                                <h3 class="mb-1 fw-semibold">Adherence to international standards
+                                                </h3>
+                                                <h6 class="mb-0 text-muted small">
+                                                    We apply global best practices in facility management to ensure
+                                                    compliance, safety, and sustainable operational excellence.
+                                                </h6>
+                                            </div>
+                                        </li>
+
+                                        <li class="d-flex gap-3">
+                                            <span class="icon-wrapper d-flex align-items-center p-2 justify-content-center bg-primary rounded-2 ">
+                                                <i class="fa fa-check-circle text-white fs-5"></i>
+                                            </span>
+                                            <div class="d-flex flex-column gap-lg-2">
+                                                <h3 class="mb-1 fw-semibold">Continuous Improvement Through Data
+                                                    Analysis and Performance Evaluation
+                                                </h3>
+                                                <h6 class="mb-0 text-muted small">
+                                                    We utilize advanced digital tools to monitor performance and analyze
+                                                    data to improve informed decision-making and ongoing development.
+                                                </h6>
+                                            </div>
+                                        </li>
+
+                                        <li class="d-flex gap-3">
+                                            <span class="icon-wrapper d-flex align-items-center p-2 justify-content-center bg-primary rounded-2 ">
+                                                <i class="fa fa-check-circle text-white fs-5"></i>
+                                            </span>
+                                            <div class="d-flex flex-column gap-lg-2">
+                                                <h3 class="mb-1 fw-semibold">Sustainability and digital
+                                                    transformation.
+                                                </h3>
+                                                <h6 class="mb-0 text-muted small">
+                                                    We integrate environmental solutions and innovative technologies to
+                                                    reduce environmental impact, improve energy efficiency, and enhance
+                                                    service quality.
+                                                </h6>
+                                            </div>
+                                        </li>
+
+                                        <li class="d-flex gap-3">
+                                            <span class="icon-wrapper d-flex align-items-center p-2 justify-content-center bg-primary rounded-2 ">
+                                                <i class="fa fa-check-circle text-white fs-5"></i>
+                                            </span>
+                                            <div class="d-flex flex-column gap-lg-2">
+                                                <h3 class="mb-1 fw-semibold">Delivering Excellence to Elevate Client
+                                                    Satisfaction
+                                                </h3>
+                                                <h6 class="mb-0 text-muted small">
+                                                    From the very first interaction to final delivery, we ensure
+                                                    seamless communication, quick response times, and precise execution.
+                                                </h6>
+                                            </div>
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                                <div class="col-lg-5 position-relative order-1 order-lg-2"
+                                     style="max-height:740px;">
+                                    <div class=" rounded-3 position-absolute h-75 w-75 start-0 facility_managment-bg1"/>
+                                    <div class=" rounded-3 position-absolute h-75 w-75  end-0  facility_managment-bg2"/>
+
+                                    <div class="h-100">
+
+
+                                        <img src="/theme_maintenance/static/src/imgs/y_home/group-confident.webp"
+                                             class="img-fluid position-relative w-100 h-100 facility_managment-img1"/>
+                                        <img src="/theme_maintenance/static/src/imgs/y_home/image-bg.webp"
+                                             class="position-absolute w-50  h-100 opacity-50 facility_managment-img2"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <section class="pt120 pb120 reviews_section">
+                        <div class="d-flex flex-column align-items-center py-lg-5">
+                            <h4 class="text-primary">Our Clients' Feedback</h4>
+                            <h1 class="text-white text-center">What are our clients saying about us?</h1>
+                        </div>
+
+                        <div class="testimonials-carousel cards_container pb-lg-5">
+
+                            <!-- Testimonial 1 -->
+                            <div class="testimonial-card card-bg-light p-4 text-white position-relative" data-name="Testimonial">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                     class="position-absolute top-0 text-white-50 me-0 quote_icon"
+                                     viewBox="0 0 128 128" fill="none">
+                                    <path d="M84.8534 65.9756H109.867C109.44 90.8823 104.533 94.989 89.2267 104.056C87.4667 105.122 86.88 107.362 87.9467 109.176C89.0134 110.936 91.2534 111.522 93.0667 110.456C111.093 99.789 117.387 93.2823 117.387 62.2423V33.4956C117.387 24.3756 109.973 17.0156 100.907 17.0156H84.9067C75.52 17.0156 68.4267 24.109 68.4267 33.4956V49.4956C68.3734 58.8823 75.4667 65.9756 84.8534 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                    <path d="M27.1466 65.9756H52.16C51.7333 90.8823 46.8266 94.989 31.52 104.056C29.76 105.122 29.1733 107.362 30.24 109.176C31.3066 110.936 33.5466 111.522 35.36 110.456C53.3866 99.789 59.68 93.2823 59.68 62.2423V33.4956C59.68 24.3756 52.2666 17.0156 43.2 17.0156H27.2C17.76 17.0156 10.6666 24.109 10.6666 33.4956V49.4956C10.6666 58.8823 17.76 65.9756 27.1466 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                </svg>
+                                <div class="d-flex align-items-center mb-3 user_info">
+                                    <img src="/theme_maintenance/static/src/imgs/y_home/person.svg"
+                                         alt="Ahmad Al-Rashid" class="rounded-circle person_img"
+                                         width="48" height="48" style="object-fit:cover;"/>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Ahmad Al-Rashid</h6>
+                                        <small class="text-light">Facility Manager</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="me-2 fs-3" style="color:#FD853A;">
+                                        <i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/>
+                                    </div>
+                                    <span class="fw-bold">5</span>
+                                </div>
+                                <h4 class="mb-0 small line-clamp-5">Outstanding maintenance service! The team responded quickly to our HVAC emergency and had everything running smoothly within hours. Their preventive maintenance program has significantly reduced our downtime.</h4>
+                            </div>
+
+                            <!-- Testimonial 2 -->
+                            <div class="testimonial-card card-bg-light p-4 text-white position-relative" data-name="Testimonial">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                     class="position-absolute top-0 text-white-50 me-0 quote_icon"
+                                     viewBox="0 0 128 128" fill="none">
+                                    <path d="M84.8534 65.9756H109.867C109.44 90.8823 104.533 94.989 89.2267 104.056C87.4667 105.122 86.88 107.362 87.9467 109.176C89.0134 110.936 91.2534 111.522 93.0667 110.456C111.093 99.789 117.387 93.2823 117.387 62.2423V33.4956C117.387 24.3756 109.973 17.0156 100.907 17.0156H84.9067C75.52 17.0156 68.4267 24.109 68.4267 33.4956V49.4956C68.3734 58.8823 75.4667 65.9756 84.8534 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                    <path d="M27.1466 65.9756H52.16C51.7333 90.8823 46.8266 94.989 31.52 104.056C29.76 105.122 29.1733 107.362 30.24 109.176C31.3066 110.936 33.5466 111.522 35.36 110.456C53.3866 99.789 59.68 93.2823 59.68 62.2423V33.4956C59.68 24.3756 52.2666 17.0156 43.2 17.0156H27.2C17.76 17.0156 10.6666 24.109 10.6666 33.4956V49.4956C10.6666 58.8823 17.76 65.9756 27.1466 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                </svg>
+                                <div class="d-flex align-items-center mb-3 user_info">
+                                    <img src="/theme_maintenance/static/src/imgs/y_home/person.svg"
+                                         alt="Sara Mohammed" class="rounded-circle person_img"
+                                         width="48" height="48" style="object-fit:cover;"/>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Sara Mohammed</h6>
+                                        <small class="text-light">Operations Director</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="me-2 fs-3" style="color:#FD853A;">
+                                        <i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star-half-o"/>
+                                    </div>
+                                    <span class="fw-bold">4.5</span>
+                                </div>
+                                <h4 class="mb-0 small line-clamp-5">Professional and reliable. Their electrical maintenance team is highly skilled, and the regular inspections have helped us maintain compliance with all safety regulations. Highly recommended for any facility.</h4>
+                            </div>
+
+                            <!-- Testimonial 3 -->
+                            <div class="testimonial-card card-bg-light p-4 text-white position-relative" data-name="Testimonial">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                     class="position-absolute top-0 text-white-50 me-0 quote_icon"
+                                     viewBox="0 0 128 128" fill="none">
+                                    <path d="M84.8534 65.9756H109.867C109.44 90.8823 104.533 94.989 89.2267 104.056C87.4667 105.122 86.88 107.362 87.9467 109.176C89.0134 110.936 91.2534 111.522 93.0667 110.456C111.093 99.789 117.387 93.2823 117.387 62.2423V33.4956C117.387 24.3756 109.973 17.0156 100.907 17.0156H84.9067C75.52 17.0156 68.4267 24.109 68.4267 33.4956V49.4956C68.3734 58.8823 75.4667 65.9756 84.8534 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                    <path d="M27.1466 65.9756H52.16C51.7333 90.8823 46.8266 94.989 31.52 104.056C29.76 105.122 29.1733 107.362 30.24 109.176C31.3066 110.936 33.5466 111.522 35.36 110.456C53.3866 99.789 59.68 93.2823 59.68 62.2423V33.4956C59.68 24.3756 52.2666 17.0156 43.2 17.0156H27.2C17.76 17.0156 10.6666 24.109 10.6666 33.4956V49.4956C10.6666 58.8823 17.76 65.9756 27.1466 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                </svg>
+                                <div class="d-flex align-items-center mb-3 user_info">
+                                    <img src="/theme_maintenance/static/src/imgs/y_home/person.svg"
+                                         alt="Khalid Hassan" class="rounded-circle person_img"
+                                         width="48" height="48" style="object-fit:cover;"/>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Khalid Hassan</h6>
+                                        <small class="text-light">Building Owner</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="me-2 fs-3" style="color:#FD853A;">
+                                        <i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/>
+                                    </div>
+                                    <span class="fw-bold">5</span>
+                                </div>
+                                <h4 class="mb-0 small line-clamp-5">We've been working with this team for over two years now. Their comprehensive facility management approach covers everything from plumbing to fire safety. The quality of work is consistently excellent.</h4>
+                            </div>
+
+                            <!-- Testimonial 4 -->
+                            <div class="testimonial-card card-bg-light p-4 text-white position-relative" data-name="Testimonial">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"
+                                     class="position-absolute top-0 text-white-50 me-0 quote_icon"
+                                     viewBox="0 0 128 128" fill="none">
+                                    <path d="M84.8534 65.9756H109.867C109.44 90.8823 104.533 94.989 89.2267 104.056C87.4667 105.122 86.88 107.362 87.9467 109.176C89.0134 110.936 91.2534 111.522 93.0667 110.456C111.093 99.789 117.387 93.2823 117.387 62.2423V33.4956C117.387 24.3756 109.973 17.0156 100.907 17.0156H84.9067C75.52 17.0156 68.4267 24.109 68.4267 33.4956V49.4956C68.3734 58.8823 75.4667 65.9756 84.8534 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                    <path d="M27.1466 65.9756H52.16C51.7333 90.8823 46.8266 94.989 31.52 104.056C29.76 105.122 29.1733 107.362 30.24 109.176C31.3066 110.936 33.5466 111.522 35.36 110.456C53.3866 99.789 59.68 93.2823 59.68 62.2423V33.4956C59.68 24.3756 52.2666 17.0156 43.2 17.0156H27.2C17.76 17.0156 10.6666 24.109 10.6666 33.4956V49.4956C10.6666 58.8823 17.76 65.9756 27.1466 65.9756Z"
+                                          fill="#667085" fill-opacity="0.3"/>
+                                </svg>
+                                <div class="d-flex align-items-center mb-3 user_info">
+                                    <img src="/theme_maintenance/static/src/imgs/y_home/person.svg"
+                                         alt="Fatima Al-Sayed" class="rounded-circle person_img"
+                                         width="48" height="48" style="object-fit:cover;"/>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Fatima Al-Sayed</h6>
+                                        <small class="text-light">Property Manager</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="me-2 fs-3" style="color:#FD853A;">
+                                        <i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/><i class="fa fa-star"/>
+                                    </div>
+                                    <span class="fw-bold">5</span>
+                                </div>
+                                <h4 class="mb-0 small line-clamp-5">Exceptional cleaning and landscaping services. The team is always punctual, thorough, and professional. Our tenants have noticed the difference immediately. Great value for the quality provided.</h4>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <section class="more_blogs pt72 pb72">
+                        <div class="container position-relative py-lg-5">
+
+                            <!-- Left arrow -->
+                            <button class="scroll-btn scroll-left btn btn-light position-absolute  start-0 translate-middle-y z-3 p-2 d-flex justify-content-center align-items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"
+                                     fill="none">
+                                    <path d="M22.6958 14.4379H5.48568M5.48568 14.4379C5.48568 14.4379 10.364 11.2297 11.3552 8.56836M5.48568 14.4379C5.48568 14.4379 9.79826 17.4525 11.3552 20.3075"
+                                          stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                </svg>
+                            </button>
+
+                            <!-- Section Header -->
+                            <div class="d-flex flex-column align-items-center gap-lg-3 pb-lg-5 pb-3 text-center">
+                                <h4 class="text-primary">Our Blog</h4>
+                                <h1>Latest trends &amp; Inspiring Ideas</h1>
+                                <h4 class="text-700">Discover trends and expert perspectives in facility management,
+                                    with in-depth analyses on best practices and innovative solutions. Gain valuable
+                                    knowledge from our experts on sustainability, digital transformation, and
+                                    intelligent maintenance strategies. Our blog is your reliable hub for insights that
+                                    drive operational efficiency, sustainable practices, and excellence in facility
+                                    management.
+                                </h4>
+                            </div>
+
+                            <!-- Owl Carousel -->
+                            <div class="owl-carousel blog-carousel">
+                                <t t-foreach="latest_posts" t-as="post">
+                                    <t t-set="image_url"
+                                       t-value="post._get_background(height=_resize_height, width=_resize_width).replace('url(', '').replace(')', '').strip('\'\'')"/>
+                                    <div class="item">
+                                        <div class="contain-card position-relative overflow-hidden rounded-3 w-100">
+                                            <!-- Background image -->
+                                            <div t-att-style="'background-image: url(%s);' % image_url"
+                                                 class="blog_img position-absolute top-0 start-0 w-100 h-100 bg-cover bg-center">
+                                            </div>
+
+                                            <!-- Text overlay -->
+                                            <div class="position-absolute bg-white d-flex flex-column align-items-center rounded-3 p-3 w-75 gap-lg-2 contain-card-txt"
+                                                 style="bottom: 20px; left: 50%; transform: translateX(-50%);">
+                                                <h4 class="fw-bold text-center line-clamp-1" t-field="post.name"/>
+                                                <h6 class="text-center line-clamp-2" t-out="post.subtitle or ''"/>
+                                                <a t-att-href="post.website_url" class="text-dark fw-semibold">Read More
+                                                    <i class="bi bi-arrow-right ms-lg-3 ms-1"/>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </t>
+                            </div>
+
+                            <!-- Right arrow -->
+                            <button class="scroll-btn scroll-right btn btn-light position-absolute end-0 translate-middle-y z-3 p-2 d-flex justify-content-center align-items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"
+                                     fill="none">
+                                    <path d="M5.3042 14.4379H22.5143M22.5143 14.4379C22.5143 14.4379 17.636 11.2297 16.6448 8.56836M22.5143 14.4379C22.5143 14.4379 18.2017 17.4525 16.6448 20.3075"
+                                          stroke="#1C2126" stroke-width="2.17391" stroke-linecap="square"/>
+                                </svg>
+                            </button>
+
+                            <!-- Button -->
+                            <div class="d-flex justify-content-center mt-lg-3 disc_blogs">
+                                <a t-attf-href="/blog" class="btn btn-primary text-dark">Discover All Blogs
+                                    <i class="bi bi-arrow-right ms-lg-3 ms-1"/>
+                                </a>
+                            </div>
+
+                        </div>
+                    </section>
+
+                </div>
+
+            </xpath>
+        </template>
+    </data>
+</odoo>

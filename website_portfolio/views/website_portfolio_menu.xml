@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Main Menu -->
+    <menuitem id="menu_website_portfolio_root"
+              name="Portfolios"
+              parent="website.menu_website_configuration"
+              sequence="40"/>
+
+    <!-- Portfolios Menu -->
+    <menuitem id="menu_website_portfolio"
+              name="Portfolios"
+              parent="menu_website_portfolio_root"
+              action="action_website_portfolio"
+              sequence="10"/>
+
+</odoo>

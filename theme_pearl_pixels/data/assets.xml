@@ -1,0 +1,86 @@
+<odoo>
+    <data noupdate="1">
+
+        <!-- CSS Assets -->
+        <record id="theme_pearl_pixels.bootstrap_icons" model="theme.ir.asset">
+            <field name="name">Bootstrap Icons</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/lib/bootstrap-icons/bootstrap-icons.min.css</field>
+        </record>
+
+        <record id="theme_pearl_pixels.customize_scss" model="theme.ir.asset">
+            <field name="name">Customize SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/scss/customize.scss</field>
+        </record>
+
+        <record id="theme_pearl_pixels.dev_scss" model="theme.ir.asset">
+            <field name="name">Dev SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/scss/dev.scss</field>
+        </record>
+
+        <record id="theme_pearl_pixels.main_scss" model="theme.ir.asset">
+            <field name="name">Main SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/scss/main.scss</field>
+        </record>
+
+        <record id="theme_pearl_pixels.dev_perl_scss" model="theme.ir.asset">
+            <field name="name">Dev Perl SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/scss/dev_perl.scss</field>
+        </record>
+
+        <record id="theme_pearl_pixels.owl_carousel_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/lib/owl-carousel/css/owl.carousel.min.css</field>
+        </record>
+
+        <record id="theme_pearl_pixels.owl_carousel_theme_default_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel Theme Default CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/lib/owl-carousel/css/owl.theme.default.min.css</field>
+        </record>
+
+        <!-- JavaScript Assets -->
+        <record id="theme_pearl_pixels.owl_carousel_js" model="theme.ir.asset">
+            <field name="name">Owl Carousel JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/lib/owl-carousel/js/owl.carousel.min.js</field>
+        </record>
+
+        <record id="theme_pearl_pixels.owl_init_js" model="theme.ir.asset">
+            <field name="name">Owl Init JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/js/owl-init.js</field>
+        </record>
+
+        <record id="theme_pearl_pixels.index_js" model="theme.ir.asset">
+            <field name="name">Index JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/js/index.js</field>
+        </record>
+
+        <record id="theme_pearl_pixels.main_js" model="theme.ir.asset">
+            <field name="name">Main JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/js/main.js</field>
+        </record>
+
+        <record id="theme_pearl_pixels.slider_clients_js" model="theme.ir.asset">
+            <field name="name">Slider Clients JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_pearl_pixels/static/src/js/slider_clients.js</field>
+        </record>
+
+        <!-- Primary Variables -->
+        <record id="theme_pearl_pixels._assets_primary_variables" model="theme.ir.asset">
+            <field name="name">Assets Primary Variables</field>
+            <field name="bundle">web._assets_primary_variables</field>
+            <field name="path">theme_pearl_pixels/static/src/scss/primary_variables.scss</field>
+        </record>
+
+    </data>
+</odoo>

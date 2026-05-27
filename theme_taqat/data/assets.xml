@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Bootstrap Icons -->
+        <record id="theme_taqat.bootstrap_icons_css" model="theme.ir.asset">
+            <field name="name">Bootstrap Icons CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/bootstrap-icons/bootstrap-icons.css</field>
+        </record>
+
+        <!-- Owl Carousel Library -->
+        <record id="theme_taqat.owl_carousel_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/owl-carousel/css/owl.carousel.min.css</field>
+        </record>
+
+        <record id="theme_taqat.owl_carousel_theme_default_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel Theme Default CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/owl-carousel/css/owl.theme.default.min.css</field>
+        </record>
+
+        <record id="theme_taqat.owl_carousel_js" model="theme.ir.asset">
+            <field name="name">Owl Carousel JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/owl-carousel/js/owl.carousel.min.js</field>
+        </record>
+
+        <!-- International Telephone Input Library -->
+        <record id="theme_taqat.intl_tel_input_css" model="theme.ir.asset">
+            <field name="name">Intl Tel Input CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/intl-tel-input-25.2.1/build/css/intlTelInput.min.css</field>
+        </record>
+
+        <record id="theme_taqat.intl_tel_input_utils_js" model="theme.ir.asset">
+            <field name="name">Intl Tel Input Utils JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/lib/intl-tel-input-25.2.1/build/js/intlTelInputWithUtils.js</field>
+        </record>
+
+        <!-- Custom JavaScript -->
+        <record id="theme_taqat.intl_tel_input_init_js" model="theme.ir.asset">
+            <field name="name">Intl Tel Input Initialization JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/js/intlTelInput.js</field>
+        </record>
+
+                <record id="theme_taqat.lib_call_js" model="theme.ir.asset">
+                    <field name="name">Library Call JS</field>
+                    <field name="bundle">web.assets_frontend</field>
+                    <field name="path">theme_taqat/static/src/js/lib-call.js</field>
+                </record>
+
+        <record id="theme_taqat.script_js" model="theme.ir.asset">
+            <field name="name">Theme Main Script JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/js/script.js</field>
+        </record>
+
+        <!-- SCSS Stylesheets -->
+        <record id="theme_taqat.styles_scss" model="theme.ir.asset">
+            <field name="name">Theme Styles SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/scss/styles.scss</field>
+        </record>
+
+        <record id="theme_taqat.custom_scss" model="theme.ir.asset">
+            <field name="name">Theme Custom SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/scss/custom.scss</field>
+        </record>
+
+        <record id="theme_taqat.style_scss" model="theme.ir.asset">
+            <field name="name">Theme Style SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/scss/style.scss</field>
+        </record>
+
+        <record id="theme_taqat.custom_dev_scss" model="theme.ir.asset">
+            <field name="name">Theme Custom Dev SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_taqat/static/src/scss/custom_dev.scss</field>
+        </record>
+
+        <!-- Primary Variables -->
+        <record id="theme_taqat._assets_primary_variables" model="theme.ir.asset">
+            <field name="name">Assets Primary Variables</field>
+            <field name="bundle">web._assets_primary_variables</field>
+            <field name="path">theme_taqat/static/src/scss/primary_variables.scss</field>
+        </record>
+
+    </data>
+</odoo>

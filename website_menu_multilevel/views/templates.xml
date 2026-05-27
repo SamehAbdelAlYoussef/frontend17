@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Multi-level Menu Templates
+
+        NOTE: The core website.submenu template is already recursive and supports
+        unlimited nesting out of the box. The CSS and JavaScript in this module
+        target the standard Bootstrap dropdown classes, so no template modifications
+        are needed.
+
+        The template inheritance was removed because:
+        1. website.submenu uses t-attf-class (dynamic) which can't be targeted with hasclass()
+        2. The existing .dropdown-menu .dropdown selectors work perfectly
+        3. Fewer template overrides = better upgrade compatibility
+    -->
+</odoo>

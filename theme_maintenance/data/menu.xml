@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- ============================================ -->
+        <!-- TOP LEVEL MENUS -->
+        <!-- ============================================ -->
+        <record id="menu_home" model="theme.website.menu">
+            <field name="name">Home</field>
+            <field name="url">/</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <record id="menu_about" model="theme.website.menu">
+            <field name="name">About Us</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <!-- SERVICES PARENT MENU (no URL - dropdown only) -->
+        <record id="menu_services" model="theme.website.menu">
+            <field name="name">Services</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- CORE SERVICES (Service Type - Level 2) -->
+        <!-- ============================================ -->
+        <record id="menu_services_core" model="theme.website.menu">
+            <field name="name">Core Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <!-- Core Services - Items (Level 3) -->
+        <record id="menu_core_hvac" model="theme.website.menu">
+            <field name="name">HVAC System Maintenance</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/innovative-maintenance-solutions-to-ensure-hvac-year-round-efficiency-7</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <record id="menu_core_electrical" model="theme.website.menu">
+            <field name="name">Electrical Systems</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/achieve-safe-operations-and-stable-performance-by-reliable-maintenance-4</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <record id="menu_core_plumbing" model="theme.website.menu">
+            <field name="name">Plumbing &amp; Water Systems</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/expert-plumbing-excellence-in-every-detail-11</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <record id="menu_core_fire_safety" model="theme.website.menu">
+            <field name="name">Fire &amp; Safety Systems</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/protecting-your-facility-with-the-latest-fire-safety-technologies-6</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+        <record id="menu_core_elevator" model="theme.website.menu">
+            <field name="name">Elevator &amp; Escalator</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/reliable-maintenance-for-safe-elevator-escalator-operation-5</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+
+        <record id="menu_core_control_systems" model="theme.website.menu">
+            <field name="name">Control &amp; Monitoring</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/comprehensive-control-continuous-safety-3</field>
+            <field name="sequence" type="int">60</field>
+        </record>
+
+        <record id="menu_core_infrastructure" model="theme.website.menu">
+            <field name="name">External Infrastructure</field>
+            <field name="parent_id" ref="menu_services_core"/>
+            <field name="url">/service/building-the-foundation-for-sustainable-infrastructure-8</field>
+            <field name="sequence" type="int">70</field>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- SUPPORT SERVICES (Service Type - Level 2) -->
+        <!-- ============================================ -->
+        <record id="menu_services_support" model="theme.website.menu">
+            <field name="name">Support Services</field>
+            <field name="parent_id" ref="menu_services"/>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <!-- Support Services - Items (Level 3) -->
+        <record id="menu_support_waste" model="theme.website.menu">
+            <field name="name">Waste Management</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/reliable-solutions-for-more-sustainable-facility-14</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <record id="menu_support_landscaping" model="theme.website.menu">
+            <field name="name">Landscape &amp; Garden</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/we-bring-spaces-to-life-with-details-that-let-nature-thrive-9</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <record id="menu_support_security" model="theme.website.menu">
+            <field name="name">Security &amp; Guarding</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/your-security-is-our-commitment-12</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <record id="menu_support_cleaning" model="theme.website.menu">
+            <field name="name">Cleaning Services</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/comprehensive-and-systematic-cleaning-solutions-2</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+        <record id="menu_support_callcenter" model="theme.website.menu">
+            <field name="name">Help Desk</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/we-listen-carefully-and-respond-rapidly-1</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+
+        <record id="menu_support_tenant" model="theme.website.menu">
+            <field name="name">Tenant Relations</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/tenant-relations-that-support-comfort-and-harmony-13</field>
+            <field name="sequence" type="int">60</field>
+        </record>
+
+        <record id="menu_support_logistics" model="theme.website.menu">
+            <field name="name">Logistics &amp; Storage</field>
+            <field name="parent_id" ref="menu_services_support"/>
+            <field name="url">/service/logistics-services-secure-storage-and-on-time-delivery-10</field>
+            <field name="sequence" type="int">70</field>
+        </record>
+
+        <!-- ============================================ -->
+        <!-- OTHER TOP LEVEL MENUS -->
+        <!-- ============================================ -->
+        <record id="menu_blogs" model="theme.website.menu">
+            <field name="name">Blogs</field>
+            <field name="url">/blog</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+    </data>
+</odoo>

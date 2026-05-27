@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="services_details_template" name="Services Details Page">
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure">
+                    <section class=" about-hero-section-y pb96"
+                             style="background-image: url('/theme_afriqat/static/src/sources/img/sd1.png')">
+                        <div class="breadcrumb-section py-5"
+                             style="
+                                 background-image: url('/theme_afriqat/static/src/sources/img/breadcrumb.png');
+                                background-position: 15% center;
+                                background-repeat: no-repeat;
+                                 ">
+                            <div class="container">
+                                <nav aria-label="breadcrumb" class="breadcrumb-wrap">
+                                    <ol class="breadcrumb mb-0">
+                                        <li class="breadcrumb-item">
+                                            <a href="/" class="mx-2 text-white">Home</a>
+                                        </li>
+                                        <li class="breadcrumb-item">
+                                            <a href="/" class="mx-2 text-white">Services</a>
+                                        </li>
+                                        <li class="breadcrumb-item active text-secondary">
+                                            <span class="mx-2">Strategic Investment Opportunities</span>
+                                        </li>
+                                    </ol>
+                                </nav>
+
+                                <h1 class="about-title mx-4">Strategic Investment Opportunities</h1>
+                            </div>
+                        </div>
+                    </section>
+                    <!--Offering Section-->
+                    <section class="container py-5 offerings-section">
+                        <div class="text-md-center mb-4">
+                            <h2 class="fw-bold">Our Offerings</h2>
+                            <p class="text-muted mx-auto " style="max-width: 1152px;">
+                                Carefully examined a wide range of investment opportunities that are designed not only to
+                                deliver competitive returns but also to provide a measurable and significant economic impact.
+                            </p>
+                        </div>
+
+                        <div class="row g-4 justify-content-center">
+
+                            <!-- Card 1 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="offering-card p-4 text-center h-100">
+                                    <div class="icon-circle mx-auto mb-3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                  d="M4.0415 23.9583C5.75183 25.6663 8.5005 25.6663 14.0002 25.6663C19.4998 25.6663 22.2497 25.6663 23.9577 23.9572C25.6668 22.2503 25.6668 19.4993 25.6668 13.9997C25.6668 8.50001 25.6668 5.75017 23.9577 4.04101C22.2508 2.33301 19.4998 2.33301 14.0002 2.33301C8.5005 2.33301 5.75066 2.33301 4.0415 4.04101C2.3335 5.75134 2.3335 8.50001 2.3335 13.9997C2.3335 19.4993 2.3335 22.2503 4.0415 23.9583ZM17.0148 21.2738C15.939 21.72 14.7776 21.9221 13.6143 21.8653C12.451 21.8086 11.3148 21.4946 10.2875 20.9458C9.26019 20.3971 8.36739 19.6273 7.67343 18.6919C6.97947 17.7566 6.50161 16.6789 6.2743 15.5367C6.04699 14.3944 6.07588 13.2159 6.35888 12.0861C6.64189 10.9564 7.17197 9.90342 7.91092 9.00319C8.64988 8.10296 9.57932 7.37784 10.6323 6.88009C11.6852 6.38234 12.8355 6.12433 14.0002 6.12467C14.2322 6.12467 14.4548 6.21686 14.6189 6.38096C14.783 6.54505 14.8752 6.76761 14.8752 6.99967C14.8752 7.23174 14.783 7.4543 14.6189 7.61839C14.4548 7.78249 14.2322 7.87467 14.0002 7.87467C12.7888 7.87467 11.6045 8.2339 10.5973 8.90692C9.59004 9.57995 8.80499 10.5365 8.3414 11.6557C7.87781 12.7749 7.75652 14.0065 7.99285 15.1946C8.22919 16.3827 8.81254 17.4741 9.66913 18.3307C10.5257 19.1873 11.6171 19.7707 12.8052 20.007C13.9934 20.2433 15.2249 20.122 16.3441 19.6584C17.4633 19.1948 18.4199 18.4098 19.0929 17.4025C19.7659 16.3953 20.1252 15.2111 20.1252 13.9997C20.1252 13.7676 20.2174 13.5451 20.3814 13.381C20.5455 13.2169 20.7681 13.1247 21.0002 13.1247C21.2322 13.1247 21.4548 13.2169 21.6189 13.381C21.783 13.5451 21.8752 13.7676 21.8752 13.9997C21.8751 15.5572 21.4132 17.0797 20.5479 18.3747C19.6825 19.6697 18.4526 20.679 17.0137 21.275M16.6777 6.59367C16.5715 6.5445 16.4565 6.51712 16.3396 6.51316C16.2226 6.5092 16.1061 6.52873 15.9968 6.5706C15.8876 6.61247 15.7878 6.67583 15.7035 6.75694C15.6191 6.83804 15.5519 6.93523 15.5058 7.04277C15.4597 7.15031 15.4356 7.266 15.435 7.38301C15.4343 7.50002 15.4572 7.61596 15.5022 7.72398C15.5471 7.832 15.6133 7.92991 15.6968 8.0119C15.7803 8.09389 15.8794 8.15831 15.9882 8.20134C17.6989 8.93629 19.0624 10.2998 19.7973 12.0105C19.8396 12.1202 19.9036 12.2203 19.9855 12.3048C20.0673 12.3892 20.1653 12.4563 20.2737 12.502C20.3821 12.5477 20.4985 12.5711 20.6161 12.5708C20.7337 12.5705 20.8501 12.5465 20.9582 12.5002C21.0663 12.4539 21.164 12.3863 21.2453 12.3014C21.3267 12.2165 21.3902 12.1161 21.4319 12.0061C21.4736 11.8962 21.4927 11.7789 21.4881 11.6614C21.4835 11.5439 21.4552 11.4285 21.405 11.3222C20.4933 9.19851 18.8011 7.50589 16.6777 6.59367ZM14.0002 11.3747C14.2322 11.3747 14.4548 11.4669 14.6189 11.631C14.783 11.7951 14.8752 12.0176 14.8752 12.2497V13.1247H15.7502C15.9822 13.1247 16.2048 13.2169 16.3689 13.381C16.533 13.5451 16.6252 13.7676 16.6252 13.9997C16.6252 14.2317 16.533 14.4543 16.3689 14.6184C16.2048 14.7825 15.9822 14.8747 15.7502 14.8747H14.8752V15.7497C14.8752 15.9817 14.783 16.2043 14.6189 16.3684C14.4548 16.5325 14.2322 16.6247 14.0002 16.6247C13.7681 16.6247 13.5455 16.5325 13.3814 16.3684C13.2174 16.2043 13.1252 15.9817 13.1252 15.7497V14.8747H12.2502C12.0181 14.8747 11.7955 14.7825 11.6314 14.6184C11.4674 14.4543 11.3752 14.2317 11.3752 13.9997C11.3752 13.7676 11.4674 13.5451 11.6314 13.381C11.7955 13.2169 12.0181 13.1247 12.2502 13.1247H13.1252V12.2497C13.1252 12.0176 13.2174 11.7951 13.3814 11.631C13.5455 11.4669 13.7681 11.3747 14.0002 11.3747Z"
+                                                  fill="white" />
+                                        </svg>
+                                    </div>
+                                    <h5 class="fw-bold mx-auto" style="max-width: 320px;">Invest in Africa's Next Economy</h5>
+                                    <p class="text-muted mt-2">
+                                        Our focus is on sectors driving sustainable change, ensuring the investment delivers
+                                        both competitive financial returns and measurable economic progress.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="offering-card p-4 text-center h-100">
+                                    <div class="icon-circle mx-auto mb-3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                            <path d="M10.4999 26.25V24.5H15.7517V26.25H10.4999ZM22.7499 11.375C22.751 12.7947 22.4368 14.1969 21.83 15.4804C21.2232 16.7639 20.339 17.8966 19.2412 18.7968C18.1929 19.6613 17.4999 20.8845 17.4999 22.2443V22.75H8.74993V22.358C8.74993 21.0455 8.21968 19.7505 7.18543 18.9403C5.78876 17.8478 4.72147 16.3904 4.10161 14.7291C3.48175 13.0678 3.33347 11.2674 3.67318 9.52704C4.36618 5.79604 7.33418 2.74229 11.0494 1.96704C12.4564 1.65835 13.9146 1.66901 15.3169 1.99825C16.7191 2.32749 18.0298 2.96693 19.1523 3.86953C20.2748 4.77212 21.1807 5.9149 21.8033 7.21379C22.4259 8.51269 22.7494 9.93464 22.7499 11.375ZM7.87493 12.25C7.87493 8.63279 9.95043 6.12504 13.1249 6.12504V4.37504C8.90218 4.37504 6.12493 7.73154 6.12493 12.25H7.87493Z"
+                                                  fill="white" />
+                                        </svg>
+                                    </div>
+                                    <h5 class="fw-bold mx-auto" style="max-width: 320px;">Strategy Meets African Opportunity</h5>
+                                    <p class="text-muted mt-2">
+                                        We offer access to exclusive, de-risked opportunities in Africa, underpinned by
+                                        deep local intelligence and a commitment to measurable impact.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="offering-card p-4 text-center h-100">
+                                    <div class="icon-circle mx-auto mb-3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                            <path d="M11.0229 1.06641L6.22189 1.56576L2.18896 6.7509V9.63162L5.26164 13.0116L8.79527 12.2818L11.4839 12.8195L10.9078 14.8936L12.7514 18.2352L11.8296 20.5781L14.0056 26.9341L16.938 26.4546L19.6266 23.4204L19.857 21.3078L21.5854 20.002L21.2397 16.1995L25.8112 10.3482L22.9681 10.7454L18.6279 3.17893L11.7911 2.71802L11.0229 1.06641ZM24.8231 18.5555L24.0355 19.6963L23.3022 19.7234C22.6542 21.0534 22.6133 21.8025 22.5417 23.3627L23.4923 23.6072L24.6873 20.7554L24.8231 18.5555Z"
+                                                  fill="white" />
+                                        </svg>
+                                    </div>
+                                    <h5 class="fw-bold mx-auto" style="max-width: 320px;">Capital with African Purpose</h5>
+                                    <p class="text-muted mt-2">
+                                        Partner with us to build a resilient, profitable portfolio that actively
+                                        contributes to sustainable African development.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                    <!--execution Section-->
+                    <section id="execution-section" class="container py-5 execution-section">
+                        <div class="text-center mb-5">
+                            <h2 class="fw-bold">Execution</h2>
+                        </div>
+
+                        <div class="row justify-content-center align-items-center gx-5 gy-4">
+
+                            <!-- Left Column -->
+                            <div class="col-lg-4 d-flex flex-column">
+                                <!-- Card 1 -->
+                                <div class="border border-secondary rounded flex-column d-flex gap-3 mb-4 p-3">
+                                    <div class="p-3 number-box">1</div>
+                                    <div>
+                                        <h5 class="fw-bold">Opportunity Sourcing &amp; Due Diligence</h5>
+                                        <p class="text-muted mb-0">
+                                            Identifying and carefully examining high-impact investment opportunities in Africa.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="border border-secondary rounded flex-column d-flex gap-3 p-3">
+                                    <div class="p-3 number-box">3</div>
+                                    <div>
+                                        <h5 class="fw-bold">Implementation &amp; Value Creation</h5>
+                                        <p class="text-muted mb-0">
+                                            Supporting the investee to ensure successful execution, growth, and capital protection.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Center Image -->
+                            <div class="col-lg-4 text-center">
+                                <div class="exec-image-frame p-2 mx-auto">
+                                    <img src="/theme_afriqat/static/src/sources/img/execution.webp" class="img-fluid rounded" alt="Execution Process" />
+                                </div>
+                            </div>
+
+                            <!-- Right Column -->
+                            <div class="col-lg-4 d-flex flex-column">
+                                <!-- Card 2: Move up on mobile -->
+                                <div class="border border-secondary rounded flex-column d-flex gap-3 mb-4 p-3">
+                                    <div class="p-3 number-box">2</div>
+                                    <div>
+                                        <h5 class="fw-bold">Investor Matching &amp; Structuring</h5>
+                                        <p class="text-muted mb-0">
+                                            Matching vetted opportunities with suitable capital sources and structuring deals to maximize returns and impact.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="border border-secondary rounded flex-column d-flex gap-3 p-3">
+                                    <div class="p-3 number-box">4</div>
+                                    <div>
+                                        <h5 class="fw-bold">Impact Reporting &amp; Exit Strategy</h5>
+                                        <p class="text-muted mb-0">
+                                            Rigorous monitoring of financial and impact performance, culminating in a planned exit.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                    <!--   success_stories-->
+                    <section class="success-stories my-5">
+                        <div class="container">
+                            <div class="mt-5">
+                                <h3 class="fw-bold mb-4">Success Stories</h3>
+
+                                <div id="successCarousel" class="carousel slide" data-bs-ride="false">
+                                    <div class="carousel-inner">
+
+                                        <!-- SLIDE 1 -->
+                                        <div class="carousel-item active">
+                                            <div class="bg-100 rounded">
+                                                <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                                    <!-- TEXT -->
+                                                    <div class="story-text p-4">
+                                                        <h5 class="fw-bold mb-2">
+                                                            Company Name One
+                                                        </h5>
+                                                        <p class="mb-3">
+                                                            This is the success story description. You can write the full summary of the project
+                                                            or impact here.
+                                                        </p>
+                                                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                            <i class="fa fa-arrow-right"></i>
+                                                            <span class="ms-2">Read More</span>
+                                                        </a>
+                                                    </div>
+
+                                                    <!-- IMAGE -->
+                                                    <div class="story-image order-first order-md-last">
+                                                        <img src="/theme_afriqat/static/src/sources/img/sp1.webp"
+                                                             class="img-fluid rounded-3"
+                                                             alt="Story 1" />
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- SLIDE 2 -->
+                                        <div class="carousel-item">
+                                            <div class="bg-100 rounded">
+                                                <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                                    <div class="story-text p-4">
+                                                        <h5 class="fw-bold mb-2">
+                                                            Company Name Two
+                                                        </h5>
+                                                        <p class="mb-3">
+                                                            Another success story description goes here showing how your services helped a client.
+                                                        </p>
+                                                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                            <i class="fa fa-arrow-right" />
+                                                            <span class="ms-2">Read More</span>
+                                                        </a>
+                                                    </div>
+
+                                                    <div class="story-image order-first order-md-last">
+                                                        <img src="/theme_afriqat/static/src/sources/img/sp2.webp"
+                                                             class="img-fluid rounded-3"
+                                                             alt="Story 2" />
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- SLIDE 3 (optional) -->
+                                        <div class="carousel-item">
+                                            <div class="bg-100 rounded">
+                                                <div class="story-card d-flex flex-column flex-md-row align-items-center">
+
+                                                    <div class="story-text p-4">
+                                                        <h5 class="fw-bold mb-2">
+                                                            Company Name Three
+                                                        </h5>
+                                                        <p class="mb-3">
+                                                            Add more stories if needed. Each one is a carousel-item.
+                                                        </p>
+                                                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                                                            <i class="fa fa-arrow-right"></i>
+                                                            <span class="ms-2">Read More</span>
+                                                        </a>
+                                                    </div>
+
+                                                    <div class="story-image order-first order-md-last">
+                                                        <img src="/theme_afriqat/static/src/sources/img/sp3.webp"
+                                                             class="img-fluid rounded-3"
+                                                             alt="Story 3" />
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- DESKTOP arrows -->
+                                    <button class="rounded carousel-control-prev d-none d-md-flex"
+                                            type="button"
+                                            data-bs-target="#successCarousel"
+                                            data-bs-slide="prev">
+                                        <span class="rounded carousel-control-prev-icon" />
+                                    </button>
+
+                                    <button class="rounded carousel-control-next d-none d-md-flex"
+                                            type="button"
+                                            data-bs-target="#successCarousel"
+                                            data-bs-slide="next">
+                                        <span class="rounded carousel-control-next-icon" />
+                                    </button>
+
+                                    <!-- MOBILE arrows (centered below card) -->
+                                    <div class="arrow-wrapper d-flex d-md-none justify-content-center mt-3">
+                                        <button class="rounded carousel-control-prev rounded"
+                                                type="button"
+                                                data-bs-target="#successCarousel"
+                                                data-bs-slide="prev">
+                                            <span class="rounded carousel-control-prev-icon" />
+                                        </button>
+
+                                        <button class="rounded carousel-control-next rounded ms-3"
+                                                type="button"
+                                                data-bs-target="#successCarousel"
+                                                data-bs-slide="next">
+                                            <span class="rounded carousel-control-next-icon" />
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- ===== Get In Touch Section ===== -->
+                    <t t-call="theme_afriqat.website_partner" />
+                    <t t-call="theme_afriqat.website_get_in_touch" />
+                </div>
+            </t>
+        </template>
+        <record id="services_details_theme_page" model="theme.website.page">
+            <field name="view_id" ref="theme_afriqat.services_details_template" />
+            <field name="url">/detailsservices</field>
+        </record>
+    </data>
+</odoo>

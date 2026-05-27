@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <!-- CSS Assets -->
+        <record id="theme_afriqat.bootstrap_icons" model="theme.ir.asset">
+            <field name="name">Bootstrap Icons</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/lib/bootstrap-icons/bootstrap-icons.min.css</field>
+        </record>
+
+        <record id="theme_afriqat.custom_scss" model="theme.ir.asset">
+            <field name="name">Custom SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/scss/custom.scss</field>
+        </record>
+
+        <record id="theme_afriqat.main_scss" model="theme.ir.asset">
+            <field name="name">Main SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/scss/main.scss</field>
+        </record>
+
+        <record id="theme_afriqat.dev_scss" model="theme.ir.asset">
+            <field name="name">Dev SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/scss/dev.scss</field>
+        </record>
+
+        <record id="theme_afriqat.service_scss" model="theme.ir.asset">
+            <field name="name">Service SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/scss/service.scss</field>
+        </record>
+
+        <!-- JavaScript Assets -->
+        <record id="theme_afriqat.dev_js" model="theme.ir.asset">
+            <field name="name">Dev JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/js/dev.js</field>
+        </record>
+        <!-- JavaScript Assets -->
+        <record id="theme_afriqat.counter_widget_js" model="theme.ir.asset">
+            <field name="name">Counter Widget Js</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/js/counter_widget.js</field>
+        </record>
+
+        <!-- Primary Variables -->
+        <record id="theme_afriqat.primary_variables_scss" model="theme.ir.asset">
+            <field name="name">Primary Variables SCSS</field>
+            <field name="bundle">web._assets_primary_variables</field>
+            <field name="path">theme_afriqat/static/src/scss/primary_variables.scss</field>
+        </record>
+        <!-- rtl SCSS -->
+        <record id="theme_afriqat.rtl_scss" model="theme.ir.asset">
+            <field name="key">theme_afriqat.rtl_scss</field>
+            <field name="name">Rtl SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_afriqat/static/src/scss/rtl.scss</field>
+        </record>
+    </data>
+</odoo>

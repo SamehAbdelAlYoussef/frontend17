@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_waste" name="Waste Management Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why Choose Us?
+                            </h4>
+                            <h2>Why to choose Taqat’s Waste Management solutions?</h2>
+                            <h4>
+                                At Taqat for Facility management, we go beyond simple disposal to deliver innovative,
+                                sustainable waste management solutions that keep your facilities clean, protect the
+                                environment, and reduce costs, as our expert teams and advanced systems ensure
+                                efficiency at every stage.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Integrated Solutions</h3>
+                                        <h4>From collection and transport to sorting and safe disposal, our operations
+                                            follow strict local and international standards.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Expert Teams &amp; Modern Equipment
+                                        </h3>
+                                        <h4>With qualified professionals and advanced tools, we handle waste effectively
+                                            while maintaining a safe, disruption-free environment.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Sustainability &amp; Recycling</h3>
+                                        <h4>We help you adopt eco-friendly strategies that reduce waste, maximize
+                                            recycling opportunities, and support your sustainability goals.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Insightful Reporting</h3>
+                                        <h4>We develop detailed reports that provide full visibility on waste volumes
+                                            and handling methods to help you track progress and meet environmental
+                                            targets.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How do you Benefit from Taqat’s Waste Management Service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">We provide smart, eco-conscious
+                            waste management solutions that keep your facility spotless, ensure compliance, lower costs,
+                            and bring sustainability into daily operations.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Hygienic Environments</h3>
+                                <h4 class="line-clamp-5">Through safe, scheduled collection, sorting, and transport, we
+                                    maintain hygienic
+                                    environments that reduce health risks effectively.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Stronger Reputation</h3>
+                                <h4 class="line-clamp-5">A clean, well-managed facility reflects professionalism and
+                                    responsibility, which boost
+                                    your organization's credibility.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Health &amp; Safety Protection</h3>
+                                <h4 class="line-clamp-5">Proper waste management prevents unpleasant odors, pests, and
+                                    harmful pollutants,
+                                    safeguarding both people's health and the safety of your site.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the Waste Management needs of a wide range
+                                of sectors, with highly skilled teams and reliable services tailored to the unique
+                                nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporate Offices &amp; Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Communities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals &amp; Healthcare Centers</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels &amp; Hospitality Venues</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Healthcare Facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial Facilities</h2>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Waste Management service
+                                            required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams with scheduled collection and proper disposal.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent service through
+                                            reliable collections and rapid response to any requests.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Waste
+                                                        Management service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams with scheduled collection and proper
+                                                        disposal.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent service
+                                                        through
+                                                        reliable collections and rapid response to any requests.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="theme_service_waste" model="theme.website.service">
+            <field name="name">Reliable Solutions For More Sustainable Facility</field>
+            <field name="sequence">80</field>
+            <field name="view_id" ref="theme_service_view_waste"/>
+            <field name="description">
+                <![CDATA[We deliver integrated waste management to guarantee a healthy environment and efficient operations. Our solutions keep your facility fully compliant with environmental regulations while helping you meet sustainability goals, all through secure, flexible, and 24/7 services.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M19.8552 8.92761L17.7112 21.7276C17.6776 21.9113 17.5808 22.0774 17.4377 22.1972C17.2945 22.317 17.1139 22.3829 16.9272 22.3836H7.07122C6.88453 22.3829 6.70396 22.317 6.56078 22.1972C6.41759 22.0774 6.32082 21.9113 6.28722 21.7276L4.14322 8.92761C4.12475 8.81369 4.13115 8.69712 4.16197 8.58591C4.1928 8.47469 4.24732 8.37147 4.3218 8.28331C4.39628 8.19515 4.48895 8.12415 4.59345 8.07518C4.69795 8.02621 4.81181 8.00043 4.92722 7.99961H19.0552C19.172 7.9981 19.2876 8.02217 19.3941 8.07013C19.5006 8.11808 19.5952 8.18876 19.6715 8.27719C19.7477 8.36563 19.8037 8.46968 19.8354 8.58204C19.8671 8.6944 19.8739 8.81235 19.8552 8.92761ZM20.7992 5.59961C20.7992 5.81178 20.7149 6.01527 20.5649 6.16529C20.4149 6.31532 20.2114 6.39961 19.9992 6.39961H3.99922C3.78705 6.39961 3.58356 6.31532 3.43353 6.16529C3.2835 6.01527 3.19922 5.81178 3.19922 5.59961C3.19922 5.38744 3.2835 5.18395 3.43353 5.03392C3.58356 4.8839 3.78705 4.79961 3.99922 4.79961H7.99922V2.39961C7.99922 2.18744 8.0835 1.98395 8.23353 1.83392C8.38356 1.68389 8.58705 1.59961 8.79922 1.59961H15.1992C15.4114 1.59961 15.6149 1.68389 15.7649 1.83392C15.9149 1.98395 15.9992 2.18744 15.9992 2.39961V4.79961H19.9992C20.2114 4.79961 20.4149 4.8839 20.5649 5.03392C20.7149 5.18395 20.7992 5.38744 20.7992 5.59961ZM14.3992 4.79961V3.19961H9.59922V4.79961H14.3992Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Waste management]]></field>
+            <field name="image_1920" type="base64"
+                   file="theme_maintenance/static/src/imgs/y_home/soft4.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft4.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

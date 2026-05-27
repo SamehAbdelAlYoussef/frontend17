@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_plumbing" name="Plumbing Services Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4 ">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">
+                                Why Choose Us?
+                            </h4>
+                            <h2>Why Choose Taqat’s Plumbing Solutions?</h2>
+                            <h4>
+                                We provide a comprehensive plumbing solutions, built on prevention, precision, and rapid
+                                response to any emergency.
+                            </h4>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis">Certified &amp; Professional Technicians</h3>
+                                        <h4>We provide teams with extensive expertise in dealing with various water and
+                                            drainage systems efficiently and professionally.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis">Rapid Response
+                                        </h3>
+                                        <h4>We reach you without delay to fix leaks and blockages and protect your
+                                            facility efficiently.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis">Advanced Technology</h3>
+                                        <h4>We use innovative technology to detect hidden issues and conduct maintenance
+                                            with maximum efficiency.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center ">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <h3>Preventive Maintenance</h3>
+                                        <h4>We provide scheduled maintenance plans that keep your systems in top
+                                            condition and reduce long-term costs.
+                                        </h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+
+
+                    <div class="d-flex flex-column align-items-center  mb-5">
+                        <h2 class="mb-2 mb-lg-4">How can you benefit from this service?
+                        </h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">We provide you with a
+                            comprehensive plumbing solutions that guarantee lasting comfort, reliable infrastructure,
+                            and proactive maintenance that protects you from any unexpected failures.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Avoid Costly Breakdowns</h3>
+                                <h4 class="line-clamp-5">Regular maintenance helps prevent sudden blockages and leaks
+                                    while
+                                    reducing
+                                    infrastructure damage.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Optimize Water Consumption</h3>
+                                <h4 class="line-clamp-5">Leak detection and proper system calibration play a key role in
+                                    minimizing waste and
+                                    decreasing your bills.
+                                </h4>
+
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Rapid &amp; Customized Support</h3>
+                                <h4 class="line-clamp-5">We respond instantly to emergencies while delivering solutions
+                                    customized to the
+                                    specific needs of all facilities.
+                                </h4>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+
+
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency
+                            </h2>
+                            <h4>At Taqat for Facility Management, we cater to the Plumbing Solutions needs of a wide
+                                range of sectors, with highly skilled teams and reliable services tailored to the unique
+                                nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row ">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporates &amp; Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Homes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals &amp; Healthcare Facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels &amp; Hospitality</h2>
+                                </div>
+                                <div class="col-12 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" bg-light">
+                <div class="pb72 pt72 bottom_bg">
+
+
+                    <div class="container py-lg-4 ">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+
+                            <div>
+                                <h4 class="text-primary">
+                                    How to Request This Service?
+                                </h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That's why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+
+
+                            <!-- DESKTOP/TABLET: Horizontal (md and up) -->
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <!-- Track -->
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+
+                                <!-- Steps -->
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Plumbing Solutions service
+                                            required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams using advanced tools and techniques.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent quality performance
+                                            through regular visits and fast support for any post-service feedback.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MOBILE: Vertical (continuous border track, no custom CSS) -->
+                            <div class="d-md-none">
+                                <!-- Wrapper creates room for the line and anchors the absolute track -->
+                                <div class="position-relative ps-4">
+
+                                    <!-- ONE continuous vertical track -->
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+
+                                    <ol class="list-unstyled m-0">
+                                        <!-- 1 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service
+                                                        request form or contacting us directly, so we can fully
+                                                        understand your
+                                                        needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 2 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Plumbing
+                                                        Solutions service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 3 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and
+                                                        customized proposal that includes costs, timelines, and
+                                                        recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 4 -->
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our
+                                                        professional teams using advanced tools and techniques.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+
+                                        <!-- 5 -->
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent quality
+                                                        performance
+                                                        through regular visits and fast support for any post-service
+                                                        feedback.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_plumbing" model="theme.website.service">
+            <field name="name">Expert Plumbing… Excellence in Every Detail</field>
+            <field name="sequence">30</field>
+            <field name="view_id" ref="theme_service_view_plumbing"/>
+            <field name="description"><![CDATA[
+              From maintenance and repairs to full installations, our end-to-end plumbing services are delivered with the expertise you can trust to provide reliable performance and efficient water systems. 
+Whether it’s a hidden leak or an unexpected blockage, our team responds quickly to resolve the issue with precision and professionalism.
+            ]]></field>
+            <field name="icon"><![CDATA[
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M19.2804 4.92961L17.1604 2.80961C16.3804 2.02961 15.1104 2.02961 14.3304 2.80961L11.5004 5.63961L13.6204 7.75961L15.7404 5.63961L19.2804 9.17961C19.8428 8.6154 20.1586 7.85125 20.1586 7.05461C20.1586 6.25797 19.8428 5.49382 19.2804 4.92961ZM5.49035 13.7696C6.08035 14.3596 7.03035 14.3596 7.61035 13.7696L10.0804 11.2996L7.96035 9.16961L5.49035 11.6396C4.90035 12.2296 4.90035 13.1796 5.49035 13.7696Z" fill="white"/>
+  <path d="M15.0397 7.76009L14.3297 8.47009L13.6197 9.18009L10.4397 6.00009C9.84973 5.40009 8.89973 5.40009 8.31973 5.99009C8.17944 6.12867 8.06805 6.29373 7.99203 6.47569C7.91601 6.65765 7.87687 6.85289 7.87687 7.05009C7.87687 7.24729 7.91601 7.44252 7.99203 7.62448C8.06805 7.80644 8.17944 7.9715 8.31973 8.11009L11.4997 11.2901L10.7897 12.0001L4.42973 18.3601C3.64973 19.1401 3.64973 20.4101 4.42973 21.1901C5.20973 21.9701 6.47973 21.9701 7.25973 21.1901L16.4497 12.0001C16.5423 12.0927 16.6522 12.1661 16.7732 12.2162C16.8941 12.2663 17.0238 12.2921 17.1547 12.2921C17.2857 12.2921 17.4153 12.2663 17.5363 12.2162C17.6572 12.1661 17.7671 12.0927 17.8597 12.0001C17.9523 11.9075 18.0257 11.7976 18.0759 11.6766C18.126 11.5557 18.1517 11.426 18.1517 11.2951C18.1517 11.1642 18.126 11.0345 18.0759 10.9135C18.0257 10.7926 17.9523 10.6827 17.8597 10.5901L15.0397 7.76009Z" fill="white"/>
+</svg>
+                        ]]></field>
+            <field name="tec_name"><![CDATA[Plumbing & Water Systems]]></field>
+            <field name="image_1920" type="base64" file="theme_maintenance/static/src/imgs/y_home/Plumber2.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/service3.webp')"}
+            </field>
+            <field name="is_published" eval="True"/>
+            <field name="type_id" ref="website_service.service_type_core"/>
+        </record>
+    </data>
+</odoo>

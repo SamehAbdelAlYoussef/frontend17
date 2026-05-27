@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <template
+      name="Edama Home"
+      id="edama_home_page"
+      inherit_id="website.homepage"
+      active="True"
+    >
+      <xpath expr="//div[@id='wrap']" position="replace">
+        <div
+          id="wrap"
+          class="oe_structure oe_empty main-content-area home"
+          role="main"
+        >
+          <div class="oe_structure" />
+          <!-- section home  -->
+          <section class="container home-page">
+            <div
+              class="row jsutify-content-center jsutify-content-lg-start text-center text-lg-start"
+            >
+              <div class="col-lg-6 d-flex flex-column justify-content-center">
+                <h1
+                  class="titele pt-4 pt-lg-auto display-1 fw-bold mb-4 text-secondary"
+                >
+                  Leading the shift Toward a Sustainable Future
+                </h1>
+                <p class="desc-home mx-auto mx-lg-0 text-secondary mb-4">
+                  We create innovative solutions that improve individual quality
+                  of life and advance societies, offering a range of services
+                  across sectors to promote sustainable development and uphold
+                  high standards.
+                </p>
+                <div style="max-width:580px;" class="row flex-column flex-lg-row mx-auto m-lg-0">
+
+                  <a
+                    href="/contactus"
+                    class="btn col  btn-secondary   mt-0 text-white mb-3 mb-lg-0 me-md-4"
+                  >
+                    Get a Free Consultation
+                  </a>
+  <a
+                    class="btn col  btn-primary  mt-0 text-white mb-3 mb-lg-0 me-lg-4"
+                    href="#OurServices"
+                  >
+                    Discover our solutions
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <img
+                  class="w-100 img-responsef-home"
+                  src="/theme_tawridat/static/src/img/home_page/Scene.gif"
+                />
+              </div>
+            </div>
+          </section>
+          <!-- section about home page -->
+          <div class="oe_structure" />
+          <section class="about-home-page">
+            <div class="container">
+
+              <div class="row align-items-center">
+                <div class="col-lg-6">
+                  <p class="widget">About us</p>
+                  <h3  style="font-weight: 600;"  class="titele text-secondary fs-1">
+                    Pioneers in Innovative Solutions to Enhance Lives and
+                    Communities
+                  </h3>
+                  <p class="w-4">
+                    Tawridat is a leading company helping its clients establish
+                    and simplify their supply chains, improving their businesses
+                    while reducing costs. We leverage our procurement,
+                    logistics, customs clearance, and digital technology
+                    expertise.
+                  </p>
+
+                  <div
+                    class="rigth d-flex jsutify-content-center align-items-center"
+                  >
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                      alt=""
+                    />
+                    <p class="ps-3 mb-2 m-0 text-secondary fs-3">
+                      Trading solutions
+                    </p>
+                  </div>
+                  <div
+                    class="rigth d-flex jsutify-content-center align-items-center"
+                  >
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                      alt=""
+                    />
+                    <p class="ps-3 mb-2 m-0 text-secondary fs-3">
+                      Contracting and Building Solutions
+                    </p>
+                  </div>
+                  <div
+                    class="rigth d-flex jsutify-content-center align-items-center"
+                  >
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                      alt=""
+                    />
+                    <p class="ps-3 mb-2 m-0 text-secondary fs-3">
+                      Sustainable Solutions
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="d-flex mt-2 mt-lg-0 gap-3">
+                    <div
+                      class="w-100 image-respons"
+                      style="
+                        background-image: url('theme_tawridat/static/src/img/home_page/abouimage.webp');
+                      "
+                    ></div>
+                    <div
+                      class="w-100 image-respons"
+                      style="
+                        background-image: url('theme_tawridat/static/src/img/home_page/tohome.webp');
+                      "
+                    ></div>
+                  </div>
+                  <div
+                    class="mt-3 img-bottom"
+                    style="
+                      background-image: url('/theme_tawridat/static/src/img/home_page/box_farmer.webp');
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Our services -->
+          <div class="oe_structure" />
+          <section id="OurServices" class="our-services mt-2 bg-secondary">
+            <div class="container py-4">
+              <div class="row justify-content-center py-5">
+                <div class="min-titele text-center">
+                  <h3 class="titele pb-2 fs-1 text-white">
+                    Our services in <br class="d-md-none" />
+                    various sectors
+                  </h3>
+                  <p class="w-4 pb-4 text-white">
+                    Our expertise spans numerous sectors such as construction,
+                    trade, commercial and sustainable solutions.
+                  </p>
+                </div>
+                <div class="col-lg-6 col-xxl-4 mb-4 mb-xxl-2">
+                  <div class="box h-100 text-center position-relative">
+                    <h3 class="fs-2 text-primary fw-bolder">
+                      Trading Solutions
+                    </h3>
+                    <p class="text-white w-4">
+                      Tawridat offers comprehensive commercial solutions to meet
+                      your unique needs and empower your business. Our extensive
+                      network of suppliers, manufacturers, and partners spans
+                      continents, ensuring you have access to the finest
+                      products and services worldwide.
+                    </p>
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/world.webp"
+                      alt="world"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 col-xxl-4 mb-4 mb-xxl-2">
+                  <div class="box h-100 text-center position-relative">
+                    <h3 class="fs-2 text-primary mb-3 fw-bolder">
+                      Construction and Building Solutions
+                    </h3>
+                    <p class="text-white w-4">
+                      Tawridat is committed to realizing its clients
+                      construction visions by providing comprehensive services,
+                      from design and planning to project implementation. The
+                      company ensures the delivery of high-quality projects that
+                      meet clients' needs and achieve their satisfaction.
+                    </p>
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/dimension.webp"
+                      alt="world"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6 col-xxl-4 mb-4 mb-xxl-2">
+                  <div class="box h-100 text-center position-relative">
+                    <h3 class="fs-2 text-primary fw-bolder">
+                      Digital Solutions
+                    </h3>
+                    <p class="text-white w-4">
+                      Tawridat offers a comprehensive suite of digital solutions
+                      aimed at enhancing business efficiency and streamlining
+                      operations, including renewable energy, medical equipment,
+                      and educational supplies.
+                    </p>
+                    <img
+                      src="/theme_tawridat/static/src/img/home_page/web_accessibility .webp"
+                      alt="world"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Trading Solutions -->
+          <div class="oe_structure" />
+          <section class="trading-solutions">
+            <div class="container">
+              <p class="widget mb-4 fs-3 w-4">Trading Solutions</p>
+              <div class="row">
+                <h3 class="text-secondary fs-1 fw-bolder pb-2">
+                  Your trusted source for specialized business solutions
+                </h3>
+                <p class="text-secondary w-4 pb-4" style="max-width: 1100px">
+                  Tawridat offers comprehensive commercial solutions to meet
+                  your unique needs and empower your business. Our extensive
+                  network of suppliers, manufacturers, and partners spans
+                  continents, ensuring you have access to the finest products
+                  and services worldwide.
+                </p>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/Group-iocn.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">
+                        Supply of medical equipment
+                      </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      Tawridat recognizes the critical importance of technology
+                      in enhancing modern healthcare, so we offer a
+                      comprehensive range of the latest medical tools and
+                      equipment, and essential, life-saving medications. Through
+                      our unwavering...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/icon-2.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">Renewable Energy </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      Tawridat is your trusted partner in solar energy adoption
+                      as the world shifts toward sustainable energy sources. We
+                      offer a comprehensive range of solar energy solutions,
+                      including photovoltaic panels, inverters, batteries,
+                      battery...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/icon-3.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">
+                        Food and Beverage Industry
+                      </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      We are committed to providing the highest quality food
+                      sourcing and distribution standards. Through our extensive
+                      global network and deep industry expertise, we offer a
+                      diverse range of ingredients and products specifically
+                      designed...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/icon4.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">
+                        Equipping educational institutions 
+                      </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      Education is the cornerstone of a prosperous future. We're
+                      committed to providing educational institutions with the
+                      best equipment and supplies. We offer comprehensive
+                      solutions that help create inspiring learning
+                      environments...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/icon5.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">
+                        Innovative Clean Water Solutions
+                      </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      Clean water is essential to health. Therefore, Tawridat is
+                      committed to providing innovative solutions that meet the
+                      needs of communities and industries by offering a range of
+                      filtration systems, purification equipment, and
+                      sanitation...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                  <div class="box h-100">
+                    <div class="min-titele py-3 d-flex align-items-center">
+                      <img
+                        src="/theme_tawridat/static/src/img/home_page/icon6.webp"
+                        alt="icon image"
+                      />
+                      <p class="ps-2 w-4 fs-3 c-2">Fashion and Accessories </p>
+                    </div>
+                    <p class="w-4 pb-2 text-white">
+                      We offer a wide range of clothing and accessories to meet
+                      the needs of individuals and businesses alike. We work
+                      with trusted manufacturers and suppliers worldwide to
+                      provide high-quality apparel, footwear, and accessories...
+                    </p>
+                    <a href="/tradeSolutions" class="fw-bolder mb-4 text-white"
+                      >Read More >></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Contracting -->
+          <div class="oe_structure" />
+          <section class="Contracting">
+            <div class="" style="overflow: hidden">
+              <div class="row align-items-center">
+                <div class="col-lg-6">
+                  <div class="container container-lg-0">
+                    <img
+                      class="w-100 image-responsef"
+                      src="/theme_tawridat/static/src/img/home_page/image.webp"
+                      alt="homepage"
+                    />
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="container container-e">
+                    <h3 class="widget size-16 py-1 w-4 line-clamp-1 c-2">
+                      Contracting and Building Solutions
+                    </h3>
+                    <p
+                      style="max-width: 585px"
+                      class="fs-1 pb-1 fw-bolder text-secondary"
+                    >
+                      Our Mission: <br class="d-md-none" />
+                      Achieving Your<br class="d-md-none" />
+                      Architectural Vision
+                    </p>
+                    <p class="fs-5 w-4 dec-details text-secondary">
+                      Tawridat is committed to realizing its clients'
+                      contracting and building visions by providing
+                      comprehensive services, from design and planning to
+                      project implementation. The company ensures the delivery
+                      of high-quality projects that meet client needs and
+                      achieve their satisfaction.
+                    </p>
+                    <div
+                      style="max-width: 586px"
+                      class="d-flex gap-3 mb-md-5 flex-wrap jsutify-content-center pt-2"
+                    >
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          General contracting
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          Design and construction
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          Construction management
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          Pre-Construction Services
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          Sustainable construction
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 20px; height: 20px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-4">
+                          Specialized services
+                        </p>
+                      </div>
+                    </div>
+                    <p
+                      style="max-width: 586px"
+                      class="text-secondary pt-3 pt-md-0 fs-5 w-4"
+                    >
+                      Tawridat... Our primary mission is to
+                      <br class="d-md-none" />
+                      build your architectual vision.<br class="d-md-none" />
+                      We do this through the following<br class="d-md-none" />
+                      services:
+                    </p>
+                    <div
+                      style="max-width: 586px"
+                      class="d-flex gap-3 my-3 flex-wrap jsutify-content-center pt-md-2"
+                    >
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          General contracting.
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          Design and construction.
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          Construction management.
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          Pre-construction services.
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          Sustainable construction.
+                        </p>
+                      </div>
+                      <div class="box d-flex align-items-center">
+                        <img
+                          style="max-width: 16px; height: 16px"
+                          src="/theme_tawridat/static/src/img/home_page/checkbox-circle-fill.webp"
+                          alt="theme_tawridat"
+                        />
+                        <p class="m-0 text-secondary ps-2 w-4 fs-5">
+                          Specialized services.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Digital Solutions -->
+          <div class="oe_structure" />
+          <section class="digital-solutions bg-secondary mb-2 py-5">
+            <div class="container py-md-4">
+              <div class="row">
+                <div class="min-titele tetx-center">
+                  <p
+                    class="widget tex-md-center mx-md-auto mb-lg-4 mb-3 c-2 fs-3"
+                  >
+                    Digital Solutions
+                  </p>
+                  <h3
+                    class="text-white text-md-center pb-3 fw-bolder"
+                    style="font-size: 40px"
+                  >
+                    Global Trade <br class="d-md-none" />
+                    and Digital<br class="d-md-none" />
+                    Expertise Under<br class="d-md-none" />
+                    One Roof
+                  </h3>
+                  <p class="text-white w-4 text-md-center pb-2 pb-md-4">
+                    Continuous progress is the key to success in today's
+                    fast-paced digital world. Tawridat empowers your digital
+                    transformation with innovative solutions that streamline
+                    operations, enhance customer experiences, and drive growth.
+                    No matter your industry or the challenges you face, our team
+                    of experienced developers and designers is dedicated to
+                    providing customized digital solutions that meet your unique
+                    needs. Join us to achieve leadership in the global digital
+                    market through the following services:
+                  </p>
+                </div>
+                <div class="col-xl-9 mb-3">
+                  <div class="row h-100">
+                    <div class="col-lg-6 mb-3 mb-lg-0">
+                      <div
+                        class="box d-flex flex-column py-3 py-md-4 h-100 px-3"
+                      >
+                        <h3 class="fs-2 text-center c-2 fw-bolder text-center">
+                          Website Design and Development
+                        </h3>
+                        <p class="w-4 text-center text-white mt-0 pt-3">
+                          Website Design and Development, We create easy-to-use
+                          websites and We create user-friendly and visually
+                          appealing websites to showcase your brand and engage
+                          your audience effectively.
+                        </p>
+                        <img
+                          class="w-100 mt-auto"
+                          src="/theme_tawridat/static/src/img/home_page/object-2.webp"
+                          alt="theme_tawridat"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-lg-6">
+                      <div
+                        class="box py-3 d-flex flex-column py-md-4 h-100 px-3"
+                      >
+                        <h3 class="fs-2 text-center c-2 fw-bolder text-center">
+                          Digital Marketing Services
+                        </h3>
+                        <p
+                          style="margin-bottom: 50px"
+                          class="w-4 text-center text-white mt-0 pt-3"
+                        >
+                          We develop and implement comprehensive digital
+                          marketing strategies that increase your website
+                          traffic, generate leads, and boost conversions.
+                        </p>
+                        <img
+                          class="w-100 mt-auto"
+                          src="/theme_tawridat/static/src/img/home_page/Objects.webp"
+                          alt="theme_tawridat"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-xl-3 mb-3">
+                  <div
+                    class="min-boxes w-100 d-flex flex-column flex-md-row flex-xl-column gap-4"
+                  >
+                    <div class="box h-100 py-3 py-md-3">
+                      <h3 class="fs-2 text-center c-2 fw-bolder text-center">
+                        ERP implementation &amp; integration
+                      </h3>
+                      <p
+                        style="max-width: 256px; margin: auto"
+                        class="w-4 pb-4 text-center text-white pt-3"
+                      >
+                        We help you select, implement and integrate ERP systems
+                        to centralize your data and improve your operations.
+                      </p>
+                    </div>
+
+                    <div class="box h-100 py-3 py-md-3">
+                      <h3
+                        class="fs-2 text-center c-2 fw-bolder text-center pb-1"
+                      >
+                        Custom Software Development
+                      </h3>
+                      <p
+                        style="max-width: 256px; margin: auto"
+                        class="w-4 text-center text-white pt-3 pb-4"
+                      >
+                        We create custom software applications that automate
+                        processes, streamline workflows, and improve efficiency.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- The world -->
+          <div class="oe_structure" />
+          <section class="fingertips pt-lg-5 pt-3">
+            <div class="container pt-lg-2">
+              <div class="row">
+                <div class="min-titele text-center">
+                  <p class="c-2 widget mb-4 fs-3 m-auto w-4">
+                    The world at your fingertips
+                  </p>
+                  <h3
+                    class="text-secondary mb-3 m-auto fs-1"
+                    style="font-weight: 600"
+                  >
+                    The World at Your Fingertips: Connecting Continents,
+                    Empowering Communities
+                  </h3>
+                  <p class="text-secondary mb-4 m-auto w-4">
+                    Tawridat's extensive network spans continents, enabling us
+                    to connect with trusted partners and suppliers in strategic
+                    regions worldwide. Leveraging these established
+                    relationships, we can source the best products and services,
+                    ensuring our customers receive high-quality solutions
+                    tailored to their needs.
+                  </p>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-3">
+                  <div class="box mb-2 text-center">
+                    <h3
+                      class="text-secondary fw-bolder mb-3 fs-2"
+                      style="font-size: 32px !important"
+                    >
+                      Turkey
+                    </h3>
+                    <p class="text-secondary w-4">
+                      Leveraging Turkey's unique location as a bridge between
+                      East and West to source high-quality textiles, apparel,
+                      and handicrafts, enriching our offerings and providing
+                      diverse options for our customers.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-3">
+                  <div class="box mb-2 text-center">
+                    <h3
+                      class="text-secondary fw-bolder mb-3 fs-2"
+                      style="font-size: 32px !important"
+                    >
+                      Africa
+                    </h3>
+                    <p class="text-secondary w-4">
+                      Committed to supporting sustainable development in Africa
+                      by sourcing ethical resources, promoting fair trade
+                      practices, and empowering local communities.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-3">
+                  <div class="box mb-2 text-center">
+                    <h3
+                      style="font-size: 32px !important"
+                      class="text-secondary fw-bolder mb-3 fs-2"
+                    >
+                      Middle East
+                    </h3>
+                    <p class="text-secondary w-4">
+                      Our deep-rooted relationships in the region provide us
+                      with valuable insights into local markets and cultural
+                      nuances, enabling us to deliver customized solutions that
+                      drive regional growth.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-3">
+                  <div class="box mb-2 text-center">
+                    <h3
+                      style="font-size: 32px !important"
+                      class="text-secondary fw-bolder mb-3 fs-2"
+                    >
+                      Asia
+                    </h3>
+                    <p class="text-secondary w-4">
+                      Partnering with innovative manufacturers and suppliers in
+                      Asia to access the latest technologies and production
+                      capabilities.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-12 mt-4 text-center">
+                  <img
+                    class="w-100"
+                    src="/theme_tawridat/static/src/img/home_page/group-background.webp"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- theme testimonials  -->
+          <t t-call="theme_tawridat.testimonials" />
+          <!--  theme contact    -->
+          <t t-call="theme_tawridat.contact_us" />
+          <!--  theme blog_posts_template -->
+          <t t-call="theme_tawridat.blog_posts_template_snippet" />
+        </div>
+      </xpath>
+    </template>
+  </data>
+</odoo>

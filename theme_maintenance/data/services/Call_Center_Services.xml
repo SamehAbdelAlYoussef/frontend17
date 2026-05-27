@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_callcenter" name="Call Center Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">Why Choose Us?</h4>
+                            <h2>Why to choose Taqat’s Help Desk solutions?</h2>
+                            <h4>At Taqat, Client always comes first, so we deliver a seamless communication experience
+                                built on speed, professionalism, and attentive listening to guarantee clients’
+                                satisfaction and trust.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Expert Support Team</h3>
+                                        <h4>Our qualified professionals handle inquiries and situations with confidence,
+                                            courtesy, and efficiency.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Omnichannel Communication</h3>
+                                        <h4>Whether by phone, email, or smart applications, we keep you connected with
+                                            your clients anywhere, anytime.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Comprehensive Tracking</h3>
+                                        <h4>Every interaction is recorded and monitored until full resolution,
+                                            guaranteeing transparency and reliability.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Customer-Centric Approach</h3>
+                                        <h4>We measure satisfaction continuously and enhance customer experiences
+                                            proactively.
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+                    <div class="d-flex flex-column align-items-center mb-5">
+                        <h2 class="mb-2 mb-lg-4">How do you Benefit from Taqat’s Help DeskService?</h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">We deliver a seamless customer
+                            experience that starts with the first inquiry and continues until full satisfaction is
+                            achieved. Every request is tracked with precision, every concern is addressed promptly, and
+                            every interaction builds trust and loyalty.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Rapid Response &amp; Real-Time Follow-Up</h3>
+                                <h4 class="line-clamp-5">Our team responds quickly and monitors cases step by step until
+                                    they are fully resolved.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Easy Accessibility</h3>
+                                <h4 class="line-clamp-5">We provide multiple communication channels that allow clients
+                                    to submit requests or
+                                    inquiries with ease.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Transparent &amp; Trustworthy Communication</h3>
+                                <h4 class="line-clamp-5">We engage with clients through clarity, courtesy, and honesty
+                                    to foster confidence.
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency</h2>
+                            <h4>At Taqat for Facility Management, we cater to the Help Desk Service needs of a wide
+                                range of sectors, with highly skilled teams and reliable services tailored to the unique
+                                nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporate Offices &amp; Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Communities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals &amp; Healthcare Centers</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels &amp; Hospitality Venues</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Communities</h2>
+                                </div>
+                                <div class="col-12 pb-3">
+                                    <h2>Educational Institutions</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-light">
+                <div class="pb72 pt72 bottom_bg">
+                    <div class="container py-lg-4">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+                            <div>
+                                <h4 class="text-primary">How to Request This Service?</h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Help Desk Service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            trained agents with comprehensive support systems.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent service through
+                                            performance monitoring and continuous improvement.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-md-none">
+                                <div class="position-relative ps-4">
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+                                    <ol class="list-unstyled m-0">
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service request form or contacting us directly, so we can
+                                                        fully understand your needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of Help
+                                                        Desk Service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and customized proposal that includes costs,
+                                                        timelines, and recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our trained agents with comprehensive support systems.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent service
+                                                        through performance monitoring and continuous improvement.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_callcenter" model="theme.website.service">
+            <field name="name">We Listen Carefully and Respond Rapidly</field>
+            <field name="sequence">120</field>
+            <field name="view_id" ref="theme_service_view_callcenter"/>
+            <field name="description">
+                <![CDATA[Our Help Desk solutions go beyond simply receiving clients’ calls and inquiries… We take it further by providing you with a professional support experience through multiple channels and qualified teams to ensure rapid response, accurate follow-up, and customer satisfaction at every step.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M4.285 8.344C3.70091 8.50127 3.18497 8.84674 2.81708 9.32689C2.44919 9.80705 2.24987 10.3951 2.25 11V14C2.25 14.7293 2.53973 15.4288 3.05546 15.9445C3.57118 16.4603 4.27065 16.75 5 16.75H7.5C7.69891 16.75 7.88968 16.671 8.03033 16.5303C8.17098 16.3897 8.25 16.1989 8.25 16V9C8.25 8.80109 8.17098 8.61032 8.03033 8.46967C7.88968 8.32902 7.69891 8.25 7.5 8.25H5.815C6.244 5.78 8.759 3.75 12 3.75C15.241 3.75 17.756 5.78 18.185 8.25H16.5C16.3011 8.25 16.1103 8.32902 15.9697 8.46967C15.829 8.61032 15.75 8.80109 15.75 9V16C15.75 16.414 16.086 16.75 16.5 16.75H18.163C17.9942 17.4619 17.59 18.096 17.016 18.5497C16.442 19.0034 15.7317 19.2502 15 19.25H13.855C13.6809 18.8197 13.3627 18.4634 12.9547 18.2421C12.5467 18.0207 12.0745 17.9482 11.6189 18.0368C11.1633 18.1255 10.7528 18.3698 10.4576 18.728C10.1624 19.0862 10.001 19.5359 10.001 20C10.001 20.4641 10.1624 20.9138 10.4576 21.272C10.7528 21.6302 11.1633 21.8745 11.6189 21.9632C12.0745 22.0518 12.5467 21.9793 12.9547 21.7579C13.3627 21.5366 13.6809 21.1803 13.855 20.75H15C17.4 20.75 19.384 18.97 19.705 16.659C20.2914 16.5035 20.81 16.1583 21.1799 15.6774C21.5497 15.1965 21.7502 14.6067 21.75 14V11C21.7501 10.3951 21.5508 9.80705 21.1829 9.32689C20.815 8.84674 20.2991 8.50127 19.715 8.344C19.333 4.84 15.926 2.25 12 2.25C8.074 2.25 4.667 4.84 4.285 8.344Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Help Desk]]></field>
+            <field name="image_1920" type="base64" file="theme_maintenance/static/src/imgs/y_home/soft5.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft5.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

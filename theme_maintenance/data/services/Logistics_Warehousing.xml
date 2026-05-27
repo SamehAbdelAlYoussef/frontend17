@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_logistics" name="Logistics Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">Why us</h4>
+                            <h2>Why choose Taqat for “Logistics and Warehousing Support”?</h2>
+                            <h4>Because we don’t just offer a service—we deliver peace of mind, from the moment we
+                                receive your shipment until its safe delivery. With advanced infrastructure and a
+                                professional team, we guarantee both timeliness and quality.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Secure Storage Facilities</h3>
+                                        <h4>Our warehouses are equipped with advanced monitoring systems and tailored to
+                                            accommodate different types of goods, ensuring complete protection.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Efficient Inventory Management</h3>
+                                        <h4>We use innovative technologies to organize and track goods, minimizing
+                                            errors and improving response speed.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">On-Time Deliveries</h3>
+                                        <h4>With a modern fleet and effective distribution plans, we ensure shipments
+                                            are delivered precisely on schedule.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill"/>
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Customized Services</h3>
+                                        <h4>We offer flexible solutions tailored to your needs—whether for one-time
+                                            projects or long-term contracts.
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+                    <div class="d-flex flex-column align-items-center mb-5">
+                        <h2 class="mb-2 mb-lg-4">How Do Clients Benefit from This Service?</h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">With Taqat’s Logistics and
+                            Warehousing Support service, clients enjoy an integrated system that manages every detail of
+                            storage and transport—saving time, enhancing operational efficiency, and ensuring goods
+                            remain safe until delivery.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Reduced Operational Costs</h3>
+                                <h4 class="line-clamp-5">Through adequate storage and transport solutions, clients
+                                    minimize wasted time and
+                                    resources while reducing the need for their own infrastructure.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Goods Safety and Protection</h3>
+                                <h4 class="line-clamp-5">Our warehouses are equipped with monitoring, temperature, and
+                                    humidity control systems
+                                    to preserve product quality regardless of type.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Enhanced Supply Chain Performance</h3>
+                                <h4 class="line-clamp-5">With smart tracking and precise scheduling, we accelerate
+                                    responsiveness and optimize
+                                    the client's logistics flow.
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency</h2>
+                            <h4>At Taqat for Facility Management, we cater to the Logistics and Warehousing Support
+                                needs of a wide range of sectors, with highly skilled teams and reliable services
+                                tailored to the unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Companies</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Shopping malls</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial facilities</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Healthcare facilities</h2>
+                                </div>
+                                <div class="col-12 pb-3">
+                                    <h2>Educational facilities</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-light">
+                <div class="pb72 pt72 bottom_bg">
+                    <div class="container py-lg-4">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+                            <div>
+                                <h4 class="text-primary">How to Request This Service?</h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark"/>
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of Logistics and Warehousing
+                                            Support service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            professional teams with optimized logistics operations.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2"/>
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent performance through
+                                            continuous optimization and responsive support.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-md-none">
+                                <div class="position-relative ps-4">
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0"/>
+                                    <ol class="list-unstyled m-0">
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service request form or contacting us directly, so we can
+                                                        fully understand your needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of
+                                                        Logistics and Warehousing Support service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and customized proposal that includes costs,
+                                                        timelines, and recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our professional teams with optimized logistics operations.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1"/>
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent performance
+                                                        through continuous optimization and responsive support.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_logistics" model="theme.website.service">
+            <field name="name">Logistics Services… Secure Storage and On-Time Delivery</field>
+            <field name="sequence">140</field>
+            <field name="view_id" ref="theme_service_view_logistics"/>
+            <field name="description">
+                <![CDATA[At Taqat for Facility Management, we offer comprehensive logistics support solutions, including secure storage, inventory management, and efficient transportation. We ensure every shipment reaches its destination on time and with the highest quality standards—keeping your operations running smoothly without disruption.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M21.993 7.94978C21.9911 7.8776 21.9814 7.80585 21.964 7.73578C21.957 7.71078 21.943 7.68678 21.934 7.66178C21.913 7.60478 21.894 7.54878 21.864 7.49678C21.848 7.46978 21.826 7.44778 21.807 7.42178C21.775 7.37678 21.744 7.33078 21.705 7.29178C21.682 7.26978 21.652 7.25178 21.627 7.23078C21.588 7.19878 21.552 7.16378 21.507 7.13678L21.493 7.13078L21.485 7.12478L12.506 2.13478C12.3577 2.05232 12.1908 2.00896 12.0211 2.00879C11.8514 2.00861 11.6845 2.05163 11.536 2.13378L2.515 7.12378C2.51233 7.12711 2.50867 7.13044 2.504 7.13378L2.494 7.13778C2.459 7.15778 2.433 7.18678 2.4 7.21078C2.364 7.23778 2.326 7.26178 2.294 7.29278C2.264 7.32378 2.241 7.35978 2.215 7.39478C2.189 7.42978 2.158 7.46078 2.136 7.49878C2.11 7.54178 2.096 7.59078 2.077 7.63778C2.063 7.67078 2.045 7.70178 2.036 7.73778C2.01892 7.80655 2.0092 7.87695 2.007 7.94778C2.006 7.96478 2 7.97978 2 7.99778V15.9998C2 16.3628 2.197 16.6978 2.515 16.8738L11.493 21.8608L11.494 21.8618L11.496 21.8628L11.516 21.8738C11.559 21.8978 11.606 21.9108 11.651 21.9278C11.683 21.9408 11.714 21.9578 11.748 21.9668C11.9139 22.0102 12.0881 22.0102 12.254 21.9668C12.287 21.9578 12.318 21.9408 12.351 21.9278C12.396 21.9108 12.443 21.8988 12.486 21.8738L12.506 21.8628L12.508 21.8618L12.509 21.8608L21.487 16.8738C21.803 16.6978 22 16.3628 22 15.9998V7.99778C22 7.98078 21.994 7.96678 21.993 7.94978ZM11.972 11.8718L5.058 8.00478L7.82 6.47678L14.654 10.3818L11.972 11.8718ZM12.02 4.15278L18.941 7.99978L16.697 9.24678L9.867 5.34378L12.02 4.15278ZM13 19.3008L13.002 13.6218L16 11.9438V14.9998L18 13.9998V10.8248L20 9.70578V15.4108L13 19.3008Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Logistics & Storage Solutions]]></field>
+            <field name="image_1920" type="base64" file="theme_maintenance/static/src/imgs/y_home/soft7.webp"/>
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft7.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support"/>
+        </record>
+    </data>
+</odoo>

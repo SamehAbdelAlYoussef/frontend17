@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="website_recent_blogs" name="Blog Selection">
+        <section t-if="recent_blog_ids" id="recent_blogs" class="">
+            <div class="container">
+                <!-- Header -->
+                <div class="mb-4">
+                    <div class="row align-items-center">
+                        <!-- Title -->
+                        <div class="col-12 col-lg-6 text-center text-lg-start mb-3 mb-lg-0">
+                            <h2 class="fw-bold mx-4 mb-0">Recent Blogs</h2>
+                        </div>
+
+                        <!-- View All -->
+                        <div class="col-12 col-lg-6 text-center text-lg-end">
+                            <a t-if="home_blog and request.httprequest.path != '/blog'"
+                               href="/blog"
+                               class="btn btn-outline-primary d-none d-lg-inline-block">
+                                View All
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <t t-foreach="recent_blog_ids" t-as="blog_post">
+                        <div class="col-lg-3 col-md-6 col-12 justify-content-center">
+                            <div class="blog-card-custom mx-auto position-relative overflow-hidden rounded-4"
+                                 style="max-width: 270px; height: 368px;">
+                                <!-- CLICKABLE IMAGE AREA -->
+                                <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                   class="d-block w-100 h-100 position-relative">
+                                    <!-- Image -->
+                                    <t t-call="website.record_cover">
+                                        <t t-set="_record" t-value="blog_post"/>
+                                    </t>
+                                    <!-- Overlay -->
+                                    <div class="blog-overlay rounded-4 position-absolute top-0 start-0 w-100 h-100"/>
+                                    <!-- Bottom title -->
+                                    <div class="blog-bottom-text position-absolute bottom-0 start-0 w-100 p-3 text-white fw-semibold">
+                                        <t t-esc="blog_post.name"/>
+                                    </div>
+                                </a>
+                                <!-- TOP ELEMENTS (NOT inside link) -->
+                                <div class="position-absolute top-0 mt-3  start-0 w-100 d-flex justify-content-between p-2">
+                                    <!-- Category badge -->
+                                    <span class="badge bg-black-75 text-white p-3 rounded-3 small">
+                                        <t t-esc="blog_post.blog_id.name"/>
+                                    </span>
+                                    <!-- SVG BUTTON (separate link) -->
+                                    <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                       class="rounded-circle bg-warning d-flex align-items-center justify-content-center"
+                                       style="width: 36px; height: 36px; z-index: 3;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="19" height="16"
+                                             viewBox="0 0 19 16" fill="none">
+                                            <path d="M17.144 3.9246L1.00022 13.2452
+                                                     M17.144 3.9246L14.2197 14.8379
+                                                     M17.144 3.9246L6.23067 1.0004"
+                                                  stroke="#2C5D4A" stroke-width="2"
+                                                  stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </div>
+                <div class=" text-center">
+                    <a t-if="home_blog and request.httprequest.path != '/blog'"
+                       href="/blog"
+                       class="btn btn-outline-primary mt-4 d-lg-none d-inline-block ">
+                        View All
+                    </a>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <!-- Blog: Website Filter for Portal/Public users only -->
+        <!-- Admins (group_user) can see ALL blogs - no restriction -->
+        <record id="blog_blog_portal_public_rule" model="ir.rule">
+            <field name="name">Blog: Website Filter (Portal/Public)</field>
+            <field name="model_id" ref="website_blog.model_blog_blog"/>
+            <field name="domain_force">['|', ('website_id', '=', False), ('website_id', 'in', user.with_context().env['website'].get_current_website().ids)]</field>
+            <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- Blog Post: Website Filter + Published check for Portal/Public users -->
+        <!-- Portal/Public can only see published posts from current website -->
+        <record id="blog_post_portal_public_rule" model="ir.rule">
+            <field name="name">Blog Post: Website Filter + Published (Portal/Public)</field>
+            <field name="model_id" ref="website_blog.model_blog_post"/>
+            <field name="domain_force">[
+                '&amp;',
+                ('website_published', '=', True),
+                '|', ('website_id', '=', False), ('website_id', 'in', user.with_context().env['website'].get_current_website().ids)
+            ]</field>
+            <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+    </data>
+</odoo>

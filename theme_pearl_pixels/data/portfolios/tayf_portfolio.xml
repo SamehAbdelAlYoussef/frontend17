@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <!--
+        Theme Portfolio Data
+        Following pattern from theme modules like theme_anelusia
+        -->
+
+        <!-- ============================================================ -->
+        <!-- Theme View Records (wrapping templates) -->
+        <!-- ============================================================ -->
+
+        <!-- Create theme.ir.ui.view records that reference the templates -->
+        <template id="theme_view_tayf_description" name="Tayf Description">
+            <div class="main__content-area-portfolioDetails">
+
+                <!-- Main Content from arch field -->
+                <section class="pt72 pb64 values">
+                    <div class="container section-lines">
+                        <div class="sect_img position-relative" style="z-index:0;">
+                            <img decoding="async" loading="lazy"
+                                 src="/theme_pearl_pixels/static/src/images/y_portfolio/tayf_details.webp"
+                                 class="w-100" />
+                        </div>
+                        <div class="row p-lg-5 px-0 pb-0 portfolio-content-row bg-secondary w-100 h-100">
+                            <div class="col-lg-6">
+                                <div class="content1 d-flex flex-column gap-4 py-3 py-lg-4 ps-lg-4">
+                                    <h4>
+                                        Social Media Strategy &amp; Engagement
+                                    </h4>
+                                    <h6 class="pe-lg-5 fw-normal">
+                                        We developed a comprehensive social media strategy for Tayf that includes
+                                        creating
+                                        engaging posts, running paid ad campaigns, and fostering community interaction
+                                        on
+                                        several social media platforms to boost brand awareness, attract followers, and
+                                        drive traffic to Tayf’s website for increased conversions.
+                                    </h6>
+
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="content2 d-flex flex-column gap-4 py-3 ps-lg-5 py-lg-4">
+                                    <h4>
+                                        Search Engine Optimization (SEO)
+                                    </h4>
+                                    <h6 class="fw-normal">
+                                        We boost Tayf’s search engine rankings by optimizing their website for relevant
+                                        keywords tied to their products and services to improve on and off-page SEO,
+                                        develop
+                                        organic search visibility, attract targeted traffic, and increase brand
+                                        awareness
+                                        across search engines.
+                                    </h6>
+
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="content3 d-flex flex-column gap-4 py-3 py-lg-4 ps-lg-4">
+                                    <h4>
+                                        Paid Advertising Campaigns
+                                    </h4>
+                                    <h6 class="pe-lg-5 fw-normal">
+                                        We create and manage tailored paid advertising campaigns on Google Ads and
+                                        social
+                                        media platforms like Facebook and Instagram.
+                                        Through innovating an effective paid advertising campaign, we aim to drive
+                                        targeted
+                                        traffic to Tayf’s website, increase brand visibility, and generate high-quality
+                                        leads by targeting users who are actively searching for related products.
+                                    </h6>
+
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="content4 d-flex flex-column gap-4 pt-3 ps-lg-5 py-lg-4">
+                                    <h4>
+                                        Conversion Rate Optimization (CRO)
+                                    </h4>
+                                    <h6 class="fw-normal">
+                                        We optimize Tayf’s website design and user experience to increase conversions
+                                        and
+                                        minimize cart abandonment.
+                                        By using A/B testing, improving site navigation, and simplifying the checkout
+                                        process, we ensure visitors have a smooth experience, encouraging them to take
+                                        desired actions and improve overall sales performance.
+                                    </h6>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="js_carousel_snippet bg-primary pt64 pb64">
+                    <div class="container"> <!-- Heading + Arrows -->
+                        <div class="d-flex justify-content-between align-items-start mb-4 pt-lg-5">
+                            <div class="d-flex flex-xl-row flex-column gap-5">
+
+                                <h4 class="text-secondary mb-0">Gallery</h4>
+                                <h6 class="text-secondary fw-normal" style="max-width:860px;">
+                                    Watch our success story and explore how we help TAYF enhance its digital marketing
+                                    efforts through innovative marketing services.
+                                </h6>
+                            </div>
+                            <div dir="ltr" class="d-flex arrows gap-2 position-absolute top-0 end-0 ">
+                                <a id="team_arrow_left"
+                                   href="#"
+                                   class="js-team-arrow-left border border-2 border-secondary rounded-circle p-3 d-flex align-items-center justify-content-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="22"
+                                         viewBox="0 0 30 22" fill="none">
+                                        <path d="M27.0208 8.99666L26.0191 9.99839L25.0173 8.99666L24.0156 9.99839L23.0139 8.99666L22.0121 9.99839L21.0104 8.99666L20.0087 9.99839L19.0069 8.99666L18.0052 9.99839L17.0035 8.99666L16.0017 9.99839L15 8.99666L13.9983 9.99839L12.9965 8.99666L11.9948 9.99839L10.9931 8.99666L9.99133 9.99839L8.98959 8.99666L7.98786 9.9984L6.98612 8.99666L12.9965 2.98625L10.9931 0.982783L0.975714 11.0001L10.9931 21.0175L12.9965 19.014L6.98612 13.0036L7.98786 12.0019L8.98959 13.0036L9.99133 12.0019L10.9931 13.0036L11.9948 12.0019L12.9965 13.0036L13.9983 12.0019L15 13.0036L16.0017 12.0019L17.0035 13.0036L18.0052 12.0019L19.0069 13.0036L20.0087 12.0019L21.0104 13.0036L22.0121 12.0019L23.0139 13.0036L24.0156 12.0019L25.0173 13.0036L26.0191 12.0019L27.0208 13.0036L29.0243 11.0001L27.0208 8.99666Z"
+                                              fill="#F1F1F1" />
+                                    </svg>
+                                </a>
+                                <a id="team_arrow_right"
+                                   href="#"
+                                   class="js-team-arrow-right border border-2 border-secondary rounded-circle p-3 d-flex align-items-center justify-content-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="29" height="22"
+                                         viewBox="0 0 29 22" fill="none">
+                                        <path d="M2.00458 13.0043L3.00631 12.0026L4.00804 13.0043L5.00978 12.0026L6.01151 13.0043L7.01325 12.0026L8.01498 13.0043L9.01672 12.0026L10.0185 13.0043L11.0202 12.0026L12.0219 13.0043L13.0237 12.0026L14.0254 13.0043L15.0271 12.0026L16.0289 13.0043L17.0306 12.0026L18.0323 13.0043L19.0341 12.0026L20.0358 13.0043L21.0375 12.0026L22.0393 13.0043L16.0289 19.0147L18.0323 21.0182L28.0497 11.0008L18.0323 0.983501L16.0289 2.98697L22.0393 8.99738L21.0375 9.99911L20.0358 8.99738L19.0341 9.99911L18.0323 8.99738L17.0306 9.99911L16.0289 8.99738L15.0271 9.99911L14.0254 8.99738L13.0237 9.99911L12.0219 8.99738L11.0202 9.99911L10.0185 8.99738L9.01672 9.99911L8.01498 8.99738L7.01325 9.99911L6.01151 8.99738L5.00978 9.99911L4.00804 8.99738L3.00631 9.99911L2.00458 8.99738L0.00110592 11.0008L2.00458 13.0043Z"
+                                              fill="#F1F1F1" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Web Gallery -->
+                        <div class="js-team-carousel-row row flex-nowrap pb-lg-5 four_cards">
+
+
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-1.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/web mock 6.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-2.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-3.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-1.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="js-team-carousel-card p-0 col-lg-3">
+                                <div class="team_card position-relative text-center">
+                                    <div class="team_card_img">
+                                        <img decoding="async" loading="lazy"
+                                             src="/theme_pearl_pixels/static/src/images/y_portfolio/webMock-2.webp"
+                                             class="w-100  object-fit-cover" alt="Web Mock" />
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </template>
+
+        <!-- ============================================================ -->
+        <!-- Theme Portfolio Records -->
+        <!-- ============================================================ -->
+
+        <!-- Portfolio 1: E-Commerce Platform -->
+        <record id="theme_portfolio_tayf" model="theme.website.portfolio">
+            <field name="name">Tayf</field>
+            <field name="sequence">10</field>
+            <field name="view_id" ref="theme_view_tayf_description" />
+            <field name="description">
+                <![CDATA[We boost Tayf’s digital marketing strategy by combining SEO, conversion rate optimization, paid ads, and social media strategies to boost organic traffic, enhance user experience, and maximize visibility to ensure Tayf attracts the right audience and achieves higher conversions and growth.]]></field>
+            <field name="icon">fa-shopping-cart</field>
+            <field name="tec_name">Odoo 17 Enterprise, PostgreSQL, Redis</field>
+            <field name="logo" type="base64"
+                   file="theme_pearl_pixels/static/src/images/y_portfolio/Tayf/logo3.svg"/>
+            <field name="image_1920" type="base64"
+                   file="theme_pearl_pixels/static/src/images/y_portfolio/Tayf/comp3.webp"/>
+            <field name="is_published">True</field>
+        </record>
+    </data>
+
+</odoo>
+

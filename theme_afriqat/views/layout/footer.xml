@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="theme_afriqat.theme_custom_footer"
+                  inherit_id="website.layout"
+                  name="Custom Footer">
+            <xpath expr="//div[@id='footer']" position="replace">
+                <div id="footer"
+                     class="pt64 pb64 bg-footer"
+                     t-ignore="true"
+                     t-if="not no_footer">
+                    <div class="container">
+                        <div class="row" style="row-gap:32px">
+                            <!-- ================= LEFT INFO ================= -->
+                            <div class="text-white col-lg-4">
+                                <a href="/">
+                                    <img decoding="async"
+                                         loading="lazy"
+                                         class="mb-3"
+                                         src="/theme_afriqat/static/src/sources/img/logo.webp"
+                                         alt="AfriQat" />
+                                </a>
+
+                                <p class="my-4 fw-light">
+                                    AfriQat aims to lead the Sustainable Development in Africa by promoting strategic investment and trading,
+                                    creating opportunities for its people and paving the way for Africa to spearhead global innovation.
+                                </p>
+                            </div>
+                            <!-- ================= QUICK LINKS (MOBILE COLLAPSE) ================= -->
+                            <div id="footerAccordion" class="col-lg-5">
+                                <div class="row">
+                                    <div class="col-lg-4 text-white">
+                                        <div class="d-flex justify-content-between align-items-center radius-top d-lg-block">
+                                            <p class="fw-bold mb-0">Quick Links</p>
+                                            <!-- PLUS (MOBILE ONLY) -->
+                                            <button class="btn text-white d-lg-none"
+                                                    type="button"
+                                                    data-bs-toggle="collapse"
+                                                    data-bs-target="#footerQuickLinks"
+                                                    aria-expanded="false"
+                                                    aria-controls="footerQuickLinks">
+                                                +
+                                            </button>
+
+                                        </div>
+                                        <!-- COLLAPSIBLE CONTENT -->
+                                        <ul id="footerQuickLinks"
+                                            class="collapse d-lg-block list-unstyled p-0 mt-3"
+                                            data-bs-parent="#footerAccordion">
+                                            <!-- links -->
+                                            <li class="mb-3">
+                                                <svg class="me-1" xmlns="http://www.w3.org/2000/svg" width="15" height="13" viewBox="0 0 15 13" fill="none">
+                                                    <path d="M13.5835 6.25L0.750162 6.25M13.5835 6.25L8.0835 11.75M13.5835 6.25L8.0835 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                          stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="/" class="border-bottom border-white text-white fw-bold">
+                                                    Home
+                                                </a>
+                                            </li>
+                                            <li class="mb-3">
+                                                <svg class="me-1" xmlns="http://www.w3.org/2000/svg" width="15" height="13" viewBox="0 0 15 13" fill="none">
+                                                    <path d="M13.5835 6.25L0.750162 6.25M13.5835 6.25L8.0835 11.75M13.5835 6.25L8.0835 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                          stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="/aboutus" class="text-white border-bottom border-white fw-bold">
+                                                    About
+                                                </a>
+                                            </li>
+                                            <li class="mb-3">
+                                                <svg class="me-1" xmlns="http://www.w3.org/2000/svg" width="15" height="13" viewBox="0 0 15 13" fill="none">
+                                                    <path d="M13.5835 6.25L0.750162 6.25M13.5835 6.25L8.0835 11.75M13.5835 6.25L8.0835 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                          stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="/Services" class="text-white border-bottom border-white fw-bold">
+                                                    Services
+                                                </a>
+                                            </li>
+                                            <li class="mb-3">
+                                                <svg class="me-1" xmlns="http://www.w3.org/2000/svg" width="15" height="13" viewBox="0 0 15 13" fill="none">
+                                                    <path d="M13.5835 6.25L0.750162 6.25M13.5835 6.25L8.0835 11.75M13.5835 6.25L8.0835 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                          stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="/blog" class="text-white border-bottom border-white fw-bold">
+                                                    Blog
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <svg class="me-1" xmlns="http://www.w3.org/2000/svg" width="15" height="13" viewBox="0 0 15 13" fill="none">
+                                                    <path d="M13.5835 6.25L0.750162 6.25M13.5835 6.25L8.0835 11.75M13.5835 6.25L8.0835 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                          stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="/contactus" class="text-white border-bottom border-white fw-bold">
+                                                    Contact Us
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- ================= GET IN TOUCH (MOBILE COLLAPSE) ================= -->
+                                    <div class="col-lg-8 ps-lg-5 text-white">
+                                        <div class="d-flex mt-4 mt-md-0 justify-content-between align-items-center d-lg-block">
+                                            <h3 class="base-fs mb-0">Get In Touch</h3>
+                                            <!-- PLUS (MOBILE ONLY) -->
+                                            <button class="btn text-white d-lg-none"
+                                                    type="button"
+                                                    data-bs-toggle="collapse"
+                                                    data-bs-target="#footerContact"
+                                                    aria-expanded="false"
+                                                    aria-controls="footerContact">
+                                                +
+                                            </button>
+                                        </div>
+                                        <!-- COLLAPSIBLE CONTENT -->
+                                        <ul id="footerContact"
+                                            class="collapse d-lg-block list-unstyled p-0 mt-3"
+                                            data-bs-parent="#footerAccordion">
+                                            <li class="d-flex gap-2 mb-3">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 22 22" fill="none">
+                                                    <path d="M18.3346 9.16536C18.3346 15.1237 11.0013 20.1654 11.0013 20.1654C11.0013 20.1654 3.66797 15.1237 3.66797 9.16536C3.66797 7.22044 4.44059 5.35518 5.81585 3.97991C7.19112 2.60465 9.05638 1.83203 11.0013 1.83203C12.9462 1.83203 14.8115 2.60465 16.1868 3.97991C17.562 5.35518 18.3346 7.22044 18.3346 9.16536Z"
+                                                          stroke="white" stroke-width="1.5" />
+                                                    <path d="M13.75 9.16406C13.75 9.89341 13.4603 10.5929 12.9445 11.1086C12.4288 11.6243 11.7293 11.9141 11 11.9141C10.2707 11.9141 9.57118 11.6243 9.05546 11.1086C8.53973 10.5929 8.25 9.89341 8.25 9.16406C8.25 8.43472 8.53973 7.73524 9.05546 7.21952C9.57118 6.70379 10.2707 6.41406 11 6.41406C11.7293 6.41406 12.4288 6.70379 12.9445 7.21952C13.4603 7.73524 13.75 8.43472 13.75 9.16406Z"
+                                                          stroke="white" stroke-width="1.5" />
+                                                </svg>
+                                                <a href="https://www.google.com/maps?q=Kenya, 13th Fl Zarafa Tower, Ring Road-Kilimani" target="_blank"
+                                                   class="text-white">Kenya, 13th Fl Zarafa Tower, Ring Road-Kilimani
+                                                </a>
+                                            </li>
+                                            <li class="d-flex gap-2 mb-3">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                                    <path d="M8.71017 3.90225C8.57411 3.56222 8.33933 3.27074 8.0361 3.06537C7.73286 2.86 7.37507 2.75016 7.00883 2.75H4.48708C4.02638 2.75 3.58455 2.93301 3.25878 3.25878C2.93301 3.58455 2.75 4.02638 2.75 4.48708C2.75 12.6399 9.35917 19.25 17.5138 19.25C17.9744 19.2498 18.416 19.0666 18.7415 18.7409C19.0671 18.4152 19.25 17.9735 19.25 17.5129V14.9912C19.25 14.6248 19.1403 14.2668 18.9349 13.9634C18.7295 13.6599 18.4379 13.425 18.0978 13.2889L15.6814 12.3228C15.3746 12.2 15.0403 12.1624 14.7138 12.214C14.3874 12.2657 14.081 12.4046 13.827 12.6161L13.2037 13.1368C12.8521 13.43 12.4036 13.5812 11.9463 13.5605C11.489 13.5398 11.0559 13.3487 10.7323 13.0249L8.976 11.2658C8.65255 10.9425 8.46165 10.5098 8.44079 10.0529C8.41993 9.59604 8.57061 9.14784 8.86325 8.79633L9.383 8.173C9.59498 7.91913 9.73433 7.61264 9.78629 7.28601C9.83826 6.95939 9.80089 6.62479 9.67817 6.31767L8.71017 3.90225Z"
+                                                          stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                                </svg>
+                                                <a href="tel:+254 113966666" class="text-white">
+                                                    <span class="text-white arabic-rtl d-block flip-text">+254 113966666</span>
+                                                </a>
+                                            </li>
+                                            <li class=" d-flex gap-2  mb-3">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                                          d="M18.8188 6.82433L11.7166 12.488C11.5148 12.649 11.261 12.7371 10.9989 12.7371C10.7368 12.7371 10.4829 12.649 10.2811 12.488L3.18237 6.82433C3.14429 6.93474 3.12491 7.05033 3.125 7.16667V15.8333C3.125 16.1207 3.24353 16.3962 3.4545 16.5994C3.66548 16.8025 3.95163 16.9167 4.25 16.9167H17.75C18.0484 16.9167 18.3345 16.8025 18.5455 16.5994C18.7565 16.3962 18.875 16.1207 18.875 15.8333V7.16667C18.8755 7.05039 18.8565 6.9348 18.8188 6.82433ZM4.25 5H17.75C18.3467 5 18.919 5.22827 19.341 5.6346C19.7629 6.04093 20 6.59203 20 7.16667V15.8333C20 16.408 19.7629 16.9591 19.341 17.3654C18.919 17.7717 18.3467 18 17.75 18H4.25C3.65326 18 3.08097 17.7717 2.65901 17.3654C2.23705 16.9591 2 16.408 2 15.8333V7.16667C2 6.59203 2.23705 6.04093 2.65901 5.6346C3.08097 5.22827 3.65326 5 4.25 5ZM4.01375 6.08333L10.2867 11.0699C10.4877 11.2297 10.7399 11.3174 11.0005 11.318C11.2611 11.3186 11.5138 11.232 11.7155 11.0732L18.0515 6.08333H4.01375Z"
+                                                          fill="white" />
+                                                </svg>
+                                                <a href="mailto:info@afriqat.com" class=" text-white">
+                                                    <span class="text-white">info@afriqat.com</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <!-- ================= NEWSLETTER ================= -->
+                            <div class="text-white col-lg-3 ">
+                                <section class="s_newsletter_block s_newsletter_list o_colored_level " data-list-id="1" data-snippet="s_newsletter_block" data-name="Newsletter Block">
+                                    <div class="container">
+                                        <div class="row">
+                                            <div class="col-lg-12 ">
+                                                <!-- Title -->
+                                                <h6 class="text-white radius-top fw-semibold mb-3">Stay informed with the latest updates</h6> <!-- Form -->
+                                                <div class="s_newsletter_subscribe_form s_newsletter_list js_subscribe">
+                                                    <div class="input-group rounded-3 border-white border overflow-hidden "> <!-- Email -->
+                                                        <input type="email" name="email" class="js_subscribe_value form-control bg-transparent text-white py-3"
+                                                               placeholder="Enter your email address" /> <!-- Subscribe -->
+                                                        <a role="button" href="#"
+                                                           class="btn btn-secondary fw-semibold px-3 d-flex align-items-center justify-content-center js_subscribe_btn o_submit">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                                                <path d="M18.0625 8.50084L5.93815 15.5008M18.0625 8.50084L15.8663 16.697M18.0625 8.50084L9.86635 6.30469" stroke="#2C5D4A"
+                                                                      stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                                            </svg>
+                                                        </a> <!-- Thanks -->
+                                                        <a role="button" href="#" class="btn btn-secondary d-none px-4 js_subscribed_btn o_submit" disabled="disabled">Thanks</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+
+                        <hr class="bg-200 my-4" />
+                        <p class="text-white text-center small opacity-75 mb-0">
+                            Copyright © 2025. Afriqat
+                        </p>
+                    </div>
+                </div>
+
+            </xpath>
+        </template>
+
+    </data>
+</odoo>

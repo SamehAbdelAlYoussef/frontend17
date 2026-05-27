@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_website_portfolio_public,website.portfolio.public,model_website_portfolio,,1,0,0,0
+access_website_portfolio_user,website.portfolio.user,model_website_portfolio,base.group_user,1,1,1,1
+access_website_tag_public,website.tag.public,model_website_tag,,1,0,0,0
+access_website_tag_user,website.tag.user,model_website_tag,base.group_user,1,1,1,1
+access_portfolio_image_public,website.portfolio.image.public,model_portfolio_image,,1,0,0,0
+access_portfolio_image_user,website.portfolio.image.user,model_portfolio_image,base.group_user,1,1,1,1
+access_theme_website_portfolio_user,theme.website.portfolio.user,model_theme_website_portfolio,base.group_user,1,1,1,1
+access_theme_website_portfolio_portal,theme.website.portfolio.portal,model_theme_website_portfolio,base.group_portal,1,0,0,0
+access_theme_website_portfolio_public,theme.website.portfolio.public,model_theme_website_portfolio,,1,0,0,0

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="testimonial_snippet_options" inherit_id="website.snippet_options">
+            <xpath expr="." position="inside">
+                <div data-selector=".testimonial-card" data-name="Testimonial"/>
+            </xpath>
+        </template>
+    </data>
+</odoo>

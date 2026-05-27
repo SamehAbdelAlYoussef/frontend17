@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="portfolio_detail_contact_us"
+              inherit_id="website_portfolio.portfolio_detail_template"
+              name="Portfolio Detail Contact Us">
+        <xpath expr="//div[@id='wrap']" position="inside">                <!-- Hero Section with Portfolio Name and Image -->
+            <section class="details_hero pt40 pb32 bg-primary s_three_columns"
+                     t-att-data-image-count="portfolio_image_count">
+                <div class="container">
+                    <div class="hero_sect d-flex flex-column align-items-center gap-4 text-center mb-4 mb-lg-5">
+                        <div class="d-flex flex-column align-items-center gap-4" style="max-width:920px;">
+                            <h1 class="h2 text-secondary" t-field="portfolio.name" />
+                            <p class="text-secondary" t-field="portfolio.description" />
+                        </div>
+                        <a t-attf-href="/contactus"
+                           class="global__animated_btn_hovered is_white_bg fw-bold ">
+                            Get in Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="container-fluid">
+                    <div class="row carousel_image-hero d-flex justify-content-center">
+                        <t t-foreach="portfolio._get_images()" t-as="img">
+                            <div class="col-lg-3 col-md-4 col-sm-6 mb-3">
+                                <img t-attf-src="/web/image/{{'website.portfolio' if img_first else 'portfolio.image'}}/{{img.id}}/image_1024"
+                                     t-att-alt="img.name or 'Portfolio Image'"
+                                     class="w-100 h-100 object-fit-coverrounded-3 shadow-sm" />
+                            </div>
+                        </t>
+
+                        <!-- Optional fallback when no images exist -->
+                        <t t-if="not portfolio._get_images()">
+                            <div class="text-center text-muted py-5">
+                                <p>No images uploaded for this portfolio yet.</p>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+
+            </section>
+
+            <t t-if="portfolio.arch">
+                <t t-raw="portfolio.arch" />
+            </t>
+            <t t-call="theme_pearl_pixels.contact_us_snippets" />
+        </xpath>
+    </template>
+</odoo>

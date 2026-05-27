@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="0">
+        <template
+                name="Pearl Pixels Home Page"
+                id="Pearl_Pixels_home_page"
+                inherit_id="website.homepage"
+        >
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <div role="main" id="wrap" class="oe_structure oe_empty main__content-area-homepage">
+                    <section id="hero_home" class="overflow-hidden">
+                        <div class="container py-5 ">
+                            <div class="row justify-content-between align-items-center  py-5">
+                                <div style="z-index: 3;" class="col-lg-6">
+                                    <h1 class="display-2 pb-4 fw-bold">
+                                        FUTURE OF MARKETING,
+                                        <span style=" border-bottom: 4px solid white;width: fit-content;"
+                                              class="display-2 b-2 fw-bold">AI DRIVEN
+                                        </span>
+                                    </h1>
+                                    <p style="max-width: 430px;" class="pt-3">We Don’t Think Out of The Box, We
+                                        Think Out of The World.
+                                    </p>
+                                    <div class="flex-column flex-md-row links mt-4 d-flex align-items-center  gap-3">
+                                        <a href="/contactus"
+                                           class="w-100 w-md-auto btn btn-outline-light  text-primary global__animated_btn_hovered text-nowrap  ">
+                                            Get in touch
+                                        </a>
+                                        <a href="/services"
+                                           class="w-100 w-md-auto btn btn-outline-light  text-primary global__animated_btn_hovered text-nowrap  ">
+                                            Discover <span
+                                                class="d-none d-lg-inline ">Our
+                                        </span> Magic
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 overflow-hidden hover_effect mt-5 mt-lg-0">
+                                    <img class="img-fluid image_hover_hero_section"
+                                         src="/theme_pearl_pixels/static/src/images/home/image_effect.webp"
+                                         alt="hero" />
+
+                                    <div class="d-flex position-relative align-items-center justify-content-center">
+                                        <img class="img-fluid h-100 spin-image w-auto"
+                                             src="/theme_pearl_pixels/static/src/images/home/hero.webp"
+                                             alt="hero" />
+                                        <span class="position-absolute"
+                                              style="top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"
+                                                 viewBox="0 0 80 80" fill="none">
+                                                <path d="M77.2684 17.125H73.4434V62.85H77.2684V17.125Z" fill="white" />
+                                                <path d="M73.4426 62.8506H69.6426V66.6506H73.4426V62.8506Z"
+                                                      fill="white" />
+                                                <path d="M73.4426 13.3252H69.6426V17.1252H73.4426V13.3252Z"
+                                                      fill="white" />
+                                                <path d="M69.6453 66.6504H8.69531V70.4754H69.6453V66.6504Z"
+                                                      fill="white" />
+                                                <path d="M50.5966 32.3752H46.7966V28.5752H42.9691V24.7502H39.1691V20.9502H27.7441V59.0502H39.1691V55.2252H42.9691V51.4252H46.7966V47.6002H50.5966V43.8002H54.3941V36.1752H50.5966V32.3752Z"
+                                                      fill="white" />
+                                                <path d="M69.6453 9.52539H8.69531V13.3254H69.6453V9.52539Z"
+                                                      fill="white" />
+                                                <path d="M8.69414 62.8506H4.86914V66.6506H8.69414V62.8506Z"
+                                                      fill="white" />
+                                                <path d="M8.69414 13.3252H4.86914V17.1252H8.69414V13.3252Z"
+                                                      fill="white" />
+                                                <path d="M4.86836 17.125H1.06836V62.85H4.86836V17.125Z" fill="white" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bg-primary position-relative overflow-hidden py-lg-3" id="who_we_are">
+                        <div class="container section_has_sm_line_top pt-5">
+                            <div class="row py-lg-4">
+                                <div class="col-lg-6 z-index-1 col-xl-5">
+                                    <picture>
+                                        <source
+                                                media="(min-width: 992px)"
+                                                srcset="/theme_pearl_pixels/static/src/images/home/four-astronauts.webp"
+                                        />
+                                        <img decoding="async" loading="lazy"
+                                             class="w-100 h-100 pb-3 object-fit-cover"
+                                             src="/theme_pearl_pixels/static/src/images/home/mobile_.webp"
+                                             alt="who_we_are" />
+                                    </picture>
+                                </div>
+                                <div class="col-lg-6  col-xl-7 ps-xl-5">
+                                    <div class="    d-flex flex-column h-100">
+                                        <h2 style="font-weight: 500 !important; " class="h6 pb-2  pt-2 text-dark">
+                                            WHO WE ARE
+                                        </h2>
+                                        <h3 class="h2 pb-4 title_who_we_are text-uppercase text-dark">we ARE LEADING
+                                            DIGITAL MARKETING
+                                            AGENCY
+                                        </h3>
+                                        <div class="content pb-5 ps-4 ps-lg-0 position-relative">
+                                            <p style="font-weight: 500;;line-height: 28px;"
+                                               class="text-dark fw-normal fs-dark">
+                                                We are the leaders of digital marketing who transform
+                                                <br class="d-none d-lg-block" />
+                                                Visions into Reality
+                                                through Innovative Marketing Solutions.
+                                                <br class="d-none d-lg-block" />
+                                                At Pearl Pixels, we are revolutionizing digital marketing
+                                                with AI; we're not
+                                                just another marketing agency – we're your AI-powered partner in digital
+                                                success.
+                                                We've been pushing boundaries, leveraging cutting-edge AI to deliver
+                                                personalized, data-driven strategies that propel businesses forward.
+                                                Our expertise spans Digital Marketing, SEO, and innovative Media
+                                                Services,
+                                                all supercharged by AI for maximum impact. We don't just adapt to the
+                                                digital landscape; we shape it.
+                                                We've expanded our reach across the GCC, bringing unparalleled results
+                                                to
+                                                diverse industries. But we're not stopping there. Our vision? To pioneer
+                                                new
+                                                AI tools and expanded services, staying ahead of the curve.
+                                                Ready to disrupt your industry? Let's redefine your digital presence
+                                                together
+                                            </p>
+                                            <div class="mt-auto">
+                                                <a href="/aboutus"
+                                                   class="btn content_who_we_are d-inline-block  bg-secondary text-primary global__animated_btn_hovered is_white_bg mt-3">
+                                                    <span>Read More</span>
+                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                                         xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M3.51472 13.4143L4.22183 12.7072L4.92893 13.4143L5.63604 12.7072L6.34315 13.4143L7.05025 12.7072L7.75736 13.4143L8.46447 12.7072L9.17157 13.4143L9.87868 12.7072L10.5858 13.4143L11.2929 12.7072L12 13.4143L12.7071 12.7072L13.4142 13.4143L14.1213 12.7072L14.8284 13.4143L15.5355 12.7072L16.2426 13.4143L16.9497 12.7072L17.6569 13.4143L13.4142 17.6569L14.8284 19.0711L21.8995 12.0001L14.8284 4.92901L13.4142 6.34323L17.6569 10.5859L16.9497 11.293L16.2426 10.5859L15.5355 11.293L14.8284 10.5859L14.1213 11.293L13.4142 10.5859L12.7071 11.293L12 10.5859L11.2929 11.293L10.5858 10.5859L9.87868 11.293L9.17157 10.5859L8.46447 11.293L7.75736 10.5859L7.05025 11.293L6.34315 10.5859L5.63604 11.293L4.92893 10.5859L4.22183 11.293L3.51472 10.5859L2.10051 12.0001L3.51472 13.4143Z"
+                                                              fill="white" />
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="partner" class="py-lg-5 pb-5 pt-4 overflow-hidden">
+                        <section class="s_references overflow-hidden pt-lg-5 pt-4 pb32 o_colored_level"
+                                 data-snippet="s_references" data-name="References" style="background-image: none;">
+                            <div class="container">
+                                <p class="o_default_snippet_text text-center text-lg-start text-uppercase fs-3 fw-bold pb-lg-5 pb-3">
+                                    Our clients
+                                </p>
+                                <div class="row flex-lg-nowrap gap-lg-5 align-items-center flex-wrap slider-track">
+                                    <div class="col-lg-2 col-6 pt16 me-0 me-lg-4  pb16 o_colored_level">
+                                        <img style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/edamah.webp"
+                                             class="img img-fluid mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="265"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_2.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+                                    </div>
+                                    <div class="col-lg-2 col-6 pt16  me-0 me-lg-4  pb16 o_colored_level">
+                                        <img style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/afraqat.webp"
+                                             class="img img-fluid w-100 mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="264"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_1.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+                                    </div>
+                                    <div class="col-lg-2 col-5  pt16 me-0 me-lg-4  pb16 o_colored_level">
+                                        <img decoding="async" style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/taqat.webp"
+                                             class="img img-fluid mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="266"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_3.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+                                    </div>
+                                    <div class="col-lg-2 col-2 d-block d-lg-none  pt16  me-0 me-lg-4 pb16 o_colored_level">
+                                        <img
+                                                src="/theme_pearl_pixels/static/src/images/home/taqat_logo.webp"
+                                                class="img img-fluid mx-auto" alt="" loading="lazy"
+                                                data-mimetype="image/webp" data-original-id="268"
+                                                data-original-src="/website/static/src/img/snippets_demo/s_references_5.webp"
+                                                data-mimetype-before-conversion="image/webp" />
+                                    </div>
+                                    <!--                                   2-->
+                                    <div class="col-lg-2 col-5 pt16 me-0 me-lg-4  pb16 o_colored_level">
+                                        <img style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/tayf.webp"
+                                             class="img img-fluid mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="267"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_4.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+
+                                    </div>
+
+                                    <!--        tayf                          -->
+                                    <div class="col-lg-2 pt16 col-5  me-0 me-lg-4 pb16 o_colored_level">
+                                        <img style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/emdad_home.webp "
+                                             class="img img-fluid mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="268"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_5.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+                                    </div>
+                                    <div class="col-lg-2 col-5 pt16 me-0 me-lg-34 pb16 o_colored_level">
+                                        <img style="max-width: 217px;"
+                                             src="/theme_pearl_pixels/static/src/images/home/avrasya.webp"
+                                             class="img img-fluid mx-auto" alt="" loading="lazy"
+                                             data-mimetype="image/webp" data-original-id="269"
+                                             data-original-src="/website/static/src/img/snippets_demo/s_references_6.webp"
+                                             data-mimetype-before-conversion="image/webp" />
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </section>
+                        <t t-set="services" t-value="request.env['website.service'].search([])" />
+                        <div t-if="services" class="container mt-lg-5 py-lg-5">
+                            <div
+                                    class="services pt-5">
+                                <h2 class="h3 text-white pt-3 fw-bolder text-uppercase">Our Services</h2>
+                                <div class="  position-relative clients pt-5">
+                                    <t t-foreach="services" t-as="service">
+                                        <div class="service_container">
+
+                                            <a
+                                                    t-attf-href="/service/{{slug(service)}}"
+                                                    style="width:fit-content;border: 1px solid #FFF;border-radius: 39px;"
+                                                    t-attf-class=" item_services  position-relative p-2 mb-4 px-4 d-lg-flex d-none  align-items-center gap-2 {{'opacity-50' if not service.website_published  else 'opacity-100'}}  ">
+                                                <p t-if="not service.website_published" style="left: 59px;"
+                                                   class="position-absolute top-0 p-2   translate-middle badge rounded-pill bg-danger">
+                                                    UnPublished
+                                                    <span class="visually-hidden">unread messages</span>
+                                                </p>
+                                                <span class="service-icon-wrapper service_card_icon"
+                                                      t-raw="service.icon" />
+                                                <p style="font-size: 28px;" class="mb-0"
+                                                   t-field="service.name" />
+                                            </a>
+                                            <a t-attf-href="/service/{{service.id}}"
+                                               t-attf-style="z-index:{{service.id}}"
+                                               t-att-id="service.id"
+
+                                               t-attf-class="card card_services_home   {{'opacity-75' if not  service.website_published  else 'opacity-1000'}}   pb-5   mb-3 mb-lg-0 mt-auto  d-flex align-items-lg-center p-5 top-0 position-lg-absolute text-center">
+                                                <p t-if="not service.website_published" style="left: 59px;"
+                                                   class="position-absolute p-2 translate-middle badge rounded-pill bg-danger">
+                                                    Unpublished
+                                                    <span class="visually-hidden">Unpublished</span>
+                                                </p>
+                                                <div class="d-flex pt-3 mb-2 gap-3 gap-lg-0 align-items-center">
+                                                    <div
+                                                            t-attf-class="service-icon-wrapper flex-shrink-0 is_effect icon-dark mb-lg-3"
+                                                    >
+                                                        <t t-raw="service.icon" />
+                                                    </div>
+                                                    <h4 class="h5 d-block text-start pb-lg-3 m-0 text-lg-center d-lg-none text-dark"
+                                                        t-field="service.name" />
+                                                </div>
+                                                <p style="max-width:478px;"
+                                                   class="text-dark pt-0  desc_services  fs-5 mt-0 pb-5 text-start text-lg-center m-auto fs-6"
+                                                   t-out="service.description" />
+                                            </a>
+                                        </div>
+                                    </t>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <t t-set="portfolios" t-value="request.env['website.portfolio'].search([])" />
+                    <section id="portfolio" class="overflow-hidden owl-slider js_carousel_snippet our_home_slider"
+                             t-if="portfolios">
+                        <div class="container  pt-lg-4 my-5 position-relative ">
+                            <div class="row">
+                                <div class="d-flex align-items-center pb-lg-5 justify-content-between">
+                                    <h2 class="fs-2 title_portfolio text-uppercase  ">Our portfolio</h2>
+                                    <div id="portfolio-nav"
+                                         class="custom-nav gap-lg-4 gap-3 d-flex align-items-center mb-3 mb-lg-0">
+                                        <a style="border: 1px solid #F1F1F1;max-width: 58px;"
+                                           class="prev-btn js-team-arrow-left p-3 rounded-circle is_bg_dark">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="22"
+                                                 viewBox="0 0 30 22" fill="none"
+                                            >
+                                                <path d="M27.0208 8.99666L26.0191 9.99839L25.0173 8.99666L24.0156 9.99839L23.0139 8.99666L22.0121 9.99839L21.0104 8.99666L20.0087 9.99839L19.0069 8.99666L18.0052 9.99839L17.0035 8.99666L16.0017 9.99839L15 8.99666L13.9983 9.99839L12.9965 8.99666L11.9948 9.99839L10.9931 8.99666L9.99133 9.99839L8.98959 8.99666L7.98786 9.9984L6.98612 8.99666L12.9965 2.98625L10.9931 0.982783L0.975714 11.0001L10.9931 21.0175L12.9965 19.014L6.98612 13.0036L7.98786 12.0019L8.98959 13.0036L9.99133 12.0019L10.9931 13.0036L11.9948 12.0019L12.9965 13.0036L13.9983 12.0019L15 13.0036L16.0017 12.0019L17.0035 13.0036L18.0052 12.0019L19.0069 13.0036L20.0087 12.0019L21.0104 13.0036L22.0121 12.0019L23.0139 13.0036L24.0156 12.0019L25.0173 13.0036L26.0191 12.0019L27.0208 13.0036L29.0243 11.0001L27.0208 8.99666Z"
+                                                      fill="#F1F1F1" />
+                                            </svg>
+                                        </a>
+                                        <a style="border: 1px solid #F1F1F1;max-width: 58px;"
+                                           class="next-btn js-team-arrow-right p-3 rounded-circle is_bg_dark">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="29" height="22"
+                                                 viewBox="0 0 29 22" fill="none"
+                                            >
+                                                <path d="M2.00458 13.0043L3.00631 12.0026L4.00804 13.0043L5.00978 12.0026L6.01151 13.0043L7.01325 12.0026L8.01498 13.0043L9.01672 12.0026L10.0185 13.0043L11.0202 12.0026L12.0219 13.0043L13.0237 12.0026L14.0254 13.0043L15.0271 12.0026L16.0289 13.0043L17.0306 12.0026L18.0323 13.0043L19.0341 12.0026L20.0358 13.0043L21.0375 12.0026L22.0393 13.0043L16.0289 19.0147L18.0323 21.0182L28.0497 11.0008L18.0323 0.983501L16.0289 2.98697L22.0393 8.99738L21.0375 9.99911L20.0358 8.99738L19.0341 9.99911L18.0323 8.99738L17.0306 9.99911L16.0289 8.99738L15.0271 9.99911L14.0254 8.99738L13.0237 9.99911L12.0219 8.99738L11.0202 9.99911L10.0185 8.99738L9.01672 9.99911L8.01498 8.99738L7.01325 9.99911L6.01151 8.99738L5.00978 9.99911L4.00804 8.99738L3.00631 9.99911L2.00458 8.99738L0.00110592 11.0008L2.00458 13.0043Z"
+                                                      fill="#F1F1F1" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="js-team-carousel-row py-5">
+                                    <t t-foreach="portfolios" t-as="portfolio">
+                                        <a t-attf-href="/portfolio/{{slug(portfolio)}}"
+                                           class="item js-team-carousel-card overflow-hidden z-index-1">
+
+                                            <div t-attf-class="box overflow-hidden  {{'opacity-75' if not portfolio.website_published else 'opacity-100'}}  position-relitev">
+                                                <p t-if="not portfolio.website_published" style="left: 59px;top: 20px;"
+
+                                                   class="position-absolute  p-2   translate-middle badge rounded-pill bg-danger">
+                                                    UnPublished
+                                                    <span class="visually-hidden">unread messages</span>
+                                                </p>
+                                                <img
+                                                        class="w-100  image_portfolio z-index-2"
+                                                        loading="lazy"
+                                                        t-att-alt="portfolio.name"
+                                                        t-attf-src="/web/image/website.portfolio/{{portfolio.id}}/image_1920" />
+                                                <div style="left:30px" class="position-absolute bottom-0 z-index-1">
+                                                    <h3 t-if="portfolio.name" class="h2 text-uppercase" t-field="portfolio.name" />
+                                                    <div class="d-flex gap-3 gap-lg-4 align-items-center widget">
+                                                        <div class="d-flex mb-4 mb-lg-0 gap-2 gap-lg-3 flex-wrap">
+                                                            <t t-foreach="portfolio.tag_ids" t-as="portfolio_tags">
+                                                                <p class="py-lg-2 py-1 mb-0 mb-lg-4   mt-lg-4 mt-1 px-lg-3 px-2 "
+                                                                   style="border: 1px solid white; width: fit-content; border-radius: 50px;"
+                                                                   t-out="portfolio_tags.name" />
+                                                            </t>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div />
+                                        </a>
+                                    </t>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="facts-numbers" class="bg-primary  py-5 ">
+                        <div class="container py-lg-5">
+                            <div class="row pb-3">
+                                <h2 class="pb-5  text-uppercase text-dark">
+                                    <span class="d-none  d-lg-inline-block">Facts in Numbers</span>
+                                    <span class="d-block  d-lg-none">FUN FACT</span>
+                                </h2>
+                                <div class="col-lg-3 mb-3 mb-lg-0  ">
+                                    <div class="box d-flex align-items-lg-center flex-column align-items-start text-start text-lg-center ">
+                                        <p class="display-1 fw-bold pb-2 text-dark mb-0 js-counter" data-target="10">0</p>
+                                        <h4 class="text-uppercase text-dark sub-title pt-2">Years on market</h4>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mb-3 mb-lg-0 ">
+                                    <div class="box d-flex align-items-lg-center flex-column align-items-end text-end text-lg-center">
+                                        <p class="display-1 fw-bold pb-2 text-dark mb-0 js-counter" data-target="14" data-suffix="+">0</p>
+                                        <h4 class="text-uppercase text-dark sub-title pt-2">Projects Achieved</h4>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mb-3 mb-lg-0 ">
+                                    <div class="box d-flex align-items-lg-center flex-column align-items-start text-start text-lg-center">
+                                        <p class="display-1 fw-bolder text-dark pb-2 mb-0 js-counter" data-target="12">0</p>
+                                        <h4 class="text-uppercase text-dark sub-title pt-2">Hero's member</h4>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 mb-3 mb-lg-0 ">
+                                    <div class="box d-flex align-items-lg-center flex-column align-items-end text-end text-lg-center">
+                                        <p class="display-1 text-dark fw-bolder pb-2 mb-0 js-counter" data-target="240" data-suffix="+">0</p>
+                                        <h4 class="text-uppercase text-dark sub-title pt-2">Cups of Coffee</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="feedback" class="bg-primary">
+                        <section class="s_carousel_wrapper carousel-fade o_snippet_invisible o_conditional_hidden"
+                                 data-vxml="001"
+                                 data-snippet="s_carousel" data-name="Carousel" data-visibility="conditional">
+                            <div class="s_carousel pt-lg-5 carousel slide s_carousel_default" data-bs-interval="10000"
+                                 id="myCarousel1759657544578" style="background-image: none;">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item bg-primary    pt-lg-5  pb96 o_colored_level oe_img_bg o_bg_img_center o_bg_img_origin_border_box active"
+                                         data-name="Slide">
+                                        <div class="container oe_unremovable">
+                                            <div class="row ">
+                                                <div class="col-lg-5">
+                                                    <img decoding="async"
+                                                         style="filter: grayscale(97%) contrast(89%) brightness(90%);"
+                                                         src="/theme_pearl_pixels/static/src/images/home/client.webp"
+                                                         loading="lazy" alt="client" class="w-100 h-100" />
+                                                </div>
+                                                <div class="carousel-content position-relative col-lg-7   text-center pt-3 pb-lg-4 pb-3 o_colored_level">
+                                                    <span class="icon_comment">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="65" height="48"
+                                                             viewBox="0 0 65 48" fill="none">
+                                                            <path d="M65 0L51.5207 28.6211L50.1728 19.528C52.8687 19.528 55.3149 20.1739 57.5115 21.4658C59.7081 22.7578 61.4555 24.4969 62.7535 26.6832C64.0515 28.7702 64.7005 31.1056 64.7005 33.6894C64.7005 36.3727 64.0515 38.8075 62.7535 40.9938C61.4555 43.0807 59.7081 44.7702 57.5115 46.0621C55.3149 47.354 52.8687 48 50.1728 48C47.477 48 45.0307 47.354 42.8341 46.0621C40.6375 44.7702 38.8402 43.0311 37.4424 40.8447C36.1444 38.559 35.4954 36.0745 35.4954 33.3913C35.4954 30.7081 36.0945 27.9255 37.2926 25.0435C38.4908 22.0621 40.5876 18.3354 43.5829 13.8634L52.4193 0H65ZM29.3548 0L16.0253 28.6211L14.5276 19.528C17.3233 19.528 19.7696 20.1739 21.8664 21.4658C24.063 22.7578 25.8103 24.4969 27.1083 26.6832C28.5061 28.7702 29.2051 31.1056 29.2051 33.6894C29.2051 36.3727 28.5061 38.8075 27.1083 40.9938C25.8103 43.0807 24.063 44.7702 21.8664 46.0621C19.7696 47.354 17.3233 48 14.5276 48C11.9316 48 9.48541 47.354 7.18894 46.0621C4.99232 44.7702 3.24501 43.0311 1.947 40.8447C0.649002 38.559 0 36.0745 0 33.3913C0 30.7081 0.599079 27.9255 1.79724 25.0435C2.99539 22.0621 5.09217 18.3354 8.08756 13.8634L16.924 0H29.3548Z"
+                                                                  fill="#161616" />
+                                                        </svg>
+                                                    </span>
+                                                    <p style="max-width: 784px;"
+                                                       class="pt-lg-5 fs-5 desc_teams pt-2 pt-lg-4 text-dark mx-auto">
+                                                        Lorem
+                                                        ipsum dolor
+                                                        sit
+                                                        amet, consectetur adipisci
+                                                        elit, sed
+                                                        eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut
+                                                        enim ad minim veniam, quis nostrum exercitationem ullam corporis
+                                                        suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.
+                                                        Quis aute iure reprehenderit in voluptate velit esse cillum
+                                                        dolore eu fugiat nulla pariatur. 
+                                                    </p>
+                                                    <h4 class="h5 text-dark o_default_snippet_text pt-3 text-uppercase border-0">
+                                                        AHMED
+                                                        ELTAIB
+                                                    </h4>
+                                                    <p class="pt-1 text-dark fw-lighter text-uppercase ">
+                                                        CEO
+                                                        of vodafone
+                                                    </p>
+                                                    <div style="width: 153px !important;"
+                                                         class="d-flex position-absolute mt-3 buttons_next_prev w-100 h-100 align-items-center justify-content-center ">
+                                                        <a
+                                                                class="carousel-control-prev d-block o_not_editable o_we_no_overlay"
+                                                                role="img"
+                                                                aria-label="Previous" title="Previous"
+                                                                href="#myCarousel1759657544578"
+                                                                data-bs-slide="prev">
+                                                            <span class="icon_prev pt-1 d-inline-block">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="50"
+                                                                     height="50" viewBox="0 0 50 50" fill="none">
+                                                                    <g clip-path="url(#clip0_369_6899)">
+                                                                        <path d="M37.0325 23.0084L36.0308 24.0101L35.0291 23.0084L34.0273 24.0101L33.0256 23.0084L32.0239 24.0101L31.0221 23.0084L30.0204 24.0101L29.0187 23.0084L28.0169 24.0101L27.0152 23.0084L26.0135 24.0101L25.0117 23.0084L24.01 24.0101L23.0082 23.0084L22.0065 24.0101L21.0048 23.0084L20.003 24.0101L19.0013 23.0084L17.9996 24.0101L16.9978 23.0084L23.0083 16.998L21.0048 14.9945L10.9874 25.0118L21.0048 35.0292L23.0082 33.0257L16.9978 27.0153L17.9996 26.0136L19.0013 27.0153L20.003 26.0136L21.0048 27.0153L22.0065 26.0136L23.0082 27.0153L24.01 26.0136L25.0117 27.0153L26.0135 26.0136L27.0152 27.0153L28.0169 26.0136L29.0187 27.0153L30.0204 26.0136L31.0221 27.0153L32.0239 26.0136L33.0256 27.0153L34.0273 26.0136L35.0291 27.0153L36.0308 26.0136L37.0325 27.0153L39.036 25.0118L37.0325 23.0084Z"
+                                                                              fill="#161616" />
+                                                                    </g>
+                                                                    <defs>
+                                                                        <clipPath id="clip0_369_6899">
+                                                                            <rect width="34" height="34" fill="white"
+                                                                                  transform="translate(25.0117 49.0537) rotate(-135)" />
+                                                                        </clipPath>
+                                                                    </defs>
+                                                                </svg>
+                                                            </span>
+                                                            <span class="visually-hidden o_default_snippet_text">
+                                                                Previous
+                                                            </span>
+                                                        </a>
+                                                        <a
+                                                                class="carousel-control-next d-block  o_not_editable o_we_no_overlay"
+                                                                role="img"
+                                                                aria-label="Next" title="Next"
+                                                                href="#myCarousel1759657544578"
+                                                                data-bs-slide="next">
+                                                            <span class="icon_next pt-1 d-inline-block">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="49"
+                                                                     height="50" viewBox="0 0 49 50" fill="none">
+                                                                    <g clip-path="url(#clip0_369_6904)">
+                                                                        <path d="M12.0163 27.017L13.018 26.0153L14.0198 27.017L15.0215 26.0153L16.0232 27.017L17.025 26.0153L18.0267 27.017L19.0284 26.0153L20.0302 27.017L21.0319 26.0153L22.0336 27.017L23.0354 26.0153L24.0371 27.017L25.0388 26.0153L26.0406 27.017L27.0423 26.0153L28.044 27.017L29.0458 26.0153L30.0475 27.017L31.0493 26.0153L32.051 27.017L26.0406 33.0274L28.044 35.0309L38.0614 25.0135L28.044 14.9962L26.0406 16.9997L32.051 23.0101L31.0493 24.0118L30.0475 23.0101L29.0458 24.0118L28.044 23.0101L27.0423 24.0118L26.0406 23.0101L25.0388 24.0118L24.0371 23.0101L23.0354 24.0118L22.0336 23.0101L21.0319 24.0118L20.0302 23.0101L19.0284 24.0118L18.0267 23.0101L17.025 24.0118L16.0232 23.0101L15.0215 24.0118L14.0198 23.0101L13.018 24.0118L12.0163 23.0101L10.0128 25.0135L12.0163 27.017Z"
+                                                                              fill="#161616" />
+                                                                    </g>
+                                                                    <defs>
+                                                                        <clipPath id="clip0_369_6904">
+                                                                            <rect width="34" height="34" fill="white"
+                                                                                  transform="translate(24.0371 0.97168) rotate(45)" />
+                                                                        </clipPath>
+                                                                    </defs>
+                                                                </svg>
+                                                            </span>
+                                                            <span class="visually-hidden o_default_snippet_text">Next
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item bg-primary    pt-lg-5  pb96 o_colored_level oe_img_bg o_bg_img_center o_bg_img_origin_border_box"
+                                         data-name="Slide">
+                                        <div class="container oe_unremovable">
+                                            <div class="row ">
+                                                <div class="col-lg-5">
+                                                    <img decoding="async"
+                                                         style="filter: grayscale(97%) contrast(89%) brightness(90%);"
+                                                         src="/theme_pearl_pixels/static/src/images/home/users.webp"
+                                                         loading="lazy" alt="client" class="w-100 h-100" />
+                                                </div>
+                                                <div class="carousel-content position-relative col-lg-7   text-center pt-3 pb-lg-4 pb-3 o_colored_level">
+                                                    <span class="icon_comment">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="65" height="48"
+                                                             viewBox="0 0 65 48" fill="none">
+                                                            <path d="M65 0L51.5207 28.6211L50.1728 19.528C52.8687 19.528 55.3149 20.1739 57.5115 21.4658C59.7081 22.7578 61.4555 24.4969 62.7535 26.6832C64.0515 28.7702 64.7005 31.1056 64.7005 33.6894C64.7005 36.3727 64.0515 38.8075 62.7535 40.9938C61.4555 43.0807 59.7081 44.7702 57.5115 46.0621C55.3149 47.354 52.8687 48 50.1728 48C47.477 48 45.0307 47.354 42.8341 46.0621C40.6375 44.7702 38.8402 43.0311 37.4424 40.8447C36.1444 38.559 35.4954 36.0745 35.4954 33.3913C35.4954 30.7081 36.0945 27.9255 37.2926 25.0435C38.4908 22.0621 40.5876 18.3354 43.5829 13.8634L52.4193 0H65ZM29.3548 0L16.0253 28.6211L14.5276 19.528C17.3233 19.528 19.7696 20.1739 21.8664 21.4658C24.063 22.7578 25.8103 24.4969 27.1083 26.6832C28.5061 28.7702 29.2051 31.1056 29.2051 33.6894C29.2051 36.3727 28.5061 38.8075 27.1083 40.9938C25.8103 43.0807 24.063 44.7702 21.8664 46.0621C19.7696 47.354 17.3233 48 14.5276 48C11.9316 48 9.48541 47.354 7.18894 46.0621C4.99232 44.7702 3.24501 43.0311 1.947 40.8447C0.649002 38.559 0 36.0745 0 33.3913C0 30.7081 0.599079 27.9255 1.79724 25.0435C2.99539 22.0621 5.09217 18.3354 8.08756 13.8634L16.924 0H29.3548Z"
+                                                                  fill="#161616" />
+                                                        </svg>
+                                                    </span>
+                                                    <p style="max-width: 784px;"
+                                                       class="pt-lg-5 fs-5 desc_teams pt-2 pt-lg-4 text-dark mx-auto">
+                                                        ئLorem ipsum dolor sit amet, consectetur adipisci elit, sed
+                                                        eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut
+                                                        enim ad minim veniam, quis nostrum exercitationem ullam corporis
+                                                        suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.
+                                                        Quis aute iure reprehenderit in voluptate velit esse cillum
+                                                        dolore eu fugiat nulla pariatur.
+                                                    </p>
+                                                    <h4 class="h5 text-dark o_default_snippet_text pt-3 text-uppercase border-0">
+                                                        sameh
+                                                    </h4>
+                                                    <p class="pt-1 text-dark fw-lighter text-uppercase ">
+                                                        odoo developer
+                                                    </p>
+                                                    <div style="width: 153px !important;"
+                                                         class="d-flex position-absolute mt-3 buttons_next_prev w-100 h-100 align-items-center justify-content-center ">
+                                                        <a
+                                                                class="carousel-control-prev d-block o_not_editable o_we_no_overlay"
+                                                                role="img"
+                                                                aria-label="Previous" title="Previous"
+                                                                href="#myCarousel1759657544578"
+                                                                data-bs-slide="prev">
+                                                            <span class="icon_prev pt-1 d-inline-block">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="50"
+                                                                     height="50" viewBox="0 0 50 50" fill="none">
+                                                                    <g clip-path="url(#clip0_369_6899)">
+                                                                        <path d="M37.0325 23.0084L36.0308 24.0101L35.0291 23.0084L34.0273 24.0101L33.0256 23.0084L32.0239 24.0101L31.0221 23.0084L30.0204 24.0101L29.0187 23.0084L28.0169 24.0101L27.0152 23.0084L26.0135 24.0101L25.0117 23.0084L24.01 24.0101L23.0082 23.0084L22.0065 24.0101L21.0048 23.0084L20.003 24.0101L19.0013 23.0084L17.9996 24.0101L16.9978 23.0084L23.0083 16.998L21.0048 14.9945L10.9874 25.0118L21.0048 35.0292L23.0082 33.0257L16.9978 27.0153L17.9996 26.0136L19.0013 27.0153L20.003 26.0136L21.0048 27.0153L22.0065 26.0136L23.0082 27.0153L24.01 26.0136L25.0117 27.0153L26.0135 26.0136L27.0152 27.0153L28.0169 26.0136L29.0187 27.0153L30.0204 26.0136L31.0221 27.0153L32.0239 26.0136L33.0256 27.0153L34.0273 26.0136L35.0291 27.0153L36.0308 26.0136L37.0325 27.0153L39.036 25.0118L37.0325 23.0084Z"
+                                                                              fill="#161616" />
+                                                                    </g>
+                                                                    <defs>
+                                                                        <clipPath id="clip0_369_6899">
+                                                                            <rect width="34" height="34" fill="white"
+                                                                                  transform="translate(25.0117 49.0537) rotate(-135)" />
+                                                                        </clipPath>
+                                                                    </defs>
+                                                                </svg>
+                                                            </span>
+                                                            <span class="visually-hidden o_default_snippet_text">
+                                                                Previous
+                                                            </span>
+                                                        </a>
+                                                        <a
+                                                                class="carousel-control-next d-block  o_not_editable o_we_no_overlay"
+                                                                role="img"
+                                                                aria-label="Next" title="Next"
+                                                                href="#myCarousel1759657544578"
+                                                                data-bs-slide="next">
+                                                            <span class="icon_next pt-1 d-inline-block">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="49"
+                                                                     height="50" viewBox="0 0 49 50" fill="none">
+                                                                    <g clip-path="url(#clip0_369_6904)">
+                                                                        <path d="M12.0163 27.017L13.018 26.0153L14.0198 27.017L15.0215 26.0153L16.0232 27.017L17.025 26.0153L18.0267 27.017L19.0284 26.0153L20.0302 27.017L21.0319 26.0153L22.0336 27.017L23.0354 26.0153L24.0371 27.017L25.0388 26.0153L26.0406 27.017L27.0423 26.0153L28.044 27.017L29.0458 26.0153L30.0475 27.017L31.0493 26.0153L32.051 27.017L26.0406 33.0274L28.044 35.0309L38.0614 25.0135L28.044 14.9962L26.0406 16.9997L32.051 23.0101L31.0493 24.0118L30.0475 23.0101L29.0458 24.0118L28.044 23.0101L27.0423 24.0118L26.0406 23.0101L25.0388 24.0118L24.0371 23.0101L23.0354 24.0118L22.0336 23.0101L21.0319 24.0118L20.0302 23.0101L19.0284 24.0118L18.0267 23.0101L17.025 24.0118L16.0232 23.0101L15.0215 24.0118L14.0198 23.0101L13.018 24.0118L12.0163 23.0101L10.0128 25.0135L12.0163 27.017Z"
+                                                                              fill="#161616" />
+                                                                    </g>
+                                                                    <defs>
+                                                                        <clipPath id="clip0_369_6904">
+                                                                            <rect width="34" height="34" fill="white"
+                                                                                  transform="translate(24.0371 0.97168) rotate(45)" />
+                                                                        </clipPath>
+                                                                    </defs>
+                                                                </svg>
+                                                            </span>
+                                                            <span class="visually-hidden o_default_snippet_text">Next
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </section>
+                    <t t-call="theme_pearl_pixels.pearlpixels_asked_questions_snippets" />
+                    <t t-set="blogs" t-value="request.env['blog.post'].search([])" />
+                    <section id="portfolio" t-if="blogs"
+                             class="overflow-hidden pt-5  our_blogs bg-primary owl-slider js_carousel_snippet our_home_slider">
+                        <div t-if="blogs" class="container pt-lg-4 my-5 position-relative">
+                            <div class="row pt-lg-5 mt-lg-4">
+                                <div class="d-flex align-items-center pb-lg-5 justify-content-between">
+                                    <h2 class="fs-2 title_portfolio text-dark text-uppercase  ">Pixels Blog</h2>
+                                    <div class="custom-nav gap-lg-4 gap-3 d-flex align-items-center">
+                                        <a style="border: 1px solid black;"
+                                           class="prev-btn js-team-arrow-left p-1 rounded-circle  ">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                                                 viewBox="0 0 50 50" fill="none">
+                                                <g clip-path="url(#clip0_435_1468)">
+                                                    <path d="M37.0208 22.9967L36.0191 23.9984L35.0173 22.9967L34.0156 23.9984L33.0139 22.9967L32.0121 23.9984L31.0104 22.9967L30.0087 23.9984L29.0069 22.9967L28.0052 23.9984L27.0035 22.9967L26.0017 23.9984L25 22.9967L23.9983 23.9984L22.9965 22.9967L21.9948 23.9984L20.9931 22.9967L19.9913 23.9984L18.9896 22.9967L17.9879 23.9984L16.9861 22.9967L22.9965 16.9863L20.9931 14.9828L10.9757 25.0001L20.9931 35.0175L22.9965 33.014L16.9861 27.0036L17.9879 26.0019L18.9896 27.0036L19.9913 26.0019L20.9931 27.0036L21.9948 26.0019L22.9965 27.0036L23.9983 26.0019L25 27.0036L26.0017 26.0019L27.0035 27.0036L28.0052 26.0019L29.0069 27.0036L30.0087 26.0019L31.0104 27.0036L32.0121 26.0019L33.0139 27.0036L34.0156 26.0019L35.0173 27.0036L36.0191 26.0019L37.0208 27.0036L39.0243 25.0001L37.0208 22.9967Z"
+                                                          fill="currentColor" />
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_435_1468">
+                                                        <rect width="34" height="34" fill="white"
+                                                              transform="translate(25 49.042) rotate(-135)" />
+                                                    </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </a>
+                                        <a style="border: 1px solid black;"
+                                           class="next-btn js-team-arrow-right p-1  rounded-circle   ">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                                                 viewBox="0 0 50 50" fill="none">
+                                                <g clip-path="url(#clip0_435_1473)">
+                                                    <path d="M13.0046 27.0043L14.0063 26.0026L15.008 27.0043L16.0098 26.0026L17.0115 27.0043L18.0132 26.0026L19.015 27.0043L20.0167 26.0026L21.0185 27.0043L22.0202 26.0026L23.0219 27.0043L24.0237 26.0026L25.0254 27.0043L26.0271 26.0026L27.0289 27.0043L28.0306 26.0026L29.0323 27.0043L30.0341 26.0026L31.0358 27.0043L32.0375 26.0026L33.0393 27.0043L27.0289 33.0147L29.0323 35.0182L39.0497 25.0008L29.0323 14.9835L27.0289 16.987L33.0393 22.9974L32.0375 23.9991L31.0358 22.9974L30.0341 23.9991L29.0323 22.9974L28.0306 23.9991L27.0289 22.9974L26.0271 23.9991L25.0254 22.9974L24.0237 23.9991L23.0219 22.9974L22.0202 23.9991L21.0185 22.9974L20.0167 23.9991L19.015 22.9974L18.0132 23.9991L17.0115 22.9974L16.0098 23.9991L15.008 22.9974L14.0063 23.9991L13.0046 22.9974L11.0011 25.0008L13.0046 27.0043Z"
+                                                          fill="currentColor" />
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_435_1473">
+                                                        <rect width="34" height="34" fill="white"
+                                                              transform="translate(25.0254 0.958984) rotate(45)" />
+                                                    </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div t-if="blogs" class="js-team-carousel-row py-5">
+                                    <t t-set="blogs" t-value="request.env['blog.post'].search([])" />
+                                    <t t-foreach="blogs" t-as="blog">
+
+                                        <a t-attf-href="/blog/#{slug(blog.blog_id)}/#{slug(blog)}"
+                                           class="item  js-team-carousel-card   item_blogs overflow-hodden z-index-1">
+
+                                            <div
+                                                    t-attf-class="box  {{'opacity-75' if  not blog.website_published else 'opacity-100'}} position-relative position-relative">
+                                                <p t-if="not blog.website_published" style="left: 59px;top: 20px;"
+                                                   class="position-absolute z-index-1  p-2   translate-middle badge rounded-pill bg-danger">
+                                                    UnPublished
+                                                    <span class="visually-hidden">unread messages</span>
+                                                </p>
+                                                <t t-call="website.record_cover">
+                                                    <t t-set="_record" t-value="blog" />
+                                                    <t t-set="additionnal_classes"
+                                                       t-value="'o_list_cover custom_image o_not_editable ' + (not opt_blog_cards_design and ' rounded overflow-hidden shadow mb-3' or '')" />
+                                                </t>
+                                                <div style="left:30px;bottom: 31px !important;"
+                                                     class="position-absolute title_blogs bottom-0 z-index-1">
+                                                    <h3 t-if="blog.name" style="display: -webkit-box; -webkit-line-clamp: 1;  -webkit-box-orient: vertical;overflow: hidden;
+                                                        text-overflow: ellipsis;
+                                                        " class="h2 text-uppercase mb-lg-5"
+                                                        t-out="blog.name" />
+                                                </div>
+                                                <p t-if="blog.tag_ids" class=" position-absolute  badge_blogs  z-index-1  "
+                                                   style="top: 51px; left: 30px; border: 1px solid white; border-radius: 98px;
+                                                    padding: 10px 30px ;
+                                                    font-size: 16px;" t-out="blog.tag_ids[0].name" />
+
+                                            </div>
+                                            <div />
+                                        </a>
+                                    </t>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <t t-call="theme_pearl_pixels.form_contact_us_snippets" />
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>
+
+

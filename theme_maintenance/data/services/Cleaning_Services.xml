@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="theme_service_view_cleaning" name="Cleaning Template">
+            <section class="pt72 pb72">
+                <div class="container pt-lg-4">
+                    <div class="row justify-content-evenly gap-4">
+                        <div class="col-lg-5 d-flex flex-column gap-2 gap-lg-4">
+                            <h4 class="text-primary">Why us</h4>
+                            <h2>Why choose Taqat for indoor and Outdoor Cleaning Services?</h2>
+                            <h4>At "Taqat", we offer comprehensive cleaning solutions for both indoor and outdoor
+                                spaces, based on high-quality and safety standards to ensure a healthy, comfortable
+                                environment that reflects the best image of your facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row justify-content-center gap-3">
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column px-2 gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill" />
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Professional Teams</h3>
+                                        <h4>Our staff is fully equipped and trained in the latest cleaning and
+                                            sanitization methods, following the highest professional standards.s
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill" />
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Advanced Equipment</h3>
+                                        <h4>We use modern, safe, and effective cleaning tools that deliver outstanding
+                                            results in less time and with greater efficiency.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill" />
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Flexible Plans</h3>
+                                        <h4>We offer customized and scheduled cleaning services tailored to each
+                                            client's needs, without disrupting daily operations.
+                                        </h4>
+                                    </div>
+                                </div>
+                                <div class="col-5 border border-2 rounded-3 p-3 d-flex flex-column gap-3 align-items-center">
+                                    <div class="bg-primary rounded-3 px-2 py-1 text-white w-fit">
+                                        <i class="bi bi-check-circle-fill" />
+                                    </div>
+                                    <div class="text-center">
+                                        <h3 class="text-ellipsis line-clamp-2">Attention to Detail</h3>
+                                        <h4>No corner is overlooked; no detail is ignored — every space reflects our
+                                            commitment to thorough cleanliness.
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pt72 pb72">
+                <div class="container pb-lg-4">
+                    <div class="d-flex flex-column align-items-center mb-5">
+                        <h2 class="mb-2 mb-lg-4">What is the Client’s Benefit from This Service?</h2>
+                        <h4 class="text-start text-lg-center" style="max-width:870px;">Taqat for Facility Management
+                            provides indoor and outdoor cleaning services that enhance the efficiency of your work or
+                            living environment, strengthen your clients’ first impressions, and ensure user comfort and
+                            long-term facility sustainability.
+                        </h4>
+                    </div>
+                    <div class="row flex-lg-row flex-column align-items-center justify-content-center gap-lg-0 gap-3">
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Improved Work or Living Environment</h3>
+                                <h4 class="line-clamp-5">A clean space boosts user comfort, reduces stress, and
+                                    increases productivity.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">Reduced Risk of Contamination and Illness</h3>
+                                <h4 class="line-clamp-5">With advanced sanitization tools and effective cleaning
+                                    materials, we help minimize the
+                                    spread of germs and protect public health.
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-column p-4 bg-light rounded-4 w-service-card text-center">
+                                <h3 class="line-clamp-2">A Professional Image for Your Facility</h3>
+                                <h4 class="line-clamp-5">Daily and deep cleaning reflect a positive and professional
+                                    image of your premises to
+                                    visitors and clients alike.
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="pb72 pt72 dark-bg text-white">
+                <div class="container py-lg-4">
+                    <div class="row justify-content-center gap-5 align-items-center">
+                        <div class="col-lg-4">
+                            <h4 class="text-primary">Who Do We Develop Our Services For?</h4>
+                            <h2 class="mb-4 w-service-card">Our clients… Our Partners in Efficiency</h2>
+                            <h4>At Taqat for Facility Management, we cater to the indoor and outdoor cleaning needs of a
+                                wide range of sectors, with highly skilled teams and reliable services tailored to the
+                                unique nature of each facility.
+                            </h4>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Residential Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Corporate Offices</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hospitals</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Hotels</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Commercial Complexes</h2>
+                                </div>
+                                <div class="col-md-4 col-lg-6 pb-3">
+                                    <h2>Industrial Facilities</h2>
+                                </div>
+                                <div class="col-12 pb-3">
+                                    <h2>Educational Institutions</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-light">
+                <div class="pb72 pt72 bottom_bg">
+                    <div class="container py-lg-4">
+                        <div class="d-flex flex-column gap-2 gap-lg-4">
+                            <div>
+                                <h4 class="text-primary">How to Request This Service?</h4>
+                                <h2>Execution Steps: From Request to Completion</h2>
+                            </div>
+                            <h4>We take pride in serving our clients and meeting their needs. That’s why we make your
+                                service journey well-structured and straightforward — from your initial request to
+                                thorough follow-up, ensuring your complete satisfaction and high-quality service.
+                            </h4>
+                        </div>
+                        <div class="container pt-4 pt-lg-5">
+                            <div class="position-relative d-none d-md-block pt-4">
+                                <div class="position-absolute top-0 start-0 end-0 border-top border-4 border-dark" />
+                                <div class="row row-cols-5 g-4">
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2" />
+                                        <h5 class="fw-semibold mb-1">Request</h5>
+                                        <p class="text-muted small mb-0">Start your journey by filling out the service
+                                            request form or contacting us directly, so we can fully understand your
+                                            needs.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2" />
+                                        <h5 class="fw-semibold mb-1">Inspection</h5>
+                                        <p class="text-muted small mb-0">Our technical team visits the site to assess
+                                            its condition and determine the exact type of cleaning service required.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2" />
+                                        <h5 class="fw-semibold mb-1">Proposal</h5>
+                                        <p class="text-muted small mb-0">We provide you with a clear, detailed, and
+                                            customized proposal that includes costs, timelines, and recommended steps.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2" />
+                                        <h5 class="fw-semibold mb-1">Implementation</h5>
+                                        <p class="text-muted small mb-0">The approved service is carried out by our
+                                            trained staff with scheduled cleaning and quality checks.
+                                        </p>
+                                    </div>
+                                    <div class="col position-relative pt-4">
+                                        <span class="position-absolute dot-position translate-middle rounded-circle bg-primary border border-4 border-dark p-2" />
+                                        <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                        <p class="text-muted small mb-0">We guarantee consistent cleanliness through
+                                            regular inspections and rapid response to feedback.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-md-none">
+                                <div class="position-relative ps-4">
+                                    <div class="position-absolute top-0 bottom-0 start-0 ms-3 border-start border-4 border-dark z-0" />
+                                    <ol class="list-unstyled m-0">
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1" />
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Request</h5>
+                                                    <p class="text-muted small mb-0">Start your journey by filling out
+                                                        the service request form or contacting us directly, so we can
+                                                        fully understand your needs.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1" />
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Inspection</h5>
+                                                    <p class="text-muted small mb-0">Our technical team visits the site
+                                                        to assess its condition and determine the exact type of cleaning
+                                                        service required.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1" />
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Proposal</h5>
+                                                    <p class="text-muted small mb-0">We provide you with a clear,
+                                                        detailed, and customized proposal that includes costs,
+                                                        timelines, and recommended steps.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-4">
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1" />
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Implementation</h5>
+                                                    <p class="text-muted small mb-0">The approved service is carried out
+                                                        by our trained staff with scheduled cleaning and quality checks.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="row gx-3">
+                                                <div class="col-auto d-flex flex-column align-items-center">
+                                                    <span class="position-relative dot-vertical rounded-circle bg-primary border border-4 border-dark p-2 position-relative z-1" />
+                                                </div>
+                                                <div class="col">
+                                                    <h5 class="fw-semibold mb-1">Follow-Up</h5>
+                                                    <p class="text-muted small mb-0">We guarantee consistent cleanliness
+                                                        through regular inspections and rapid response to feedback.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+        <record id="theme_service_cleaning" model="theme.website.service">
+            <field name="name">Comprehensive and systematic cleaning solutions.</field>
+            <field name="sequence">110</field>
+            <field name="view_id" ref="theme_service_view_cleaning" />
+            <field name="description">
+                <![CDATA[At Taqat for Facilities Management, we offer customized cleaning services for both indoor and outdoor spaces, encompassing deep cleaning, sanitization, and polishing — all utilizing eco-friendly materials and employing professional teams. Whether you manage an office, a facility, or a residential complex, we guarantee a clean and safe environment that enhances your comfort and leaves a lasting impression on your clients.]]></field>
+            <field name="icon">
+                <![CDATA[<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M12 6V5L10.125 6.875C10.1083 6.89167 9.975 6.93333 9.725 7C9.55833 7 9.42933 6.929 9.338 6.787C9.24667 6.645 9.24233 6.49933 9.325 6.35L10 5V4C9.71667 4 9.47933 3.904 9.288 3.712C9.09667 3.52 9.00067 3.28267 9 3C8.99933 2.71733 9.09533 2.48 9.288 2.288C9.48067 2.096 9.718 2 10 2H15C15.2833 2 15.521 2.096 15.713 2.288C15.905 2.48 16.0007 2.71733 16 3V3.775C16 3.85833 15.9917 3.92933 15.975 3.988C15.9583 4.04667 15.9333 4.11733 15.9 4.2L15 6H12ZM10 22C9.45 22 8.97933 21.8043 8.588 21.413C8.19667 21.0217 8.00067 20.5507 8 20V15.075C8 14.9083 8.01667 14.746 8.05 14.588C8.08333 14.43 8.14167 14.2757 8.225 14.125L11.425 8.075C11.6083 7.74167 11.8543 7.479 12.163 7.287C12.4717 7.095 12.8173 6.99933 13.2 7H15C15.2833 7 15.521 7.096 15.713 7.288C15.905 7.48 16.0007 7.71733 16 8V20C16 20.55 15.8043 21.021 15.413 21.413C15.0217 21.805 14.5507 22.0007 14 22H10Z" fill="white"/>
+</svg>]]></field>
+            <field name="tec_name"><![CDATA[Interior and exterior cleaning]]></field>
+            <field name="image_1920" type="base64" file="theme_maintenance/static/src/imgs/y_home/soft1.webp" />
+            <field name="cover_properties">{"background-image":
+                "url('/theme_maintenance/static/src/imgs/y_services/soft1.webp')"}
+            </field>
+            <field name="is_published">True</field>
+            <field name="type_id" ref="website_service.service_type_support" />
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="0">
+        <!-- Odoo Homepage Hero Carousel -->
+        <template name="Afriqat Home Page" id="afriqat_home_page" inherit_id="website.homepage" active="True">
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <t t-set="is_margin" t-value="True" />
+                <t t-set="is_home_page" t-value="True" />
+                <div id="wrap" class="oe_structure oe_empty">
+                    <!-- Inserted Carousel -->
+                    <section class="s_carousel_wrapper p-0" data-vxml="001" data-vcss="001" data-snippet="s_carousel"
+                             data-name="Carousel">
+                        <div class="s_carousel carousel slide o_colored_level s_carousel_arrows_hidden pointer-event"
+                             data-bs-ride="true" data-bs-interval="10000" id="myCarousel1764580778428">
+                            <div class="carousel-inner">
+                                <!-- slide1-->
+                                <div class="carousel-item about-hero-section oe_img_bg o_bg_img_center o_cc img-style o_colored_level o_bg_img_origin_border_box active"
+                                     style="background-image: url(/theme_afriqat/static/src/sources/img/sn1.webp );"
+                                     data-name="Slide" data-mimetype="image/webp"
+                                     data-quality="100"
+                                     data-original-id="94"
+                                     data-original-src="/website/static/src/img/snippets_demo/s_carousel_1.webp"
+                                     data-mimetype-before-conversion="image/webp"
+                                     data-attachment-id="94">
+                                    <div class="o_we_bg_filter bg-black-25" />
+                                    <div class="oe_unremovable pb184 h-100 container">
+                                        <div class="row h-100 " data-row-count="5">
+                                            <div class="carousel-content  d-flex flex-column h-100 o_colored_level text-white o_grid_item g-col-lg-6 g-height-5 "
+                                                 style="grid-area: 1 / 1 / 6 / 7; z-index: 1;">
+                                                <div class="text-secondary btn-carousel gap-2 d-flex mb-2 ">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16"
+                                                         viewBox="0 0 22 16" fill="none">
+                                                        <path d="M21.0115 3.05257L18.2615 0.30257C18.0678 0.108838 17.805 0 17.531 0C17.2571 0 16.9943 0.108838 16.8006 0.30257C16.6068 0.496302 16.498 0.75906 16.498 1.03304C16.498 1.30702 16.6068 1.56977 16.8006 1.76351L17.7897 2.75093H17.5319C13.0632 2.75093 11.9632 5.39007 11.0797 7.51015C10.3217 9.32944 9.75198 10.6941 7.40588 10.9554C7.14603 10.0808 6.57873 9.3297 5.80859 8.84053C5.03846 8.35137 4.11743 8.15715 3.21535 8.29369C2.31328 8.43023 1.49099 8.88833 0.900116 9.5835C0.309247 10.2787 -0.0103522 11.164 0.000255836 12.0763C0.0108639 12.9886 0.350963 13.8663 0.957837 14.5475C1.56471 15.2288 2.39743 15.6676 3.30244 15.7832C4.20745 15.8987 5.12371 15.6831 5.88226 15.1762C6.64081 14.6692 7.1905 13.9051 7.42995 13.0248C11.1545 12.6922 12.1625 10.2748 12.9841 8.30421C13.828 6.27437 14.4382 4.81343 17.5319 4.81343H17.7897L16.7997 5.80257C16.606 5.9963 16.4971 6.25906 16.4971 6.53304C16.4971 6.80702 16.606 7.06977 16.7997 7.26351C16.9934 7.45724 17.2562 7.56608 17.5302 7.56608C17.8042 7.56608 18.0669 7.45724 18.2607 7.26351L21.0107 4.51351C21.1068 4.41776 21.1832 4.30396 21.2353 4.17864C21.2874 4.05332 21.3143 3.91894 21.3144 3.78322C21.3145 3.64749 21.2878 3.51308 21.2358 3.3877C21.1838 3.26232 21.1076 3.14843 21.0115 3.05257ZM3.7819 13.7509C3.44196 13.7509 3.10966 13.6501 2.82701 13.4613C2.54437 13.2724 2.32407 13.004 2.19398 12.6899C2.06389 12.3759 2.02986 12.0303 2.09618 11.6969C2.16249 11.3635 2.32619 11.0572 2.56656 10.8168C2.80693 10.5765 3.11318 10.4128 3.44659 10.3465C3.77999 10.2801 4.12558 10.3142 4.43964 10.4443C4.7537 10.5743 5.02213 10.7946 5.21099 11.0773C5.39985 11.3599 5.50065 11.6922 5.50065 12.0322C5.50065 12.488 5.31957 12.9252 4.99724 13.2475C4.67491 13.5698 4.23774 13.7509 3.7819 13.7509Z"
+                                                              fill="#F5CA3E" />
+                                                    </svg>
+                                                    <p>Empowerment through strategic investment</p>
+                                                </div>
+                                                <h1 class="text-uppercase rtl-heading" style="max-width: 480px;">
+                                                    Strategic Investment Opportunities
+                                                </h1>
+                                                <p class="lead " style="max-width: 640px;">Afriqat aims to contribute to
+                                                    the sustainable development of
+                                                    Africa by connecting investors with private business partners and
+                                                    local communities,
+                                                    thus growing the continent's opportunities for strategic investment.
+                                                </p>
+                                                <div class="d-flex gap-3 mt-auto mt-md-5 btn-more align-items-stretch">
+                                                    <a href="/service/strategic-investment-opportunities"
+                                                       class="btn btn-secondary fw-semibold d-flex align-items-center justify-content-center h-100">
+                                                        <svg class="mx-1" xmlns="http://www.w3.org/2000/svg" width="16"
+                                                             height="14" viewBox="0 0 16 14" fill="none">
+                                                            <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                                  stroke="#2C5D4A" stroke-width="1.5"
+                                                                  stroke-linecap="round"
+                                                                  stroke-linejoin="round" />
+                                                        </svg>
+                                                        Learn More
+                                                    </a>
+                                                    <a href="/contactus"
+                                                       class="btn btn-outline-secondary fw-semibold d-flex align-items-center justify-content-center h-100"
+                                                       style="border: 2px solid #F4C430; color:#F4C430;">
+                                                        Contact Us
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--                                slide2-->
+                                <div class="carousel-item about-hero-section oe_img_bg o_bg_img_center img-style o_cc  o_bg_img_origin_border_box o_colored_level"
+                                     style="background-image: url(/theme_afriqat/static/src/sources/img/c2.webp);"
+                                     data-name="Slide" data-mimetype="image/webp">
+                                    <div class="o_we_bg_filter bg-black-25" />
+                                    <div class="oe_unremovable pb184 padding-sizing h-100 container">
+                                        <div class="row h-100 " data-row-count="5">
+                                            <div class="carousel-content h-100 d-flex flex-column o_colored_level text-white o_grid_item g-col-lg-6 g-height-5"
+                                                 style="grid-area: 1 / 1 / 6 / 7; z-index: 1;">
+                                                <div class="text-secondary btn-carousel gap-2 d-flex mb-2 ">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16"
+                                                         viewBox="0 0 22 16" fill="none">
+                                                        <path d="M21.0115 3.05257L18.2615 0.30257C18.0678 0.108838 17.805 0 17.531 0C17.2571 0 16.9943 0.108838 16.8006 0.30257C16.6068 0.496302 16.498 0.75906 16.498 1.03304C16.498 1.30702 16.6068 1.56977 16.8006 1.76351L17.7897 2.75093H17.5319C13.0632 2.75093 11.9632 5.39007 11.0797 7.51015C10.3217 9.32944 9.75198 10.6941 7.40588 10.9554C7.14603 10.0808 6.57873 9.3297 5.80859 8.84053C5.03846 8.35137 4.11743 8.15715 3.21535 8.29369C2.31328 8.43023 1.49099 8.88833 0.900116 9.5835C0.309247 10.2787 -0.0103522 11.164 0.000255836 12.0763C0.0108639 12.9886 0.350963 13.8663 0.957837 14.5475C1.56471 15.2288 2.39743 15.6676 3.30244 15.7832C4.20745 15.8987 5.12371 15.6831 5.88226 15.1762C6.64081 14.6692 7.1905 13.9051 7.42995 13.0248C11.1545 12.6922 12.1625 10.2748 12.9841 8.30421C13.828 6.27437 14.4382 4.81343 17.5319 4.81343H17.7897L16.7997 5.80257C16.606 5.9963 16.4971 6.25906 16.4971 6.53304C16.4971 6.80702 16.606 7.06977 16.7997 7.26351C16.9934 7.45724 17.2562 7.56608 17.5302 7.56608C17.8042 7.56608 18.0669 7.45724 18.2607 7.26351L21.0107 4.51351C21.1068 4.41776 21.1832 4.30396 21.2353 4.17864C21.2874 4.05332 21.3143 3.91894 21.3144 3.78322C21.3145 3.64749 21.2878 3.51308 21.2358 3.3877C21.1838 3.26232 21.1076 3.14843 21.0115 3.05257ZM3.7819 13.7509C3.44196 13.7509 3.10966 13.6501 2.82701 13.4613C2.54437 13.2724 2.32407 13.004 2.19398 12.6899C2.06389 12.3759 2.02986 12.0303 2.09618 11.6969C2.16249 11.3635 2.32619 11.0572 2.56656 10.8168C2.80693 10.5765 3.11318 10.4128 3.44659 10.3465C3.77999 10.2801 4.12558 10.3142 4.43964 10.4443C4.7537 10.5743 5.02213 10.7946 5.21099 11.0773C5.39985 11.3599 5.50065 11.6922 5.50065 12.0322C5.50065 12.488 5.31957 12.9252 4.99724 13.2475C4.67491 13.5698 4.23774 13.7509 3.7819 13.7509Z"
+                                                              fill="#F5CA3E" />
+                                                    </svg>
+                                                    <p>Leading Africa's economic growth through innovative trading</p>
+                                                </div>
+                                                <h1 class="text-uppercase" style="max-width: 350px;">Expert Trading
+                                                    Services
+                                                </h1>
+                                                <p class="lead mb-3" style="max-width: 575px;">At AfriQat we contribute
+                                                    to Africa's trade through a
+                                                    sophisticated and robust network of partners that link the continent
+                                                    to
+                                                    global economy.
+                                                </p>
+                                                <div class="d-flex gap-3 mt-5 btn-more align-items-stretch">
+                                                    <a href="service/expert-trading-services"
+                                                       class="btn btn-secondary fw-semibold d-flex align-items-center justify-content-center h-100">
+                                                        <svg class="mx-1" xmlns="http://www.w3.org/2000/svg" width="16"
+                                                             height="14" viewBox="0 0 16 14" fill="none">
+                                                            <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                                  stroke="#2C5D4A" stroke-width="1.5"
+                                                                  stroke-linecap="round"
+                                                                  stroke-linejoin="round" />
+                                                        </svg>
+                                                        Learn More
+                                                    </a>
+                                                    <a href="/contactus"
+                                                       class="btn btn-outline-secondary fw-semibold d-flex align-items-center justify-content-center h-100"
+                                                       style="border: 2px solid #F4C430; color:#F4C430;">
+                                                        Contact Us
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--slide3-->
+                                <div class="carousel-item about-hero-section oe_img_bg o_bg_img_center img-style o_cc  o_colored_level o_bg_img_origin_border_box"
+                                     style="background-image: url(/theme_afriqat/static/src/sources/img/c3.webp);"
+                                     data-name="Slide" data-mimetype="image/webp">
+                                    <div class="oe_unremovable pb184  h-100 container">
+                                        <div class="row h-100 " data-row-count="5">
+                                            <div class="carousel-content h-100 d-flex flex-column o_colored_level text-white o_grid_item g-col-lg-6 g-height-5"
+                                                 style="grid-area: 1 / 1 / 6 / 7; z-index: 1;">
+                                                <div class="text-secondary btn-carousel gap-2 d-flex mb-2 ">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16"
+                                                         viewBox="0 0 22 16" fill="none">
+                                                        <path d="M21.0115 3.05257L18.2615 0.30257C18.0678 0.108838 17.805 0 17.531 0C17.2571 0 16.9943 0.108838 16.8006 0.30257C16.6068 0.496302 16.498 0.75906 16.498 1.03304C16.498 1.30702 16.6068 1.56977 16.8006 1.76351L17.7897 2.75093H17.5319C13.0632 2.75093 11.9632 5.39007 11.0797 7.51015C10.3217 9.32944 9.75198 10.6941 7.40588 10.9554C7.14603 10.0808 6.57873 9.3297 5.80859 8.84053C5.03846 8.35137 4.11743 8.15715 3.21535 8.29369C2.31328 8.43023 1.49099 8.88833 0.900116 9.5835C0.309247 10.2787 -0.0103522 11.164 0.000255836 12.0763C0.0108639 12.9886 0.350963 13.8663 0.957837 14.5475C1.56471 15.2288 2.39743 15.6676 3.30244 15.7832C4.20745 15.8987 5.12371 15.6831 5.88226 15.1762C6.64081 14.6692 7.1905 13.9051 7.42995 13.0248C11.1545 12.6922 12.1625 10.2748 12.9841 8.30421C13.828 6.27437 14.4382 4.81343 17.5319 4.81343H17.7897L16.7997 5.80257C16.606 5.9963 16.4971 6.25906 16.4971 6.53304C16.4971 6.80702 16.606 7.06977 16.7997 7.26351C16.9934 7.45724 17.2562 7.56608 17.5302 7.56608C17.8042 7.56608 18.0669 7.45724 18.2607 7.26351L21.0107 4.51351C21.1068 4.41776 21.1832 4.30396 21.2353 4.17864C21.2874 4.05332 21.3143 3.91894 21.3144 3.78322C21.3145 3.64749 21.2878 3.51308 21.2358 3.3877C21.1838 3.26232 21.1076 3.14843 21.0115 3.05257ZM3.7819 13.7509C3.44196 13.7509 3.10966 13.6501 2.82701 13.4613C2.54437 13.2724 2.32407 13.004 2.19398 12.6899C2.06389 12.3759 2.02986 12.0303 2.09618 11.6969C2.16249 11.3635 2.32619 11.0572 2.56656 10.8168C2.80693 10.5765 3.11318 10.4128 3.44659 10.3465C3.77999 10.2801 4.12558 10.3142 4.43964 10.4443C4.7537 10.5743 5.02213 10.7946 5.21099 11.0773C5.39985 11.3599 5.50065 11.6922 5.50065 12.0322C5.50065 12.488 5.31957 12.9252 4.99724 13.2475C4.67491 13.5698 4.23774 13.7509 3.7819 13.7509Z"
+                                                              fill="#F5CA3E" />
+                                                    </svg>
+                                                    <p>Building a resilient economy through effective procurement
+                                                        services
+                                                    </p>
+                                                </div>
+                                                <h1 class="text-uppercase rtl-heading" style="max-width: 480px;">Expert
+                                                    Procurement for Africa
+                                                </h1>
+                                                <p class="lead "
+                                                   style="max-width:640px;">At AfriQat, we drive growth in the African
+                                                    market through an efficient and sophisticated procurement network,
+                                                    ensuring the seamless sourcing of vital materials and services from
+                                                    and to the global economy
+                                                </p>
+                                                <div class="d-flex gap-3 btn-more mt-3 mt-md-5">
+                                                    <a href="/service/expert-procurement-for-africa"
+                                                       class="btn btn-secondary fw-semibold d-flex align-items-center justify-content-center">
+                                                        <svg class="mx-1" xmlns="http://www.w3.org/2000/svg" width="16"
+                                                             height="14" viewBox="0 0 16 14" fill="none">
+                                                            <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                                  stroke="#2C5D4A" stroke-width="1.5"
+                                                                  stroke-linecap="round"
+                                                                  stroke-linejoin="round" />
+                                                        </svg>
+                                                        Learn More
+                                                    </a>
+                                                    <a href="/contactus"
+                                                       class="btn btn-outline-secondary fw-semibold d-flex align-items-center justify-content-center"
+                                                       style="border: 2px solid #F4C430; color:#F4C430;">
+                                                        Contact Us
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--slide4 -->
+                                <div class="about-hero-section carousel-item oe_img_bg o_bg_img_center  o_cc img-style o_colored_level o_bg_img_origin_border_box"
+                                     style="background-image: url(/theme_afriqat/static/src/sources/img/c4.webp);"
+                                     data-name="Slide" data-mimetype="image/jpeg">
+                                    <div class="oe_unremovable pb184  h-100 container">
+                                        <div class="row " data-row-count="5">
+                                            <div class="carousel-content o_colored_level text-white o_grid_item g-col-lg-6 g-height-5"
+                                                 style="grid-area: 1 / 1 / 6 / 7; z-index: 1;">
+                                                <div class="text-secondary btn-carousel gap-2 d-flex mb-2">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16"
+                                                         viewBox="0 0 22 16" fill="none">
+                                                        <path d="M21.0115 3.05257L18.2615 0.30257C18.0678 0.108838 17.805 0 17.531 0C17.2571 0 16.9943 0.108838 16.8006 0.30257C16.6068 0.496302 16.498 0.75906 16.498 1.03304C16.498 1.30702 16.6068 1.56977 16.8006 1.76351L17.7897 2.75093H17.5319C13.0632 2.75093 11.9632 5.39007 11.0797 7.51015C10.3217 9.32944 9.75198 10.6941 7.40588 10.9554C7.14603 10.0808 6.57873 9.3297 5.80859 8.84053C5.03846 8.35137 4.11743 8.15715 3.21535 8.29369C2.31328 8.43023 1.49099 8.88833 0.900116 9.5835C0.309247 10.2787 -0.0103522 11.164 0.000255836 12.0763C0.0108639 12.9886 0.350963 13.8663 0.957837 14.5475C1.56471 15.2288 2.39743 15.6676 3.30244 15.7832C4.20745 15.8987 5.12371 15.6831 5.88226 15.1762C6.64081 14.6692 7.1905 13.9051 7.42995 13.0248C11.1545 12.6922 12.1625 10.2748 12.9841 8.30421C13.828 6.27437 14.4382 4.81343 17.5319 4.81343H17.7897L16.7997 5.80257C16.606 5.9963 16.4971 6.25906 16.4971 6.53304C16.4971 6.80702 16.606 7.06977 16.7997 7.26351C16.9934 7.45724 17.2562 7.56608 17.5302 7.56608C17.8042 7.56608 18.0669 7.45724 18.2607 7.26351L21.0107 4.51351C21.1068 4.41776 21.1832 4.30396 21.2353 4.17864C21.2874 4.05332 21.3143 3.91894 21.3144 3.78322C21.3145 3.64749 21.2878 3.51308 21.2358 3.3877C21.1838 3.26232 21.1076 3.14843 21.0115 3.05257ZM3.7819 13.7509C3.44196 13.7509 3.10966 13.6501 2.82701 13.4613C2.54437 13.2724 2.32407 13.004 2.19398 12.6899C2.06389 12.3759 2.02986 12.0303 2.09618 11.6969C2.16249 11.3635 2.32619 11.0572 2.56656 10.8168C2.80693 10.5765 3.11318 10.4128 3.44659 10.3465C3.77999 10.2801 4.12558 10.3142 4.43964 10.4443C4.7537 10.5743 5.02213 10.7946 5.21099 11.0773C5.39985 11.3599 5.50065 11.6922 5.50065 12.0322C5.50065 12.488 5.31957 12.9252 4.99724 13.2475C4.67491 13.5698 4.23774 13.7509 3.7819 13.7509Z"
+                                                              fill="#F5CA3E" />
+                                                    </svg>
+                                                    <p>Innovative solutions for tomorrow's Africa</p>
+                                                </div>
+                                                <h1 class="text-uppercase" style="max-width: 300px;">Supply Chain
+                                                    Solutions
+                                                </h1>
+                                                <p class="lead " style="max-width: 640px;">At AfriQat, we optimize
+                                                    Africa's commercial landscape by providing streamlined,
+                                                    tech-driven supply chain solutions that ensure rapid and reliable
+                                                    global connectivity.
+                                                </p>
+                                                <div class="d-flex gap-3 btn-more mt-5">
+                                                    <a href="/service/supply-chain-solutions"
+                                                       class="btn btn-secondary fw-semibold d-flex align-items-center justify-content-center">
+                                                        <svg class="mx-1" xmlns="http://www.w3.org/2000/svg" width="16"
+                                                             height="14" viewBox="0 0 16 14" fill="none">
+                                                            <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                                  stroke="#2C5D4A" stroke-width="1.5"
+                                                                  stroke-linecap="round"
+                                                                  stroke-linejoin="round" />
+                                                        </svg>
+                                                        Learn More
+                                                    </a>
+                                                    <a href="/contactus"
+                                                       class="btn btn-outline-secondary fw-semibold d-flex align-items-center justify-content-center"
+                                                       style="border: 2px solid #F4C430; color:#F4C430;">
+                                                        Contact Us
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev o_not_editable" aria-label="Previous" title="Previous"
+                                    data-bs-target="#myCarousel1764580778428" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true" />
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next o_not_editable" aria-label="Next" title="Next"
+                                    data-bs-target="#myCarousel1764580778428" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true" />
+                                <span class="visually-hidden">Next</span>
+                            </button>
+
+                            <div class="carousel-indicators d-lg-flex o_not_editable mx-0">
+                                <div class="">
+                                    <button type="button" class=" bg-secondary-light active"
+                                            aria-label="Carousel indicator" data-bs-target="#myCarousel1764580778428"
+                                            data-bs-slide-to="0"
+                                            aria-current="true" />
+                                    <p class=" d-none d-lg-block mt-3 text-white mx-3">Investment Opportunities</p>
+                                    <svg class="d-none d-lg-block mx-3" xmlns="http://www.w3.org/2000/svg" width="19"
+                                         height="16" viewBox="0 0 19 16" fill="none">
+                                        <path d="M17.144 3.92448L1.00022 13.2451M17.144 3.92448L14.2197 14.8378M17.144 3.92448L6.23067 1.00027"
+                                              stroke="#F5CA3E" stroke-width="2" stroke-linecap="round"
+                                              stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="">
+                                    <button class="bg-secondary-light" type="button" aria-label="Carousel indicator"
+                                            data-bs-target="#myCarousel1764580778428" data-bs-slide-to="1" />
+                                    <p class="d-none d-lg-block text-white mt-3 mx-3">Expert Trading Services</p>
+                                    <svg class="d-none d-lg-block mx-3" xmlns="http://www.w3.org/2000/svg" width="19"
+                                         height="16" viewBox="0 0 19 16" fill="none">
+                                        <path d="M17.144 3.92448L1.00022 13.2451M17.144 3.92448L14.2197 14.8378M17.144 3.92448L6.23067 1.00027"
+                                              stroke="#F5CA3E" stroke-width="2" stroke-linecap="round"
+                                              stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="">
+                                    <button class="bg-secondary-light" type="button " aria-label="Carousel indicator"
+                                            data-bs-target="#myCarousel1764580778428" data-bs-slide-to="2" />
+                                    <p class="d-none d-lg-block text-white mt-3 mx-3">Expert Procurement</p>
+                                    <svg class="d-none d-lg-block mx-3" xmlns="http://www.w3.org/2000/svg" width="19"
+                                         height="16" viewBox="0 0 19 16" fill="none">
+                                        <path d="M17.144 3.92448L1.00022 13.2451M17.144 3.92448L14.2197 14.8378M17.144 3.92448L6.23067 1.00027"
+                                              stroke="#F5CA3E" stroke-width="2" stroke-linecap="round"
+                                              stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="">
+                                    <button class="bg-secondary-light" data-bs-target="#myCarousel1764580778428"
+                                            aria-label="Carousel indicator" data-bs-slide-to="3" />
+                                    <p class="d-none d-lg-block text-white mt-3 mx-3">Supply Chain Solutions</p>
+                                    <svg class="d-none d-lg-block mx-3" xmlns="http://www.w3.org/2000/svg" width="19"
+                                         height="16" viewBox="0 0 19 16" fill="none">
+                                        <path d="M17.144 3.92448L1.00022 13.2451M17.144 3.92448L14.2197 14.8378M17.144 3.92448L6.23067 1.00027"
+                                              stroke="#F5CA3E" stroke-width="2" stroke-linecap="round"
+                                              stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+                    <!--   primary section-->
+                    <t t-set="service_ids" t-value="request.env['website.service'].search([
+    '|', ('website_id', '=', False), ('website_id', '=', request.website.id),
+    ('is_published', '=', True)
+], order='sequence, id')" />
+                    <section id="offer-section" class="what-we-offer-section py-5" t-if="service_ids">
+                        <div class="container">
+                            <!-- HEADER -->
+                            <div>
+                                <div class="row mb-4 ">
+                                    <div class="col-12 text-center text-md-start">
+                                        <!-- Title + Button row -->
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap mb-2">
+                                            <h3 class="fw-bold mb-0 w-100 w-md-auto">
+                                                What We Offer
+                                            </h3>
+
+                                            <a href="/services"
+                                               id="mobile-scroll-btn"
+                                               class="d-none d-md-block btn btn-outline-primary mt-2 mt-md-0">
+                                                View Services
+                                            </a>
+                                        </div>
+
+                                        <!-- Paragraph row -->
+                                        <p class="text-muted fw-light my-4" style="ma   x-width: 1152px;">
+                                          We provide a comprehensive portfolio of services focused on advancing SMEs performance, strengthening investment opportunities, and supporting initiatives that contribute to sustainable economic growth in Africa.
+                                        </p>
+
+                                    </div>
+
+                                    <!-- CARDS -->
+                                    <t t-foreach="service_ids" t-as="service_id">
+                                        <div class="col-lg-3 col-md-6 my-3">
+                                            <div class="offer-card p-4 rounded-4 h-100 d-flex flex-column">
+                                                <div class="offer-icon rounded-1 d-flex justify-content-center align-items-center">
+                                                    <t t-raw="service_id.icon" />
+                                                </div>
+                                                <h4 class="fw-bold mt-3" t-field="service_id.name" />
+                                                <p class="small text-muted" t-field="service_id.teaser" />
+                                                <a t-attf-href="/service/{{slug(service_id)}}"
+                                                   class="offer-link mt-auto">
+                                                    <svg class="mx-1 hover-link" xmlns="http://www.w3.org/2000/svg"
+                                                         width="16" height="14" viewBox="0 0 16 14" fill="none">
+                                                        <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                              stroke="#2C5D4A" stroke-width="1.5" stroke-linecap="round"
+                                                              stroke-linejoin="round" />
+                                                    </svg>
+                                                    Learn More
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </t>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <a href="/services"
+                                   id="mobile-scroll-btn"
+                                   class="d-md-none btn btn-outline-primary">
+                                    View Services
+                                </a>
+                            </div>
+
+                        </div>
+                    </section>
+                    <!--provider -->
+                    <section class="my-5  ">
+                        <div class="container">
+                            <div class="row mb-4 align-items-center">
+                                <!-- Image with stats -->
+                                <div class="col-lg-6 order-lg-last ">
+                                    <div class="position-relative provider-wrapper">
+                                        <div class="border-frame mx-auto border-secondary rounded-4 p-1 provider-frame">
+                                            <img src="/theme_afriqat/static/src/sources/img/provider.webp"
+                                                 class="w-100 rounded-4"
+                                                 alt="Who We Are" />
+
+                                            <!-- Left badge -->
+                                            <div class="info-badge bg-100 mt-5 px-3 info-badge--left p-1 rounded-2 d-flex align-items-center">
+                                                <svg class="me-2 p-1 badge-icon" xmlns="http://www.w3.org/2000/svg"
+                                                     width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                                    <path d="M20.9999 16C19.7149 16 18.4724 15.4262 17.4999 14.385C16.5543 13.3694 15.9768 12.015 15.8749 10.5725C15.7662 9.03375 16.2356 7.61875 17.1962 6.5875C18.1568 5.55625 19.4999 5 20.9999 5C22.4893 5 23.8362 5.56625 24.7937 6.595C25.7606 7.63375 26.2312 9.04625 26.1224 10.5719C26.0181 12.0162 25.4412 13.37 24.4974 14.3844C23.5274 15.4262 22.2856 16 20.9999 16ZM29.2393 27H12.7612C12.4963 27.0014 12.2345 26.942 11.9962 26.8264C11.7578 26.7108 11.5491 26.542 11.3862 26.3331C11.2134 26.1066 11.094 25.844 11.0371 25.5649C10.9802 25.2857 10.9871 24.9973 11.0574 24.7212C11.5837 22.6081 12.8874 20.8556 14.8274 19.6537C16.5493 18.5875 18.7412 18 20.9999 18C23.3031 18 25.4374 18.5625 27.1693 19.6281C29.1137 20.8237 30.4193 22.5862 30.9431 24.725C31.0125 25.0013 31.0187 25.2897 30.9611 25.5687C30.9036 25.8477 30.7837 26.11 30.6106 26.3362C30.4478 26.5442 30.2396 26.7121 30.0019 26.8272C29.7642 26.9422 29.5034 27.0014 29.2393 27ZM9.18743 16.25C6.98806 16.25 5.05431 14.205 4.87493 11.6919C4.78618 10.4044 5.18743 9.21375 5.99993 8.34062C6.80368 7.47625 7.93743 7 9.18743 7C10.4374 7 11.5624 7.47875 12.3706 8.34812C13.1893 9.22812 13.5893 10.4162 13.4956 11.6931C13.3162 14.2056 11.3831 16.25 9.18743 16.25ZM13.2912 18.2156C12.1918 17.6781 10.7649 17.4094 9.18806 17.4094C7.34681 17.4094 5.55868 17.8894 4.15243 18.7606C2.55805 19.75 1.48555 21.1906 1.05243 22.93C0.989045 23.1802 0.98305 23.4415 1.03489 23.6943C1.08674 23.9471 1.19507 24.1849 1.3518 24.39C1.50052 24.5809 1.69104 24.7352 1.90872 24.8409C2.1264 24.9467 2.36543 25.0011 2.60743 25H9.54493C9.66203 25 9.7754 24.9589 9.86529 24.8838C9.95518 24.8088 10.0159 24.7046 10.0368 24.5894C10.0437 24.55 10.0524 24.5106 10.0624 24.4719C10.5924 22.3431 11.8343 20.5444 13.6693 19.2331C13.7368 19.1845 13.7911 19.1198 13.8272 19.0448C13.8634 18.9699 13.8803 18.8871 13.8764 18.804C13.8725 18.7209 13.8479 18.6401 13.8049 18.5689C13.7618 18.4977 13.7017 18.4383 13.6299 18.3962C13.5318 18.3387 13.4193 18.2781 13.2912 18.2156Z"
+                                                          fill="#2C5D4A" />
+                                                </svg>
+                                                <div>
+                                                    <div class="small">Completed Projects</div>
+                                                    <h4 class="fw-bold mb-0">+400</h4>
+                                                </div>
+                                            </div>
+
+                                            <!-- Right badge -->
+                                            <div class="info-badge bg-100 mb-5 px-3 p-1 rounded-2 info-badge--right d-flex align-items-center">
+                                                <svg class="me-2 p-1 badge-icon" xmlns="http://www.w3.org/2000/svg"
+                                                     width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                                    <path d="M20.9999 16C19.7149 16 18.4724 15.4262 17.4999 14.385C16.5543 13.3694 15.9768 12.015 15.8749 10.5725C15.7662 9.03375 16.2356 7.61875 17.1962 6.5875C18.1568 5.55625 19.4999 5 20.9999 5C22.4893 5 23.8362 5.56625 24.7937 6.595C25.7606 7.63375 26.2312 9.04625 26.1224 10.5719C26.0181 12.0162 25.4412 13.37 24.4974 14.3844C23.5274 15.4262 22.2856 16 20.9999 16ZM29.2393 27H12.7612C12.4963 27.0014 12.2345 26.942 11.9962 26.8264C11.7578 26.7108 11.5491 26.542 11.3862 26.3331C11.2134 26.1066 11.094 25.844 11.0371 25.5649C10.9802 25.2857 10.9871 24.9973 11.0574 24.7212C11.5837 22.6081 12.8874 20.8556 14.8274 19.6537C16.5493 18.5875 18.7412 18 20.9999 18C23.3031 18 25.4374 18.5625 27.1693 19.6281C29.1137 20.8237 30.4193 22.5862 30.9431 24.725C31.0125 25.0013 31.0187 25.2897 30.9611 25.5687C30.9036 25.8477 30.7837 26.11 30.6106 26.3362C30.4478 26.5442 30.2396 26.7121 30.0019 26.8272C29.7642 26.9422 29.5034 27.0014 29.2393 27ZM9.18743 16.25C6.98806 16.25 5.05431 14.205 4.87493 11.6919C4.78618 10.4044 5.18743 9.21375 5.99993 8.34062C6.80368 7.47625 7.93743 7 9.18743 7C10.4374 7 11.5624 7.47875 12.3706 8.34812C13.1893 9.22812 13.5893 10.4162 13.4956 11.6931C13.3162 14.2056 11.3831 16.25 9.18743 16.25ZM13.2912 18.2156C12.1918 17.6781 10.7649 17.4094 9.18806 17.4094C7.34681 17.4094 5.55868 17.8894 4.15243 18.7606C2.55805 19.75 1.48555 21.1906 1.05243 22.93C0.989045 23.1802 0.98305 23.4415 1.03489 23.6943C1.08674 23.9471 1.19507 24.1849 1.3518 24.39C1.50052 24.5809 1.69104 24.7352 1.90872 24.8409C2.1264 24.9467 2.36543 25.0011 2.60743 25H9.54493C9.66203 25 9.7754 24.9589 9.86529 24.8838C9.95518 24.8088 10.0159 24.7046 10.0368 24.5894C10.0437 24.55 10.0524 24.5106 10.0624 24.4719C10.5924 22.3431 11.8343 20.5444 13.6693 19.2331C13.7368 19.1845 13.7911 19.1198 13.8272 19.0448C13.8634 18.9699 13.8803 18.8871 13.8764 18.804C13.8725 18.7209 13.8479 18.6401 13.8049 18.5689C13.7618 18.4977 13.7017 18.4383 13.6299 18.3962C13.5318 18.3387 13.4193 18.2781 13.2912 18.2156Z"
+                                                          fill="#2C5D4A" />
+                                                </svg>
+                                                <div>
+                                                    <div class="small">Fostering Knowledge Advancement</div>
+                                                    <h4 class="fw-bold mb-0">+5 Million</h4>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Text Content -->
+                                <div class="col-lg-6 ">
+                                    <div class="mt-5 mt-md-auto h-100 mx-2">
+                                        <h2 class="fw-bold">Who We Are</h2>
+                                        <p class="mt-2 mb-3 text-muted" style="max-width: 466px;">
+                                            A provider of expertise in trading and strategic investment with the sole
+                                            aim of contributing to the sustainable economic and social development of
+                                            Africa by creating and maintaining opportunities that:
+                                        </p>
+                                        <div class="row g-2">
+                                            <div class="col-lg-6">
+                                                <ul class="list-unstyled mb-0">
+                                                    <li class="mb-2 d-flex align-items-start">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3368" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3368)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Drive employment</span>
+
+                                                    </li>
+                                                    <li class="mb-2 d-flex align-items-start">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3368" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3368)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Empower communities</span>
+                                                    </li>
+                                                    <li class="mb-2 d-flex align-items-start">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3368" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3368)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Lead to continual growth</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <ul class="list-unstyled mb-0">
+                                                    <li class="mb-2 d-flex align-items-center">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3332" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3332)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Fortify business infrastructures</span>
+                                                    </li>
+                                                    <li class="mb-2 d-flex align-items-start">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3368" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3368)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Foster knowledge growth</span>
+                                                    </li>
+                                                    <li class="mb-2 d-flex align-items-start">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                             viewBox="0 0 24 24" fill="none">
+                                                            <mask id="mask0_595_3332" style="mask-type:luminance"
+                                                                  maskUnits="userSpaceOnUse" x="1" y="1" width="22"
+                                                                  height="22">
+                                                                <path d="M2 12C2 6.47778 6.47778 2 12 2C17.5222 2 22 6.47778 22 12C22 17.5222 17.5222 22 12 22C6.47778 22 2 17.5222 2 12Z"
+                                                                      fill="white"
+                                                                      stroke="white" stroke-width="2"
+                                                                      stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.55469 12.0003L10.888 15.3336L16.4436 9.77808"
+                                                                      stroke="black" stroke-width="2"
+                                                                      stroke-linecap="round"
+                                                                      stroke-linejoin="round" />
+                                                            </mask>
+                                                            <g mask="url(#mask0_595_3332)">
+                                                                <path d="M25.3327 -1.33337H-1.33398V25.3333H25.3327V-1.33337Z"
+                                                                      fill="#2C5D4A" />
+                                                            </g>
+                                                        </svg>
+                                                        <span class="ms-2">Grow the enterprise ecosystem</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <a href="/aboutus"
+                                           class="btn btn-primary provider-btn mt-4 d-inline-flex align-items-center">
+                                            <svg class="me-2" xmlns="http://www.w3.org/2000/svg" width="16" height="14"
+                                                 viewBox="0 0 16 14" fill="none">
+                                                <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                      stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                      stroke-linejoin="round" />
+                                            </svg>
+                                            Learn More
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!--            partners-->
+                    <section class="partners-section text-center py-5">
+                        <div class="container ">
+                            <h2 class="fw-bold mb-4">Our Partners</h2>
+
+                            <div class="row justify-content-center g-4">
+
+                                <t t-foreach="[1,2,3,4,5,6]" t-as="i">
+                                    <div class="col-lg-2 col-md-4 d-flex justify-content-center">
+                                        <div class="partner-card rounded-2 d-flex justify-content-center align-items-center">
+                                            <img t-att-src="'/theme_afriqat/static/src/sources/img/p' + str(i) + '.webp'"
+                                                 alt="Partner"
+                                                 class="img-fluid partner-logo" />
+                                        </div>
+                                    </div>
+                                </t>
+
+                            </div>
+                        </div>
+                    </section>
+                    <!--            Strengthening-->
+                    <section class="py-5 Strengthening overflow-hidden">
+                        <div class="container">
+                            <div class="row align-items-center g-5">
+                                <!-- LEFT IMAGE -->
+                                <div class="col-lg-6 ">
+                                    <div class="position-relative ">
+                                        <div class="border-frame border-secondary rounded-4 p-1">
+                                            <img src="/theme_afriqat/static/src/sources/img/strength.webp"
+                                                 class="w-100 img-fluid rounded-4"
+                                                 alt="We aim to"
+                                            />
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- RIGHT TEXT -->
+                                <div class="col-lg-6">
+                                    <div class="mx-1">
+                                        <h2 class="fw-bold mb-4">We Aim To</h2>
+                                        <!-- ITEM 1 -->
+                                        <div class="d-flex mb-4">
+                                            <div class="me-3 mt-1">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                     viewBox="0 0 24 24" fill="none">
+                                                    <path d="M23.2966 6.70898L20.2966 3.70898C20.0853 3.49764 19.7987 3.37891 19.4998 3.37891C19.2009 3.37891 18.9142 3.49764 18.7029 3.70898C18.4916 3.92033 18.3728 4.20697 18.3728 4.50586C18.3728 4.80474 18.4916 5.09139 18.7029 5.30273L19.782 6.37992H19.5007C14.6257 6.37992 13.4257 9.25898 12.462 11.5718C11.6351 13.5565 11.0135 15.0452 8.45415 15.3302C8.17067 14.3762 7.55179 13.5568 6.71165 13.0231C5.8715 12.4895 4.86674 12.2776 3.88266 12.4266C2.89857 12.5755 2.00153 13.0753 1.35694 13.8336C0.71236 14.592 0.363707 15.5578 0.375279 16.5531C0.386851 17.5483 0.757869 18.5058 1.41991 19.249C2.08196 19.9921 2.99038 20.4709 3.97766 20.5969C4.96495 20.7229 5.9645 20.4878 6.79201 19.9347C7.61952 19.3817 8.21918 18.5481 8.4804 17.5877C12.5435 17.2249 13.6432 14.5877 14.5395 12.438C15.4601 10.2237 16.1257 8.62992 19.5007 8.62992H19.782L18.702 9.70898C18.4906 9.92033 18.3719 10.207 18.3719 10.5059C18.3719 10.8047 18.4906 11.0914 18.702 11.3027C18.9133 11.5141 19.1999 11.6328 19.4988 11.6328C19.7977 11.6328 20.0844 11.5141 20.2957 11.3027L23.2957 8.30273C23.4007 8.19828 23.4839 8.07413 23.5408 7.93742C23.5977 7.80071 23.627 7.65412 23.6271 7.50605C23.6272 7.35799 23.598 7.21136 23.5413 7.07458C23.4846 6.9378 23.4015 6.81356 23.2966 6.70898ZM4.50071 18.3799C4.12987 18.3799 3.76736 18.27 3.45902 18.0639C3.15067 17.8579 2.91035 17.5651 2.76844 17.2225C2.62652 16.8798 2.58939 16.5028 2.66174 16.1391C2.73408 15.7754 2.91266 15.4413 3.17488 15.1791C3.43711 14.9169 3.7712 14.7383 4.13492 14.6659C4.49863 14.5936 4.87563 14.6307 5.21824 14.7726C5.56085 14.9146 5.85369 15.1549 6.05972 15.4632C6.26574 15.7716 6.37571 16.1341 6.37571 16.5049C6.37571 17.0022 6.17817 17.4791 5.82654 17.8307C5.4749 18.1824 4.99799 18.3799 4.50071 18.3799Z"
+                                                          fill="#F5CA3E" />
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h6 class="fw-bold">
+                                                    Strengthening strategic partnerships with the private sector and
+                                                    local
+                                                    communities to promote economic and social growth
+                                                </h6>
+                                                <p class="text-muted">
+                                                  By building sustainable and robust relationships with local and international partners we, at Afriqat, are able to contribute to economic and social growth of Africa
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <!-- ITEM 2 -->
+                                        <div class="d-flex mb-4">
+                                            <div class="me-3 mt-1">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                     viewBox="0 0 24 24" fill="none">
+                                                    <path d="M23.2966 6.70898L20.2966 3.70898C20.0853 3.49764 19.7987 3.37891 19.4998 3.37891C19.2009 3.37891 18.9142 3.49764 18.7029 3.70898C18.4916 3.92033 18.3728 4.20697 18.3728 4.50586C18.3728 4.80474 18.4916 5.09139 18.7029 5.30273L19.782 6.37992H19.5007C14.6257 6.37992 13.4257 9.25898 12.462 11.5718C11.6351 13.5565 11.0135 15.0452 8.45415 15.3302C8.17067 14.3762 7.55179 13.5568 6.71165 13.0231C5.8715 12.4895 4.86674 12.2776 3.88266 12.4266C2.89857 12.5755 2.00153 13.0753 1.35694 13.8336C0.71236 14.592 0.363707 15.5578 0.375279 16.5531C0.386851 17.5483 0.757869 18.5058 1.41991 19.249C2.08196 19.9921 2.99038 20.4709 3.97766 20.5969C4.96495 20.7229 5.9645 20.4878 6.79201 19.9347C7.61952 19.3817 8.21918 18.5481 8.4804 17.5877C12.5435 17.2249 13.6432 14.5877 14.5395 12.438C15.4601 10.2237 16.1257 8.62992 19.5007 8.62992H19.782L18.702 9.70898C18.4906 9.92033 18.3719 10.207 18.3719 10.5059C18.3719 10.8047 18.4906 11.0914 18.702 11.3027C18.9133 11.5141 19.1999 11.6328 19.4988 11.6328C19.7977 11.6328 20.0844 11.5141 20.2957 11.3027L23.2957 8.30273C23.4007 8.19828 23.4839 8.07413 23.5408 7.93742C23.5977 7.80071 23.627 7.65412 23.6271 7.50605C23.6272 7.35799 23.598 7.21136 23.5413 7.07458C23.4846 6.9378 23.4015 6.81356 23.2966 6.70898ZM4.50071 18.3799C4.12987 18.3799 3.76736 18.27 3.45902 18.0639C3.15067 17.8579 2.91035 17.5651 2.76844 17.2225C2.62652 16.8798 2.58939 16.5028 2.66174 16.1391C2.73408 15.7754 2.91266 15.4413 3.17488 15.1791C3.43711 14.9169 3.7712 14.7383 4.13492 14.6659C4.49863 14.5936 4.87563 14.6307 5.21824 14.7726C5.56085 14.9146 5.85369 15.1549 6.05972 15.4632C6.26574 15.7716 6.37571 16.1341 6.37571 16.5049C6.37571 17.0022 6.17817 17.4791 5.82654 17.8307C5.4749 18.1824 4.99799 18.3799 4.50071 18.3799Z"
+                                                          fill="#F5CA3E" />
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h6 class="fw-bold">
+                                                    Developing innovative solutions to support businesses and
+                                                    medium-sized enterprises in Africa
+                                                </h6>
+                                                <p class="text-muted">
+                                                     SMEs are the driving engine for the economical growth of the African region, that is why they are the primary focus of Afriqat
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <!-- ITEM 3 -->
+                                        <div class="d-flex">
+                                            <div class="me-3 mt-1">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                     viewBox="0 0 24 24" fill="none">
+                                                    <path d="M23.2966 6.70898L20.2966 3.70898C20.0853 3.49764 19.7987 3.37891 19.4998 3.37891C19.2009 3.37891 18.9142 3.49764 18.7029 3.70898C18.4916 3.92033 18.3728 4.20697 18.3728 4.50586C18.3728 4.80474 18.4916 5.09139 18.7029 5.30273L19.782 6.37992H19.5007C14.6257 6.37992 13.4257 9.25898 12.462 11.5718C11.6351 13.5565 11.0135 15.0452 8.45415 15.3302C8.17067 14.3762 7.55179 13.5568 6.71165 13.0231C5.8715 12.4895 4.86674 12.2776 3.88266 12.4266C2.89857 12.5755 2.00153 13.0753 1.35694 13.8336C0.71236 14.592 0.363707 15.5578 0.375279 16.5531C0.386851 17.5483 0.757869 18.5058 1.41991 19.249C2.08196 19.9921 2.99038 20.4709 3.97766 20.5969C4.96495 20.7229 5.9645 20.4878 6.79201 19.9347C7.61952 19.3817 8.21918 18.5481 8.4804 17.5877C12.5435 17.2249 13.6432 14.5877 14.5395 12.438C15.4601 10.2237 16.1257 8.62992 19.5007 8.62992H19.782L18.702 9.70898C18.4906 9.92033 18.3719 10.207 18.3719 10.5059C18.3719 10.8047 18.4906 11.0914 18.702 11.3027C18.9133 11.5141 19.1999 11.6328 19.4988 11.6328C19.7977 11.6328 20.0844 11.5141 20.2957 11.3027L23.2957 8.30273C23.4007 8.19828 23.4839 8.07413 23.5408 7.93742C23.5977 7.80071 23.627 7.65412 23.6271 7.50605C23.6272 7.35799 23.598 7.21136 23.5413 7.07458C23.4846 6.9378 23.4015 6.81356 23.2966 6.70898ZM4.50071 18.3799C4.12987 18.3799 3.76736 18.27 3.45902 18.0639C3.15067 17.8579 2.91035 17.5651 2.76844 17.2225C2.62652 16.8798 2.58939 16.5028 2.66174 16.1391C2.73408 15.7754 2.91266 15.4413 3.17488 15.1791C3.43711 14.9169 3.7712 14.7383 4.13492 14.6659C4.49863 14.5936 4.87563 14.6307 5.21824 14.7726C5.56085 14.9146 5.85369 15.1549 6.05972 15.4632C6.26574 15.7716 6.37571 16.1341 6.37571 16.5049C6.37571 17.0022 6.17817 17.4791 5.82654 17.8307C5.4749 18.1824 4.99799 18.3799 4.50071 18.3799Z"
+                                                          fill="#F5CA3E" />
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <h6 class="fw-bold">
+                                                  Attracting investments that enhance comprehensive development and achieve the Sustainable Development Goals (SDGS)
+                                                </h6>
+                                                <p class="text-muted">
+                                                   We promote projects that are in line with Sustainable Development Goals
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- 4section-->
+                    <section class="py-5">
+                        <div class="container">
+                            <div class="row">
+                                <!-- ===== What We Have Accomplished ===== -->
+                                <div class="col-md-6">
+                                    <div class="" style="max-width: 466px;">
+                                        <h2 class="fw-bold ">What We Have Accomplished</h2>
+                                        <p class="h6 fw-light text-muted">
+                                            AfriQat has been one of the region's leader economic catalysts.
+                                            So far, we successfully delivered on our promises thus:
+                                        </p>
+                                    </div>
+                                    <a href="/contactus" class="btn Accomplished-btn btn-primary my-4">
+                                        <svg class="me-2" xmlns="http://www.w3.org/2000/svg" width="16" height="14"
+                                             viewBox="0 0 16 14" fill="none">
+                                            <path d="M14.75 6.75L0.75 6.75M14.75 6.75L8.75 12.75M14.75 6.75L8.75 0.75"
+                                                  stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                  stroke-linejoin="round" />
+                                        </svg>
+                                        Contact Us
+                                    </a>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="container counter-widget">
+                                       <div class="row g-3">
+                                                <div class="col-md-6 col-lg-6">
+                                                    <div class="p-4 bg-primary-light rounded-4 h-100">
+                                                        <p class="text-muted mb-0">Projects Completed</p>
+                                                        <h2 class="fw-bolder text-primary counter editable" data-plus="true">400</h2>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-6 col-lg-6">
+                                                    <div class="p-4 bg-primary-light rounded-4 h-100">
+                                                        <p class="text-muted mb-0">Years of Experience</p>
+                                                        <h2 class="fw-bolder text-primary counter editable">10</h2>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-6 col-lg-6">
+                                                    <div class="p-4 bg-primary-light rounded-4 h-100">
+                                                        <p class="text-muted mb-0">Clients Number</p>
+                                                        <h2 class="fw-bolder text-primary counter editable">250</h2>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-6 col-lg-6">
+                                                    <div class="p-4 bg-primary-light rounded-4 h-100">
+                                                        <p class="text-muted mb-0">Fostering Knowledge Advancement</p>
+                                                        <h2 class="fw-bolder text-primary counter editable" data-plus="true">5000000</h2>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- ===== Blog View ===== -->
+                    <t t-set="recent_blog_ids"
+                       t-value="request.env['blog.post'].search([],order='post_date desc',limit=4)" />
+                    <t t-call="theme_afriqat.website_recent_blogs">
+                        <t t-set="home_blog" t-value="True" />
+                    </t>
+                    <!-- ===== contact us Section ===== -->
+                    <t t-call="theme_afriqat.website_get_in_touch" />
+                    <!-- questions-->
+                    <t t-call="theme_afriqat.website_frequently_questions" />
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>

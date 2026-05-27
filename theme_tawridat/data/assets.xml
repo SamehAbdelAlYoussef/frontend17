@@ -1,0 +1,58 @@
+<odoo>
+    <data noupdate="1">
+        <record id="theme_tawridat.owl_carousel_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/lib/owl-carousel/css/owl.carousel.min.css</field>
+        </record>
+
+        <record id="theme_tawridat.owl_carousel_theme_default_css" model="theme.ir.asset">
+            <field name="name">Owl Carousel Theme Default CSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/lib/owl-carousel/css/owl.theme.default.min.css</field>
+        </record>
+
+        <record id="theme_tawridat.owl_carousel_js" model="theme.ir.asset">
+            <field name="name">Owl Carousel JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/lib/owl-carousel/js/owl.carousel.min.js</field>
+        </record>
+
+        <record id="theme_tawridat.bootstrap_icons" model="theme.ir.asset">
+            <field name="name">Bootstrap Icons</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/lib/bootstrap-icons/bootstrap-icons.css</field>
+        </record>
+
+        <record id="theme_tawridat.styles_scss" model="theme.ir.asset">
+            <field name="name">Theme Styles SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/scss/styles.scss</field>
+        </record>
+
+        <record id="theme_tawridat.custom_scss" model="theme.ir.asset">
+            <field name="name">Theme Custom SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/scss/custom.scss</field>
+        </record>
+
+        <record id="theme_tawridat.style_scss" model="theme.ir.asset">
+            <field name="name">Theme Style SCSS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/scss/style.scss</field>
+        </record>
+
+        <record id="theme_tawridat.script_js" model="theme.ir.asset">
+            <field name="name">Theme Script JS</field>
+            <field name="bundle">web.assets_frontend</field>
+            <field name="path">theme_tawridat/static/src/js/script.js</field>
+        </record>
+
+
+        <record id="theme_tawridat._assets_primary_variables" model="theme.ir.asset">
+            <field name="name">Assets Primary Variables</field>
+            <field name="bundle">web._assets_primary_variables</field>
+            <field name="path">theme_tawridat/static/src/scss/primary_variables.scss</field>
+        </record>
+    </data>
+</odoo>

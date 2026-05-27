@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="menu_home" model="theme.website.menu">
+            <field name="name">Home</field>
+            <field name="url">/</field>
+            <field name="sequence" type="int">10</field>
+        </record>
+
+        <record id="menu_about" model="theme.website.menu">
+            <field name="name">About Us</field>
+            <field name="url">/aboutus</field>
+            <field name="sequence" type="int">20</field>
+        </record>
+
+        <record id="menu_services" model="theme.website.menu">
+            <field name="name">Services</field>
+            <field name="url">/services</field>
+            <field name="sequence" type="int">30</field>
+        </record>
+
+        <record id="menu_case_study" model="theme.website.menu">
+            <field name="name">Case Study</field>
+            <field name="url">/case-study</field>
+            <field name="sequence" type="int">40</field>
+        </record>
+
+        <record id="menu_contact" model="theme.website.menu">
+            <field name="name">Contact Us</field>
+            <field name="url">/contactus</field>
+            <field name="sequence" type="int">50</field>
+        </record>
+    </data>
+</odoo>

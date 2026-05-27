@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="pearlpixels_services_template" name="Services">
+            <t t-set="additional_title" t-valuef="Our Services" />
+            <t
+                    t-set="services"
+                    t-value="request.env['website.service'].search([], order='sequence, id')"
+            />
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure main__content-area-services">
+                    <div class="main__content__area services__page">
+                        <section
+                                class="pt200 pb200 common__hero_section services__hero_section"
+                        >
+                            <div class="container">
+                                <div class="row position-relative text-center text-md-start">
+                                    <div class="col-lg-5" style="z-index: 2">
+                                        <h1 class="mb32">Our Services</h1>
+                                        <p class="mb32">
+                                            Whatever your needs, we're here to provide you with "out
+                                            of the world" Marketing Solutions that truly stand out!
+                                            Ready to elevate your brand? Explore our innovative
+                                            Marketing Solutions!
+                                        </p>
+                                    </div>
+                                    <div class="services__hero-image w-fit mx-auto">
+                                        <picture>
+                                            <source
+                                                    media="(max-width: 776px)"
+                                                    srcset="
+                          /theme_pearl_pixels/static/src/images/services/mobile/hero__image.webp
+                        "
+                                            />
+                                            <img decoding="async" loading="lazy"
+                                                 src="/theme_pearl_pixels/static/src/images/services/hero__image.webp"
+                                                 alt="Our Services"
+                                            />
+                                        </picture>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="common__hero_section pt104 pb104">
+                            <div class="container">
+                                <h2 class="mb32">Overview</h2>
+                                <div
+                                        class="d-flex justify-content-center flex-wrap overview__wrapper"
+                                >
+                                    <t t-foreach="services" t-as="service">
+
+
+                                        <a
+                                                t-attf-class="d-flex align-items-center gap-2 overview__item position-relative {{not service.is_published and 'opacity-75' or ''}}"
+                                                t-attf-href="#service-{{ service.id }}"
+                                        >
+                                            <!-- Unpublished Tag -->
+                                            <t t-if="not service.is_published">
+                                                <span class="badge bg-danger position-absolute top-0 end-0 m-2 p-1 z-index-1 text-white"
+                                                      style="font-size: 0.75rem;">
+                                                    Unpublished
+                                                </span>
+                                            </t>
+                                            <t t-if="not service.is_published">
+                                                <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-3 py-2 z-index-1 text-white"
+                                                      style="font-size: 0.75rem;">
+                                                    Unpublished
+                                                </span>
+                                            </t>
+
+                                            <t t-raw="service.icon" />
+                                            <span
+                                                    class="fw-semibold fw-bold"
+                                                    t-field="service.name"
+                                            />
+                                        </a>
+                                    </t>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="services__img-txt-wrapper">
+                            <t t-foreach="services" t-as="service">
+                                <t t-set="is_even" t-value="(service_index + 1) % 2 == 0" />
+                                <t t-call="theme_pearl_pixels.service_section_item">
+                                    <t t-set="service" t-value="service" />
+                                    <t t-set="is_even" t-value="is_even" />
+                                </t>
+                            </t>
+                        </div>
+
+                        <t t-call="theme_pearl_pixels.contact_us_snippets" />
+                    </div>
+                </div>
+            </t>
+        </template>
+
+        <template id="service_section_item" name="Service Section Item">
+            <section
+                    t-attf-class="pt80 pb80 {{is_even and 'bg-secondary text-white' or 'bg-white text-secondary'}}"
+                    t-attf-id="service-{{ service.id }}"
+            >
+                <div class="container">
+                    <div
+                            t-attf-class="row img__txt-container position-relative  {{is_even and 'flex-lg-row-reverse' or ''}} {{not service.is_published and 'opacity-75' or ''}}"
+                            style="row-gap: 32px"
+                    >
+                        <!-- Unpublished Tag -->
+                        <t t-if="not service.is_published">
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-4 py-3 z-index-1 text-white w-fit"
+                                  style="font-size: 18px;">
+                                Unpublished
+                            </span>
+                        </t>
+                        <div class="col-lg-7 d-flex flex-column justify-content-center">
+                            <div t-attf-class="{{is_even and 'ps-lg-5' or 'pe-lg-5'}}">
+                                <div class="d-flex gap-2 gap-lg-4 align-items-center mb16">
+                                    <div
+                                            t-attf-class="service-icon-wrapper {{is_even and 'icon-light' or 'icon-dark'}}"
+                                            style="width: 80px; height: 80px; min-width: 80px"
+                                    >
+                                        <t t-raw="service.icon" />
+                                    </div>
+                                    <h3 class="fw-bold h2 mb-2" t-field="service.name" />
+                                </div>
+                                <p
+                                        class="mb32 h6 m-0 fw-normal"
+                                        t-out="service.description"
+                                />
+                                <div t-if="service.we_provide_items">
+                                    <h3 class="h2 mb-4">We provide</h3>
+                                    <div class="service__main-we-provide-list">
+                                        <t t-raw="service.we_provide_items" />
+                                    </div>
+                                </div>
+                                <a
+                                        t-attf-href="/service/#{slug(service)}"
+                                        t-attf-class="btn {{is_even and 'btn-outline-primary bg-transparent text-primary' or 'btn btn-secondary is_white_bg'}} global__animated_btn_hovered mt-4"
+                                >
+                                    Discover more
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div
+                                    t-attf-class="h-100 position-relative service__card-img-wrapper {{not is_even and 'is_odd'}}"
+                            >
+                                <img decoding="async" loading="lazy"
+                                     t-attf-src="/web/image/website.service/{{
+                    service.id
+                  }}/image_1024"
+                                     t-att-alt="service.name"
+                                     class="w-100 h-100 object-fit-cover"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </template>
+
+        <record id="services_page" model="theme.website.page">
+            <field name="view_id" ref="pearlpixels_services_template" />
+            <field name="is_published" eval="True" />
+            <field name="url">/services</field>
+        </record>
+    </data>
+</odoo>
+
+

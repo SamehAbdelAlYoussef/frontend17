@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <template id="theme_afriqat.blog_post_detail" inherit_id="website_blog.blog_post_complete">
+            <xpath expr="." position="inside">
+                <!-- Popup Box -->
+                <div id="copyPopupOverlay" class="position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-none"
+                     style="z-index: 1050;" onclick="closeCopyPopup()" />
+                <div id="copyPopupBox" class="position-fixed top-50 start-50 translate-middle bg-white p-4 rounded shadow d-none text-center"
+                     style="z-index: 1051; max-width: 90%;">
+                    <p id="copiedUrlText" class="text-primary fw-bold mb-0" />
+                </div>
+            </xpath>
+            <xpath expr="//section[@id='o_wblog_post_top']" position="replace">
+                <!--                  landing-->
+                <section id="breadcrumb_section_blog">
+                    <div class="breadcrumb-section pt-5">
+                        <div class="container">
+                            <nav aria-label="breadcrumb" class="fw-normal breadcrumb-wrap">
+                                <ol class="breadcrumb mb-0">
+                                    <li class="breadcrumb-item">
+                                        <a href="/" class="text-dark  mx-2">Home</a>
+                                    </li>
+                                    <li class="breadcrumb-item">
+                                        <a href="/blog" class="text-dark mx-2">Blog</a>
+                                    </li>
+                                    <li class="breadcrumb-item active">
+                                        <span class="text-primary mx-2" t-esc="blog_post.name" />
+                                    </li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+            <xpath expr="//div[@t-if='opt_blog_post_sidebar']" position="attributes">
+                <attribute name="t-attf-class" />
+                <attribute name="class">mx-auto px-4</attribute>
+            </xpath>
+            <xpath expr="//div[@id='o_wblog_post_content']" position="attributes">
+                <!-- Remove flex-shrink-0 -->
+                <attribute name="t-attf-class">
+                    <t t-raw="t-attf-class.replace('flex-shrink-0','').replace('  ',' ').strip()" />
+                </attribute>
+            </xpath>
+        </template>
+        <template id="blog_share_top_mobile" inherit_id="website_blog.blog_post_complete" priority="50">
+            Move share section to top on mobile
+            <xpath expr="//div[@id='o_wblog_post_content']" position="before">
+                <!-- START: Added mobile share section -->
+                <div class="d-block d-lg-none mb-4">
+                    <h3 class="text-uppercase pb-2 mb-2 fw-bold">Share to</h3>
+                    <div class="o_wblog_social_links d-flex flex-wrap mx-n1 o_not_editable">
+                        <!-- Copy Link Button -->
+                        <a href="#"
+                           aria-label="Attachment Link"
+                           title="Copy Link"
+                           t-attf-class="order-first rounded-circle bg-100 d-flex align-items-center justify-content-center o_link_icon #{classes}"
+                           onclick="event.preventDefault(); openCopyPopup();">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                                <path d="M17.3206 14.0833L21.5478 9.85609C23.1045 8.29934 23.1565 5.82825 21.6637 4.3365C20.1719 2.84367 17.7008 2.89567 16.1441 4.45242L11.9169 8.67959M14.0836 17.2921L9.86727 21.4954C8.31593 23.0446 5.92393 23.245 4.36177 21.6113C2.7996 19.9788 2.92527 17.6691 4.47768 16.121L8.69402 11.9166M9.75027 16.2499L16.2503 9.74992"
+                                      stroke="#2C5D4A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <t t-set="classes" t-translation="off">bg-100 mx-1 mb-2 rounded-circle d-flex align-items-center justify-content-center text-decoration-none</t>
+                        <a href="#" aria-label="Facebook" title="Share on Facebook" t-attf-class="o_facebook #{classes}">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 23 23" fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                      d="M2.23333 11.1667C2.23349 9.4475 2.72971 7.7649 3.66243 6.32076C4.59515 4.87662 5.92477 3.73228 7.49172 3.02506C9.05868 2.31785 10.7964 2.07779 12.4964 2.33369C14.1964 2.5896 15.7865 3.3306 17.0758 4.46777C18.3651 5.60495 19.2989 7.09001 19.7652 8.74474C20.2314 10.3995 20.2103 12.1536 19.7044 13.7966C19.1984 15.4396 18.2291 16.9018 16.9128 18.0076C15.5965 19.1134 13.989 19.8159 12.2833 20.0308V13.4H14.5167C14.8128 13.4 15.0969 13.2823 15.3063 13.0729C15.5157 12.8635 15.6333 12.5795 15.6333 12.2833C15.6333 11.9872 15.5157 11.7031 15.3063 11.4937C15.0969 11.2843 14.8128 11.1667 14.5167 11.1667H12.2833V8.93333C12.2833 8.63717 12.401 8.35315 12.6104 8.14373C12.8198 7.93431 13.1038 7.81667 13.4 7.81667H13.9583C14.2545 7.81667 14.5385 7.69902 14.7479 7.4896C14.9573 7.28019 15.075 6.99616 15.075 6.7C15.075 6.40384 14.9573 6.11981 14.7479 5.9104C14.5385 5.70098 14.2545 5.58333 13.9583 5.58333H13.4C12.5115 5.58333 11.6594 5.93628 11.0312 6.56453C10.4029 7.19277 10.05 8.04486 10.05 8.93333V11.1667H7.81667C7.52051 11.1667 7.23648 11.2843 7.02706 11.4937C6.81765 11.7031 6.7 11.9872 6.7 12.2833C6.7 12.5795 6.81765 12.8635 7.02706 13.0729C7.23648 13.2823 7.52051 13.4 7.81667 13.4H10.05V20.0308C7.89105 19.7588 5.90561 18.7081 4.46639 17.076C3.02717 15.444 2.23313 13.3427 2.23333 11.1667ZM11.1667 22.3333C17.334 22.3333 22.3333 17.334 22.3333 11.1667C22.3333 4.99932 17.334 0 11.1667 0C4.99932 0 0 4.99932 0 11.1667C0 17.334 4.99932 22.3333 11.1667 22.3333Z"
+                                      fill="#2C5D4A" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" title="Share on Twitter" t-attf-class="o_twitter #{classes}">
+                            <i class="fa fa-twitter text-primary" aria-label="Twitter" title="Twitter" />
+                        </a>
+                        <a href="#" aria-label="LinkedIn" title="Share on LinkedIn" t-attf-class="o_linkedin #{classes}">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                                <path d="M20.3333 2C21.3058 2 22.2384 2.38631 22.9261 3.07394C23.6137 3.76158 24 4.69421 24 5.66667V20.3333C24 21.3058 23.6137 22.2384 22.9261 22.9261C22.2384 23.6137 21.3058 24 20.3333 24H5.66667C4.69421 24 3.76158 23.6137 3.07394 22.9261C2.38631 22.2384 2 21.3058 2 20.3333V5.66667C2 4.69421 2.38631 3.76158 3.07394 3.07394C3.76158 2.38631 4.69421 2 5.66667 2H20.3333ZM20.3333 4.44444H5.66667C5.34251 4.44444 5.03164 4.57321 4.80243 4.80243C4.57321 5.03164 4.44444 5.34251 4.44444 5.66667V20.3333C4.44444 20.6575 4.57321 20.9684 4.80243 21.1976C5.03164 21.4268 5.34251 21.5556 5.66667 21.5556H20.3333C20.6575 21.5556 20.9684 21.4268 21.1976 21.1976C21.4268 20.9684 21.5556 20.6575 21.5556 20.3333V5.66667C21.5556 5.34251 21.4268 5.03164 21.1976 4.80243C20.9684 4.57321 20.6575 4.44444 20.3333 4.44444ZM8.11111 10.5556C8.41047 10.5556 8.69941 10.6655 8.92312 10.8644C9.14683 11.0634 9.28975 11.3375 9.32478 11.6348L9.33333 11.7778V17.8889C9.33299 18.2004 9.2137 18.5 8.99985 18.7266C8.786 18.9531 8.49372 19.0894 8.18274 19.1077C7.87176 19.1259 7.56554 19.0247 7.32665 18.8248C7.08776 18.6248 6.93424 18.3412 6.89744 18.0319L6.88889 17.8889V11.7778C6.88889 11.4536 7.01766 11.1427 7.24687 10.9135C7.47608 10.6843 7.78696 10.5556 8.11111 10.5556ZM11.7778 9.33333C12.064 9.33329 12.3412 9.43371 12.561 9.61709C12.7808 9.80046 12.9292 10.0552 12.9804 10.3368C13.2266 10.1946 13.4809 10.0669 13.7419 9.95422C14.5571 9.60589 15.7781 9.414 16.8806 9.75989C17.4587 9.94322 18.0392 10.2854 18.4694 10.8684C18.8544 11.3879 19.0622 12.0198 19.1038 12.7299L19.1111 13V17.8889C19.1108 18.2004 18.9915 18.5 18.7776 18.7266C18.5638 18.9531 18.2715 19.0894 17.9605 19.1077C17.6495 19.1259 17.3433 19.0247 17.1044 18.8248C16.8655 18.6248 16.712 18.3412 16.6752 18.0319L16.6667 17.8889V13C16.6667 12.5967 16.5689 12.4084 16.5053 12.3217C16.414 12.2083 16.2883 12.1277 16.1472 12.0919C15.7219 11.9574 15.1096 12.0283 14.7026 12.2019C14.0914 12.4634 13.5317 12.8741 13.1503 13.2542L13 13.4156V17.8889C12.9997 18.2004 12.8804 18.5 12.6665 18.7266C12.4527 18.9531 12.1604 19.0894 11.8494 19.1077C11.5384 19.1259 11.2322 19.0247 10.9933 18.8248C10.7544 18.6248 10.6009 18.3412 10.5641 18.0319L10.5556 17.8889V10.5556C10.5556 10.2314 10.6843 9.92053 10.9135 9.69131C11.1427 9.4621 11.4536 9.33333 11.7778 9.33333ZM8.11111 6.88889C8.43526 6.88889 8.74614 7.01766 8.97535 7.24687C9.20456 7.47608 9.33333 7.78696 9.33333 8.11111C9.33333 8.43526 9.20456 8.74614 8.97535 8.97535C8.74614 9.20456 8.43526 9.33333 8.11111 9.33333C7.78696 9.33333 7.47608 9.20456 7.24687 8.97535C7.01766 8.74614 6.88889 8.43526 6.88889 8.11111C6.88889 7.78696 7.01766 7.47608 7.24687 7.24687C7.47608 7.01766 7.78696 6.88889 8.11111 6.88889Z"
+                                      fill="#2C5D4A" />
+                            </svg>
+                        </a>
+                        <a t-att-href="'https://wa.me/?text=' + request.httprequest.url"
+                           target="_blank"
+                           class="bg-100 rounded-circle mx-2 d-flex align-items-center justify-content-center p-4 text-decoration-none"
+                           aria-label="Share on WhatsApp">
+                            <i class="fa fa-whatsapp text-primary" />
+                        </a>
+                    </div>
+                </div>
+                <!-- END: Added mobile share section -->
+            </xpath>
+        </template>
+        <template id="blog_details_post_content" inherit_id="website_blog.opt_blog_post_share_links_display" priority="40">
+            <xpath expr="//h6[contains(@class, 'border-bottom') and contains(@class, 'fw-bold')]" position="replace">
+                <h3 class="  pb-3 mb-4 fw-bold">Share to</h3>
+            </xpath>
+            <!-- Remove 'border' from the classes t-set -->
+            <xpath expr="//t[@t-set='classes']" position="replace">
+                <t t-set="classes" t-translation="off">
+                    bg-100 mx-2 mb-2 rounded-circle d-flex align-items-center justify-content-center text-decoration-none
+                </t>
+            </xpath>
+            <!-- Add NEW link icon -->
+            <xpath expr="//div[@class='o_wblog_social_links d-flex flex-wrap mx-n1 o_not_editable']" position="inside">
+                <!-- Copy Link Button -->
+                <a href="#"
+                   aria-label="Attachment Link"
+                   title="Copy Link"
+                   t-attf-class="order-first o_link_icon #{classes}"
+                   onclick="event.preventDefault(); openCopyPopup();">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                        <path d="M17.3206 14.0833L21.5478 9.85609C23.1045 8.29934 23.1565 5.82825 21.6637 4.3365C20.1719 2.84367 17.7008 2.89567 16.1441 4.45242L11.9169 8.67959M14.0836 17.2921L9.86727 21.4954C8.31593 23.0446 5.92393 23.245 4.36177 21.6113C2.7996 19.9788 2.92527 17.6691 4.47768 16.121L8.69402 11.9166M9.75027 16.2499L16.2503 9.74992"
+                              stroke="#2C5D4A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </xpath>
+            <!--  hide share it-->
+            <xpath expr="//div[contains(@class,'o_wblog_sidebar_block')]" position="attributes">
+                <attribute name="class">o_wblog_sidebar_block pb-5 d-none d-lg-block</attribute>
+            </xpath>
+            <xpath expr="//a[contains(@t-attf-class, 'o_twitter')]" position="after">
+                <!-- WhatsApp -->
+                <a t-att-href="'https://wa.me/?text=' + request.httprequest.url"
+                   target="_blank"
+                   class="bg-100 rounded-circle mx-2 d-flex align-items-center justify-content-center p-4 text-decoration-none"
+                   aria-label="Share on WhatsApp">
+                    <i class="fa fa-whatsapp text-primary" />
+                </a>
+            </xpath>
+            <!-- Change icons to text-primary -->
+            <xpath expr="//i[contains(@class, 'fa-facebook-square')]" position="replace">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M4.23333 13.1667C4.23349 11.4475 4.72971 9.7649 5.66243 8.32076C6.59515 6.87662 7.92477 5.73228 9.49172 5.02506C11.0587 4.31785 12.7964 4.07779 14.4964 4.33369C16.1964 4.5896 17.7865 5.3306 19.0758 6.46777C20.3651 7.60495 21.2989 9.09001 21.7652 10.7447C22.2314 12.3995 22.2103 14.1536 21.7044 15.7966C21.1984 17.4396 20.2291 18.9018 18.9128 20.0076C17.5965 21.1134 15.989 21.8159 14.2833 22.0308V15.4H16.5167C16.8128 15.4 17.0969 15.2823 17.3063 15.0729C17.5157 14.8635 17.6333 14.5795 17.6333 14.2833C17.6333 13.9872 17.5157 13.7031 17.3063 13.4937C17.0969 13.2843 16.8128 13.1667 16.5167 13.1667H14.2833V10.9333C14.2833 10.6372 14.401 10.3531 14.6104 10.1437C14.8198 9.93431 15.1038 9.81667 15.4 9.81667H15.9583C16.2545 9.81667 16.5385 9.69902 16.7479 9.4896C16.9573 9.28019 17.075 8.99616 17.075 8.7C17.075 8.40384 16.9573 8.11981 16.7479 7.9104C16.5385 7.70098 16.2545 7.58333 15.9583 7.58333H15.4C14.5115 7.58333 13.6594 7.93628 13.0312 8.56453C12.4029 9.19277 12.05 10.0449 12.05 10.9333V13.1667H9.81667C9.52051 13.1667 9.23648 13.2843 9.02706 13.4937C8.81765 13.7031 8.7 13.9872 8.7 14.2833C8.7 14.5795 8.81765 14.8635 9.02706 15.0729C9.23648 15.2823 9.52051 15.4 9.81667 15.4H12.05V22.0308C9.89105 21.7588 7.90561 20.7081 6.46639 19.076C5.02717 17.444 4.23313 15.3427 4.23333 13.1667ZM13.1667 24.3333C19.334 24.3333 24.3333 19.334 24.3333 13.1667C24.3333 6.99932 19.334 2 13.1667 2C6.99932 2 2 6.99932 2 13.1667C2 19.334 6.99932 24.3333 13.1667 24.3333Z"
+                          fill="#2C5D4A" />
+                </svg>
+            </xpath>
+            <!-- Change twitter to text-primary -->
+            <xpath expr="//i[contains(@class, 'fa fa-twitter')]" position="attributes">
+                <attribute name="class">fa fa-twitter text-primary</attribute>
+            </xpath>
+
+            <xpath expr="//i[contains(@class, 'fa fa-linkedin')]" position="replace">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                    <path d="M20.3333 2C21.3058 2 22.2384 2.38631 22.9261 3.07394C23.6137 3.76158 24 4.69421 24 5.66667V20.3333C24 21.3058 23.6137 22.2384 22.9261 22.9261C22.2384 23.6137 21.3058 24 20.3333 24H5.66667C4.69421 24 3.76158 23.6137 3.07394 22.9261C2.38631 22.2384 2 21.3058 2 20.3333V5.66667C2 4.69421 2.38631 3.76158 3.07394 3.07394C3.76158 2.38631 4.69421 2 5.66667 2H20.3333ZM20.3333 4.44444H5.66667C5.34251 4.44444 5.03164 4.57321 4.80243 4.80243C4.57321 5.03164 4.44444 5.34251 4.44444 5.66667V20.3333C4.44444 20.6575 4.57321 20.9684 4.80243 21.1976C5.03164 21.4268 5.34251 21.5556 5.66667 21.5556H20.3333C20.6575 21.5556 20.9684 21.4268 21.1976 21.1976C21.4268 20.9684 21.5556 20.6575 21.5556 20.3333V5.66667C21.5556 5.34251 21.4268 5.03164 21.1976 4.80243C20.9684 4.57321 20.6575 4.44444 20.3333 4.44444ZM8.11111 10.5556C8.41047 10.5556 8.69941 10.6655 8.92312 10.8644C9.14683 11.0634 9.28975 11.3375 9.32478 11.6348L9.33333 11.7778V17.8889C9.33299 18.2004 9.2137 18.5 8.99985 18.7266C8.786 18.9531 8.49372 19.0894 8.18274 19.1077C7.87176 19.1259 7.56554 19.0247 7.32665 18.8248C7.08776 18.6248 6.93424 18.3412 6.89744 18.0319L6.88889 17.8889V11.7778C6.88889 11.4536 7.01766 11.1427 7.24687 10.9135C7.47608 10.6843 7.78696 10.5556 8.11111 10.5556ZM11.7778 9.33333C12.064 9.33329 12.3412 9.43371 12.561 9.61709C12.7808 9.80046 12.9292 10.0552 12.9804 10.3368C13.2266 10.1946 13.4809 10.0669 13.7419 9.95422C14.5571 9.60589 15.7781 9.414 16.8806 9.75989C17.4587 9.94322 18.0392 10.2854 18.4694 10.8684C18.8544 11.3879 19.0622 12.0198 19.1038 12.7299L19.1111 13V17.8889C19.1108 18.2004 18.9915 18.5 18.7776 18.7266C18.5638 18.9531 18.2715 19.0894 17.9605 19.1077C17.6495 19.1259 17.3433 19.0247 17.1044 18.8248C16.8655 18.6248 16.712 18.3412 16.6752 18.0319L16.6667 17.8889V13C16.6667 12.5967 16.5689 12.4084 16.5053 12.3217C16.414 12.2083 16.2883 12.1277 16.1472 12.0919C15.7219 11.9574 15.1096 12.0283 14.7026 12.2019C14.0914 12.4634 13.5317 12.8741 13.1503 13.2542L13 13.4156V17.8889C12.9997 18.2004 12.8804 18.5 12.6665 18.7266C12.4527 18.9531 12.1604 19.0894 11.8494 19.1077C11.5384 19.1259 11.2322 19.0247 10.9933 18.8248C10.7544 18.6248 10.6009 18.3412 10.5641 18.0319L10.5556 17.8889V10.5556C10.5556 10.2314 10.6843 9.92053 10.9135 9.69131C11.1427 9.4621 11.4536 9.33333 11.7778 9.33333ZM8.11111 6.88889C8.43526 6.88889 8.74614 7.01766 8.97535 7.24687C9.20456 7.47608 9.33333 7.78696 9.33333 8.11111C9.33333 8.43526 9.20456 8.74614 8.97535 8.97535C8.74614 9.20456 8.43526 9.33333 8.11111 9.33333C7.78696 9.33333 7.47608 9.20456 7.24687 8.97535C7.01766 8.74614 6.88889 8.43526 6.88889 8.11111C6.88889 7.78696 7.01766 7.47608 7.24687 7.24687C7.47608 7.01766 7.78696 6.88889 8.11111 6.88889Z"
+                          fill="#2C5D4A" />
+                </svg>
+            </xpath>
+            <xpath expr="//div[contains(@class, 'o_wblog_sidebar_block')]" position="after">
+                <!-- article-->
+                <!-- Fetch latest 3 blog posts -->
+                <t t-set="website_article_ids" t-value="request.env['blog.post'].search([('id', '!=', blog_post.id)], order='post_date desc', limit=3)" />
+                <section t-if="website_article_ids" id="website_article" class="my-5 my-lg-n3">
+                    <div class="container">
+                        <!-- Heading -->
+                        <h3 class="mb-4">Related Articles</h3>
+                        <div class="row">
+                            <!-- Loop through the fetched posts -->
+                            <t t-foreach="website_article_ids" t-as="blog_post">
+                                <div class="col-12 col-md-12 mb-4">
+                                    <article class="d-flex align-items-start gap-3">
+                                        <!-- Image -->
+                                        <a t-attf-href="/blog/#{slug(blog_post.blog_id)}/#{slug(blog_post)}"
+                                           class="d-block position-relative rounded-4 overflow-hidden">
+                                            <t t-call="website.record_cover">
+                                                <t t-set="_record" t-value="blog_post" />
+                                            </t>
+                                        </a>
+                                        <!-- Content -->
+                                        <div class="w-100">
+                                            <div class="d-flex justify-content-between align-items-start">
+                                                <div class="d-flex align-items-center gap-2">
+                                                    <span class="text-primary fw-bold">
+                                                        <t t-esc="blog_post.blog_id.name" />
+                                                    </span>
+                                                </div>
+                                                <small class="text-muted small text-nowrap"
+                                                       t-esc="blog_post.post_date and blog_post.post_date.strftime('%d %b, %Y') or blog_post.create_date.strftime('%d %b, %Y')" />
+                                            </div>
+                                            <p class="mt-1 mb-0 fw-bold"
+                                               style="
+                                       display:-webkit-box;
+                                       -webkit-line-clamp:3;
+                                       -webkit-box-orient:vertical;
+                                       overflow:hidden;
+                                   "
+                                               t-esc="blog_post.name or 'Lorem ipsum dolor sit amet. Et beatae'" />
+                                        </div>
+                                    </article>
+                                </div>
+                            </t>
+                        </div>
+                    </div>
+                </section>
+            </xpath>
+        </template>
+    </data>
+</odoo>

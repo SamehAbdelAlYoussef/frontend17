@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <template name="Indoqat Home" id="indoqat_home_page" inherit_id="website.homepage" active="True">
+
+            <xpath expr="//div[@id='wrap']" position="replace">
+                <t t-set="additional_title" t-valuef="Indoqat Home"/>
+
+                <div id="wrap" class="oe_structure oe_empty">
+                    <!--                    Hero Section-->
+                    <section class="pt24 pb56">
+                        <div class="container pt-lg-5 pb-lg-3">
+                            <div class="row flex-lg-row flex-column-reverse gap-lg-0 gap-5 justify-content-lg-between pt-lg-5 pb-lg-5 justify-content-center align-items-lg-start align-items-xl-center">
+                                <div class="col-xl-6 col-lg-5 col-12 o_animable o_animate o_anim_fade_in o_anim_from_left"
+                                     style="--wanim-duration: 1.2s; --wanim-intensity: 70;">
+                                    <h1 class="o_animable o_animate o_anim_fade_in"
+                                        style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 60;">
+                                        Pioneers of <span class="text-primary">Sustainable Investment</span> and
+                                        Humanitarian Support
+                                    </h1>
+                                    <h2 class="pt-2 o_animable o_animate o_anim_fade_in"
+                                        style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 60;">
+                                        Towards a More Sustainable and Human Future
+                                    </h2>
+                                    <p class="display-6 pt-4 mt-2 pb-lg-5 pb-3 o_animable o_animate o_anim_fade_in"
+                                       style="--wanim-duration: 1s; --wanim-delay: 0.4s; --wanim-intensity: 50;">
+                                        Indoqat is a leading company in sustainable investment, committed to
+                                        developing
+                                        innovative solutions that drive economic growth and support humanitarian
+                                        causes.
+                                        <br/>
+                                        <br/>
+                                        We believe that innovation is the catalyst for progress and change, and we
+                                        are
+                                        passionate about creating a tangible, positive impact on individuals and
+                                        communities.
+                                    </p>
+                                    <div class="btns flex-column flex-lg-row d-flex align-items-center gap-3 o_animable o_animate o_anim_zoom_in"
+                                         style="--wanim-duration: 1s; --wanim-delay: 0.5s; --wanim-intensity: 80;">
+                                        <a href="/contactus" rel="button"
+                                           class="btn w-100 w-lg-fit btn-primary px-4 text-white fw-bold">
+                                            Contact Us
+                                        </a>
+                                        <a href="/aboutus" rel="button"
+                                           class="btn w-100 w-lg-fit btn-secondary px-4 text-white fw-bold">
+                                            About Us
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col w-2xl-fit col-2xl-0 p-0 position-relative img-section1-container mb-2 mb-lg-0 px-lg-0 px-3 o_animable o_animate o_anim_zoom_out"
+                                     style="--wanim-duration: 1.5s; --wanim-delay: 0.3s; --wanim-intensity: 85;">
+                                    <img laoding="lazy"
+                                         src="/theme_indoqat/static/src/imgs/homepage_images/section1-image.webp"
+                                         alt="Hero"
+                                         class="img-fluid home-page-hero"/>
+                                    <div class="position-absolute different-services">
+                                        <h3 class="mb-0">
+                                            05
+                                        </h3>
+                                        <p class="mb-0">Different Services</p>
+                                    </div>
+                                    <img laoding="lazy"
+                                         src="/theme_indoqat/static/src/imgs/homepage_images/Polygon1.svg"
+                                         alt="Hero"
+                                         class="position-absolute polygon"/>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt80 pb80 about_indoqat">
+                        <div class="container pt-lg-5 pb-lg-3 ">
+                            <div class="row justify-content-between gap-lg-0 gap-3 pt-lg-5 pb-lg-5">
+                                <div class="col-lg-6 col-12">
+                                    <h3 class="text-primary mb-4 o_animable o_animate o_anim_fade_in o_anim_from_top"
+                                        style="--wanim-duration: 1s; --wanim-intensity: 60;">About Indoqat
+                                    </h3>
+                                    <h1 class="text-black pb-lg-5 pb-2 o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                        style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                        <span class="text-muted">We’re not just an investment company,</span>
+                                        but a partner on your journey of change.
+                                    </h1>
+                                    <a href="/contactus" role="button"
+                                       class="btn btn-primary d-none d-lg-inline-block fw-bold px-4 py-2 mt-4 o_animable o_animate o_anim_slide_in o_anim_from_left"
+                                       style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 75;">
+                                        Contact Us Now
+                                        <span class="ms-3">
+                                            <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                      fill="#FEF3F2"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                                <div class="col-lg-5 col-12 border-lg-bottom o_animable o_animate o_anim_slide_in o_anim_from_right"
+                                     style="--wanim-duration: 1.2s; --wanim-delay: 0.3s; --wanim-intensity: 75;">
+                                    <p class="text-black display-5">
+                                        We’re striving to create a more balanced world, where development and
+                                        humanity
+                                        go hand in hand, by empowering individuals, supporting organizations,
+                                        providing
+                                        intelligent consulting and developing integrated projects that foster
+                                        sustainability and economic growth.
+                                    </p>
+                                    <a href="/contactus" role="button"
+                                       class="btn btn-primary d-flex d-lg-none fw-bold px-4 py-2 mt-4">
+                                        Contact Us Now
+                                        <span class="ms-3">
+                                            <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                 xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                      fill="#FEF3F2"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt80  pb64">
+                        <div class="container pt-lg-5 pb-lg-3">
+                            <div class="row justify-content-lg-between justify-content-center pt-lg-5 pt-lg-5 flex-lg-row flex-column-reverse gap-lg-0 gap-3">
+                                <div class="col-lg-5 col-12 text-center text-lg-start">
+                                    <h1 class="text-clip-primary pb-2 o_animable o_animate o_anim_fade_in"
+                                        style="--wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                        We shape the future with innovative services that create a sustainable
+                                        impact
+                                    </h1>
+                                    <p class="text-black display-5 o_animable o_animate o_anim_fade_in"
+                                       style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                        We provide comprehensive and innovative solutions in sustainability,
+                                        logistics,
+                                        business development, and investment support to enable individuals and
+                                        organizations to achieve lasting and impactful results.
+                                    </p>
+                                </div>
+                                <div class="col d-flex justify-content-lg-end justify-content-center mb-lg-0 mb-4 o_animable o_animate o_anim_zoom_in"
+                                     style="--wanim-duration: 1.5s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                    <div class="rounded-circle d-flex flex-column align-items-center justify-content-center border border-4 border-primary w250 h250 d-flex justify-content-center align-items-center">
+                                        <p class="display-1 m-0 p-0 text-clip-primary fw-bold">
+                                            05
+                                        </p>
+                                        <p class="display-6 m-0 p-0">
+                                            Distinct Services
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="projects_section pb80">
+                        <div class="container">
+                            <div class="projects-carousel owl-carousel row">
+                                <div class="project o_animable o_animate o_anim_slide_in o_anim_from_bottom"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                    <div class="project_card d-flex flex-column justify-content-between h-auto border border-muted p-3 rounded-4 w-fit mb-3 mb-md-0">
+                                        <div class="project_card_img mb-4">
+                                            <img src="/theme_indoqat/static/src/imgs/services/basic-services1.webp"
+                                                 alt="Indoqat Green Wall"
+                                                 class="rounded-4 h-100 w-100 object-fit-cover basic_img"
+                                                 loading="lazy"/>
+                                        </div>
+                                        <p class="text-primary display-4 fw-bold mb-4"
+                                        >01
+                                        </p>
+                                        <p data-tooltip-position="bottom"
+                                           class="text-black display-4 fw-bold mb-4 project_title-home display-4"
+                                        >Real Estate Development &amp; Investment
+                                        </p>
+                                        <p class="text-black project_subtitle-home display-6 mb-4"
+                                        >Developing residential, commercial, and tourism projects based on sustainable
+                                            design standards.Implementing Comprehensive management of the planning,
+                                            construction, and operation stages.
+                                        </p>
+                                        <a href="/services"
+                                           class="btn btn-primary fw-bold px-4 py-2 align-self-start">
+                                            More
+                                            <span class="ms-3">
+                                                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                          fill="#FEF3F2"/>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project o_animable o_animate o_anim_slide_in o_anim_from_bottom"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                    <div class="project_card d-flex flex-column justify-content-between h-auto border border-muted p-3 rounded-4 w-fit mb-3 mb-md-0">
+                                        <div class="project_card_img mb-4">
+                                            <img src="/theme_indoqat/static/src/imgs/services/basic-services2.webp"
+                                                 alt="Indoqat Green Wall"
+                                                 class="rounded-4 h-100 w-100 object-fit-cover basic_img"
+                                                 loading="lazy"/>
+                                        </div>
+                                        <p class="text-primary display-4 fw-bold mb-4"
+                                        >02
+                                        </p>
+                                        <p data-tooltip-position="bottom"
+                                           class="text-black display-4 fw-bold mb-4 project_title-home display-4"
+                                        >Renewable and Sustainable Energy
+                                        </p>
+                                        <p class="text-black project_subtitle-home display-6 mb-4"
+                                        >Investing in solar energy projects and innovative environmental solutions.
+                                        </p>
+                                        <a href="/services"
+                                           class="btn btn-primary fw-bold px-4 py-2 align-self-start">
+                                            More
+                                            <span class="ms-3">
+                                                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                          fill="#FEF3F2"/>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project o_animable o_animate o_anim_slide_in o_anim_from_bottom"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                    <div class="project_card d-flex flex-column justify-content-between h-auto border border-muted p-3 rounded-4 w-fit mb-3 mb-md-0">
+                                        <div class="project_card_img mb-4">
+                                            <img src="/theme_indoqat/static/src/imgs/services/basic-services3.webp"
+                                                 alt="Indoqat Green Wall"
+                                                 class="rounded-4 h-100 w-100 object-fit-cover basic_img"
+                                                 loading="lazy"/>
+                                        </div>
+                                        <p class="text-primary display-4 fw-bold mb-4"
+                                        >03
+                                        </p>
+                                        <p data-tooltip-position="bottom"
+                                           class="text-black display-4 fw-bold mb-4 project_title-home display-4"
+                                        >Smart Agriculture
+                                        </p>
+                                        <p class="text-black project_subtitle-home display-6 mb-4"
+                                        >Developing advanced farming projects for commercial and export purposes.
+                                        </p>
+                                        <a href="/services"
+                                           class="btn btn-primary fw-bold px-4 py-2 align-self-start">
+                                            More
+                                            <span class="ms-3">
+                                                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                          fill="#FEF3F2"/>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project o_animable o_animate o_anim_slide_in o_anim_from_bottom"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                    <div class="project_card d-flex flex-column justify-content-between h-auto border border-muted p-3 rounded-4 w-fit mb-3 mb-md-0">
+                                        <div class="project_card_img mb-4">
+                                            <img src="/theme_indoqat/static/src/imgs/services/basic-services4.webp"
+                                                 alt="Indoqat Green Wall"
+                                                 class="rounded-4 h-100 w-100 object-fit-cover basic_img"
+                                                 loading="lazy"/>
+                                        </div>
+                                        <p class="text-primary display-4 fw-bold mb-4"
+                                        >04
+                                        </p>
+                                        <p data-tooltip-position="bottom"
+                                           class="text-black display-4 fw-bold mb-4 project_title-home display-4"
+                                        >Import and Export
+                                        </p>
+                                        <p class="text-black project_subtitle-home display-6 mb-4"
+                                        >Enhancing connections between Indonesia and the Gulf countries in the
+                                            construction, agricultural, and food sectors.
+                                        </p>
+                                        <a href="/services"
+                                           class="btn btn-primary fw-bold px-4 py-2 align-self-start">
+                                            More
+                                            <span class="ms-3">
+                                                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                          fill="#FEF3F2"/>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project o_animable o_animate o_anim_slide_in o_anim_from_bottom"
+                                     style="--wanim-duration: 1s; --wanim-delay: 0.2s; --wanim-intensity: 70;">
+                                    <div class="project_card d-flex flex-column justify-content-between h-auto border border-muted p-3 rounded-4 w-fit mb-3 mb-md-0">
+                                        <div class="project_card_img mb-4">
+                                            <img src="/theme_indoqat/static/src/imgs/services/basic-services5.webp"
+                                                 alt="Indoqat Green Wall"
+                                                 class="rounded-4 h-100 w-100 object-fit-cover basic_img"
+                                                 loading="lazy"/>
+                                        </div>
+                                        <p class="text-primary display-4 fw-bold mb-4"
+                                        >05
+                                        </p>
+                                        <p data-tooltip-position="bottom"
+                                           class="text-black display-4 fw-bold mb-4 project_title-home display-4"
+                                        >Social and Environmental Responsibility
+                                        </p>
+                                        <p class="text-black project_subtitle-home display-6 mb-4"
+                                        >Supporting orphan care programs and charitable initiatives.
+                                            Implementing infrastructure projects to support humanitarian efforts in
+                                            developing regions.
+                                            Maintaining a strong commitment to sustainability and environmental
+                                            protection standards in all corporate operations to ensure long-term
+                                            success.
+                                        </p>
+                                        <a href="/services"
+                                           class="btn btn-primary fw-bold px-4 py-2 align-self-start">
+                                            More
+                                            <span class="ms-3">
+                                                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                                          fill="#FEF3F2"/>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt80 pb80 indoqat-solutions">
+                        <div class="container d-flex flex-column align-items-center pt-lg-5 pb-lg-5 gap-2 gap-lg-5">
+                            <div>
+
+
+                                <h2 class="display-2 fw-bold text-center w880 mb-4 o_animable o_animate o_anim_fade_in"
+                                    style="--wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                    We Provide <span class="text-primary">solutions</span> that drive meaningful
+                                    change
+                                    in
+                                    Indonesian society.
+                                </h2>
+                                <p class="display-5 text-center w880 mb-4 o_animable o_animate o_anim_fade_in"
+                                   style="--wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    We develop a wide range of integrated solutions designed to empower individuals
+                                    and
+                                    organizations to foster sustainable growth in their communities.
+                                </p>
+                            </div>
+                            <div class="d-grid justify-content-center gap-3 grid-cols-1 lg:grid-cols-2 pb-lg-3 ">
+                                <div class="d-flex flex-column gap-3">
+                                    <div class="d-grid grid-cols-1 lg:grid-cols-2 gap-3">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Mosque.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Building Mosques
+                                                </p>
+                                                <p class="mb-0 text-white clamp-4">
+                                                    We handle the design and development of mosques to ensure they
+                                                    meet
+                                                    the highest standards of quality and sustainability.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy" src="/theme_indoqat/static/src/imgs/services/Well.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Well Drilling
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We provide clean water to underserved areas through well
+                                                    drilling
+                                                    projects that we oversee and manage.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-grid grid-cols-1">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/School.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    School Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We build schools with advanced technologies and modern teaching
+                                                    methods to provide high quality education to children.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3">
+                                    <div class="d-grid grid-cols-1">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Health-care.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Healthcare Centers Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We create fully equipped healthcare centers to deliver
+                                                    comprehensive
+                                                    medical services to communities.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-grid grid-cols-1 lg:grid-cols-2 gap-3">
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy" src="/theme_indoqat/static/src/imgs/services/Human.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Humanitarian Project Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We launch innovative relief projects to deliver immediate
+                                                    assistance
+                                                    to communities in crisis.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="position-relative rounded-4 overflow-hidden o_animable o_animate o_anim_zoom_in"
+                                             style="--wanim-duration: 1s; --wanim-delay: 0.3s; --wanim-intensity: 80;">
+                                            <img laoding="lazy"
+                                                 src="/theme_indoqat/static/src/imgs/services/Social.webp"
+                                                 alt="indonesia" class="w-100 o_object_fit_cover rounded-4"/>
+                                            <div class="position-absolute img-description-service p-3 d-flex flex-column gap-2">
+                                                <p class="display-5 fw-bold mb-0 text-white">
+                                                    Social Project Development
+                                                </p>
+                                                <p class="mb-0 text-white">
+                                                    We design and implement inclusive social projects that enhance
+                                                    living standards and foster community solidarity.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="pt80 pb80">
+                        <div class="container pt-lg-5 pb-lg-5">
+                            <h2 class="text-black pb-4 pb-lg-96 text-center o_animable o_animate o_anim_fade_in"
+                                style="--wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                <span class="text-muted">Over <span class="text-primary ">100</span> entities,
+                                </span>
+                                including startups, government agencies, and humanitarian
+                                organizations,
+                                <span class="text-muted">rely on us to drive development and create sustainable
+                                    impact.
+                                </span>
+                            </h2>
+                            <div class="d-flex flex-lg-wrap justify-content-start justify-content-lg-center gap-x gap-y align-items-center company_logos">
+
+
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos01.svg"
+                                     alt="logo01" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos02.svg"
+                                     alt="logo02" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos03.svg"
+                                     alt="logo03" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos04.svg"
+                                     alt="logo04" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos05.svg"
+                                     alt="logo05" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos06.svg"
+                                     alt="logo06" loading="lazy"/>
+                                <img src="/theme_indoqat/static/src/imgs/homepage_images/Logos07.svg"
+                                     alt="logo07" loading="lazy"/>
+
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="text-center ready-section pt80 pb80">
+                        <div class="container  p-xl-5">
+                            <div class="d-flex flex-column align-items-center">
+                                <h2 class="ready-title display-2 mb-lg-4 txt-dark o_animable o_animate o_anim_fade_in"
+                                    style="max-width:880px; --wanim-duration: 1.2s; --wanim-intensity: 60;">
+                                    Ready to Start? Collaborate
+                                    with us now.
+                                </h2>
+                                <p class="ready-subtitle h4 o_animable o_animate o_anim_fade_in"
+                                   style="max-width:650px; --wanim-duration: 1.2s; --wanim-delay: 0.2s; --wanim-intensity: 50;">
+                                    Whether you're looking for consultative or humanitarian
+                                    logistics solutions, we provide the capabilities and
+                                    expertise you need to succeed.
+                                </p>
+
+                            </div>
+                            <a rel="button" href="/contactus"
+                               class="btn btn-primary px-4 py-2 mt-4 o_animable o_animate o_anim_zoom_in"
+                               style="--wanim-duration: 1s; --wanim-delay: 0.4s; --wanim-intensity: 80;">
+                                Contact Us
+                                <span class="ms-3">
+                                    <svg width="16" height="16" viewBox="0 0 18 18" fill="none"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.277628 1.61717L14.7658 16.1053H4.21999C3.69708 16.1053 3.27262 16.5298 3.27262 17.0527C3.27262 17.5756 3.69708 18.0001 4.21999 18.0001H17.0526C17.5755 18.0001 18 17.5756 18 17.0527V4.22005C18 3.69714 17.5755 3.27268 17.0526 3.27268C16.5297 3.27268 16.1053 3.69714 16.1053 4.22005L16.1054 14.7658L1.6172 0.277594C1.24708 -0.0925313 0.647757 -0.0925313 0.277628 0.277594C-0.092495 0.647719 -0.092495 1.24704 0.277628 1.61717Z"
+                                              fill="#FEF3F2"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+            </xpath>
+        </template>
+    </data>
+</odoo>
